@@ -1,0 +1,557 @@
+{
+  "pageInfo": {
+    "total": 1097,
+    "hasNextPage": true
+  },
+  "result": [
+    {
+      "id": 5606,
+      "name": "Amsterdam Damrak",
+      "phone": "020 4235888",
+      "storeType": "TOGO",
+      "distance": 154,
+      "address": {
+        "street": "Damrak",
+        "houseNumber": "89",
+        "houseNumberExtra": null,
+        "postalCode": "1012LP",
+        "city": "Amsterdam",
+        "countryCode": "NLD"
+      },
+      "geoLocation": {
+        "latitude": 52.3740059,
+        "longitude": 4.893675
+      },
+      "services": null,
+      "openingDays": [
+        [
+          {
+            "dayName": "maandag",
+            "date": "2026-12-07",
+            "type": "CURRENT",
+            "openingHour": {
+              "openFrom": "08:00",
+              "openUntil": "22:00"
+            }
+          },
+          {
+            "dayName": "dinsdag",
+            "date": "2026-12-08",
+            "type": "FUTURE",
+            "openingHour": {
+              "openFrom": "08:00",
+              "openUntil": "22:00"
+            }
+          },
+          {
+            "dayName": "woensdag",
+            "date": "2026-12-09",
+            "type": "FUTURE",
+            "openingHour": {
+              "openFrom": "08:00",
+              "openUntil": "22:00"
+            }
+          },
+          {
+            "dayName": "donderdag",
+            "date": "2026-12-10",
+            "type": "FUTURE",
+            "openingHour": {
+              "openFrom": "08:00",
+              "openUntil": "22:00"
+            }
+          },
+          {
+            "dayName": "vrijdag",
+            "date": "2026-12-11",
+            "type": "FUTURE",
+            "openingHour": {
+              "openFrom": "08:00",
+              "openUntil": "22:00"
+            }
+          },
+          {
+            "dayName": "zaterdag",
+            "date": "2026-12-12",
+            "type": "FUTURE",
+            "openingHour": {
+              "openFrom": "08:00",
+              "openUntil": "22:00"
+            }
+          },
+          {
+            "dayName": "zondag",
+            "date": "2026-12-13",
+            "type": "FUTURE",
+            "openingHour": {
+              "openFrom": "08:00",
+              "openUntil": "22:00"
+            }
+          }
+        ],
+        [
+          {
+            "dayName": "maandag",
+            "date": "2026-12-14",
+            "type": "FUTURE",
+            "openingHour": {
+              "openFrom": "08:00",
+              "openUntil": "22:00"
+            }
+          },
+          {
+            "dayName": "dinsdag",
+            "date": "2026-12-15",
+            "type": "FUTURE",
+            "openingHour": {
+              "openFrom": "08:00",
+              "openUntil": "22:00"
+            }
+          },
+          {
+            "dayName": "woensdag",
+            "date": "2026-12-16",
+            "type": "FUTURE",
+            "openingHour": {
+              "openFrom": "08:00",
+              "openUntil": "22:00"
+            }
+          },
+          {
+            "dayName": "donderdag",
+            "date": "2026-12-17",
+            "type": "FUTURE",
+            "openingHour": {
+              "openFrom": "08:00",
+              "openUntil": "22:00"
+            }
+          },
+          {
+            "dayName": "vrijdag",
+            "date": "2026-12-18",
+            "type": "FUTURE",
+            "openingHour": {
+              "openFrom": "08:00",
+              "openUntil": "22:00"
+            }
+          },
+          {
+            "dayName": "zaterdag",
+            "date": "2026-12-19",
+            "type": "FUTURE",
+            "openingHour": {
+              "openFrom": "08:00",
+              "openUntil": "22:00"
+            }
+          },
+          {
+            "dayName": "zondag",
+            "date": "2026-12-20",
+            "type": "FUTURE",
+            "openingHour": {
+              "openFrom": "08:00",
+              "openUntil": "22:00"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 5614,
+      "name": "Amsterdam Nieuwendijk",
+      "phone": "020-6236092",
+      "storeType": "TOGO",
+      "distance": 243,
+      "address": {
+        "street": "Nieuwendijk",
+        "houseNumber": "182",
+        "houseNumberExtra": null,
+        "postalCode": "1012MV",
+        "city": "Amsterdam",
+        "countryCode": "NLD"
+      },
+      "geoLocation": {
+        "latitude": 52.374824,
+        "longitude": 4.893819400000001
+      },
+      "services": [
+        {
+          "code": "AOS",
+          "description": "Is er een product niet geleverd of beschadigd bij je online bestelling? Of wil je je blauwe klapkratten inleveren? Kom langs bij het ah.nl servicepunt",
+          "shortDescription": "Ah.nl servicepunt"
+        }
+      ],
+      "openingDays": [
+        [
+          {
+            "dayName": "maandag",
+            "date": "2026-12-07",
+            "type": "CURRENT",
+            "openingHour": {
+              "openFrom": "08:30",
+              "openUntil": "19:00"
+            }
+          },
+          {
+            "dayName": "dinsdag",
+            "date": "2026-12-08",
+            "type": "FUTURE",
+            "openingHour": {
+              "openFrom": "08:30",
+              "openUntil": "19:00"
+            }
+          },
+          {
+            "dayName": "woensdag",
+            "date": "2026-12-09",
+            "type": "FUTURE",
+            "openingHour": {
+              "openFrom": "08:30",
+              "openUntil": "19:00"
+            }
+          },
+          {
+            "dayName": "donderdag",
+            "date": "2026-12-10",
+            "type": "FUTURE",
+            "openingHour": {
+              "openFrom": "08:30",
+              "openUntil": "21:00"
+            }
+          },
+          {
+            "dayName": "vrijdag",
+            "date": "2026-12-11",
+            "type": "FUTURE",
+            "openingHour": {
+              "openFrom": "08:30",
+              "openUntil": "21:00"
+            }
+          },
+          {
+            "dayName": "zaterdag",
+            "date": "2026-12-12",
+            "type": "FUTURE",
+            "openingHour": {
+              "openFrom": "08:30",
+              "openUntil": "21:00"
+            }
+          },
+          {
+            "dayName": "zondag",
+            "date": "2026-12-13",
+            "type": "FUTURE",
+            "openingHour": {
+              "openFrom": "09:30",
+              "openUntil": "19:00"
+            }
+          }
+        ],
+        [
+          {
+            "dayName": "maandag",
+            "date": "2026-12-14",
+            "type": "FUTURE",
+            "openingHour": {
+              "openFrom": "08:30",
+              "openUntil": "19:00"
+            }
+          },
+          {
+            "dayName": "dinsdag",
+            "date": "2026-12-15",
+            "type": "FUTURE",
+            "openingHour": {
+              "openFrom": "08:30",
+              "openUntil": "19:00"
+            }
+          },
+          {
+            "dayName": "woensdag",
+            "date": "2026-12-16",
+            "type": "FUTURE",
+            "openingHour": {
+              "openFrom": "08:30",
+              "openUntil": "19:00"
+            }
+          },
+          {
+            "dayName": "donderdag",
+            "date": "2026-12-17",
+            "type": "FUTURE",
+            "openingHour": {
+              "openFrom": "08:30",
+              "openUntil": "21:00"
+            }
+          },
+          {
+            "dayName": "vrijdag",
+            "date": "2026-12-18",
+            "type": "FUTURE",
+            "openingHour": {
+              "openFrom": "08:30",
+              "openUntil": "21:00"
+            }
+          },
+          {
+            "dayName": "zaterdag",
+            "date": "2026-12-19",
+            "type": "FUTURE",
+            "openingHour": {
+              "openFrom": "08:30",
+              "openUntil": "21:00"
+            }
+          },
+          {
+            "dayName": "zondag",
+            "date": "2026-12-20",
+            "type": "FUTURE",
+            "openingHour": {
+              "openFrom": "09:30",
+              "openUntil": "19:00"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "id": 1001,
+      "name": "Amsterdam Nieuwezijds Voorburgwal",
+      "phone": "(020)4218344",
+      "storeType": "REGULAR",
+      "distance": 280,
+      "address": {
+        "street": "Nieuwezijds Voorburgwal",
+        "houseNumber": "226",
+        "houseNumberExtra": null,
+        "postalCode": "1012RR",
+        "city": "Amsterdam",
+        "countryCode": "NLD"
+      },
+      "geoLocation": {
+        "latitude": 52.3726206,
+        "longitude": 4.8899743
+      },
+      "services": [
+        {
+          "code": "AOS",
+          "description": "Is er een product niet geleverd of beschadigd bij je online bestelling? Of wil je je blauwe klapkratten inleveren? Kom langs bij het ah.nl servicepunt",
+          "shortDescription": "Ah.nl servicepunt"
+        },
+        {
+          "code": "FTS",
+          "description": "Foto's bestellen voor een scherpe prijs. En de beste inspiratie voor je mooiste foto's.",
+          "shortDescription": "Fotoservice"
+        },
+        {
+          "code": "GDA",
+          "description": "Voor contant geld kun je bij AH-winkels met een geldautomaat pinnen.",
+          "shortDescription": "Geldautomaat"
+        },
+        {
+          "code": "LTR",
+          "description": "Loten van je favoriete loterij koop je bij AH-winkels met een servicebalie (assortiment kan verschillen per winkel).",
+          "shortDescription": "Loterijen"
+        },
+        {
+          "code": "PGR",
+          "description": "Het parkeerbeleid verschilt per AH-winkel. ",
+          "shortDescription": "Parkeren (gratis)"
+        },
+        {
+          "code": "PKB",
+          "description": "Het parkeerbeleid verschilt per AH-winkel. ",
+          "shortDescription": "Parkeren (betaald)"
+        },
+        {
+          "code": "PKS",
+          "description": "Tijdens het boodschappen doen je pakketje afhalen en terugsturen.",
+          "shortDescription": "Pakketkluis"
+        },
+        {
+          "code": "PSS",
+          "description": "Om postzegels te kopen.",
+          "shortDescription": "Postzegelservice"
+        },
+        {
+          "code": "SB",
+          "description": "Verse sushi die de hele dag door in de winkel wordt bereid door gespecialiseerde sushichefs.",
+          "shortDescription": "Sushibar"
+        },
+        {
+          "code": "TTR",
+          "description": "Inzamelpunt telefoon & tablet",
+          "shortDescription": "Telefoon & tablet recycling"
+        },
+        {
+          "code": "WFS",
+          "description": "Om gebruik te maken van internet in de winkels bieden we gratis draadloos internet aan.",
+          "shortDescription": "WiFi-service"
+        },
+        {
+          "code": "ZFS",
+          "description": "Je kan in deze winkel zelf je boodschappen scannen.",
+          "shortDescription": "Zelfscan"
+        },
+        {
+          "code": "KFB",
+          "description": "Verse kop koffie van latte macchiato tot aan espresso en volop verse lekkernijen uit onze winkel.",
+          "shortDescription": "Koffiebar"
+        },
+        {
+          "code": "DKA",
+          "description": "De afdeling met vers gegrilde kip, verse maaltijden en salades, onze eigen pizzabakker. Voor een avond vers, gezond en makkelijk eten.",
+          "shortDescription": "Deli Kitchen"
+        }
+      ],
+      "openingDays": [
+        [
+          {
+            "dayName": "maandag",
+            "date": "2026-12-07",
+            "type": "CURRENT",
+            "openingHour": {
+              "openFrom": "07:00",
+              "openUntil": "22:00"
+            }
+          },
+          {
+            "dayName": "dinsdag",
+            "date": "2026-12-08",
+            "type": "FUTURE",
+            "openingHour": {
+              "openFrom": "07:00",
+              "openUntil": "22:00"
+            }
+          },
+          {
+            "dayName": "woensdag",
+            "date": "2026-12-09",
+            "type": "FUTURE",
+            "openingHour": {
+              "openFrom": "07:00",
+              "openUntil": "22:00"
+            }
+          },
+          {
+            "dayName": "donderdag",
+            "date": "2026-12-10",
+            "type": "FUTURE",
+            "openingHour": {
+              "openFrom": "07:00",
+              "openUntil": "22:00"
+            }
+          },
+          {
+            "dayName": "vrijdag",
+            "date": "2026-12-11",
+            "type": "FUTURE",
+            "openingHour": {
+              "openFrom": "07:00",
+              "openUntil": "22:00"
+            }
+          },
+          {
+            "dayName": "zaterdag",
+            "date": "2026-12-12",
+            "type": "FUTURE",
+            "openingHour": {
+              "openFrom": "08:00",
+              "openUntil": "22:00"
+            }
+          },
+          {
+            "dayName": "zondag",
+            "date": "2026-12-13",
+            "type": "FUTURE",
+            "openingHour": {
+              "openFrom": "08:00",
+              "openUntil": "22:00"
+            }
+          }
+        ],
+        [
+          {
+            "dayName": "maandag",
+            "date": "2026-12-14",
+            "type": "FUTURE",
+            "openingHour": {
+              "openFrom": "07:00",
+              "openUntil": "22:00"
+            }
+          },
+          {
+            "dayName": "dinsdag",
+            "date": "2026-12-15",
+            "type": "FUTURE",
+            "openingHour": {
+              "openFrom": "07:00",
+              "openUntil": "22:00"
+            }
+          },
+          {
+            "dayName": "woensdag",
+            "date": "2026-12-16",
+            "type": "FUTURE",
+            "openingHour": {
+              "openFrom": "07:00",
+              "openUntil": "22:00"
+            }
+          },
+          {
+            "dayName": "donderdag",
+            "date": "2026-12-17",
+            "type": "FUTURE",
+            "openingHour": {
+              "openFrom": "07:00",
+              "openUntil": "22:00"
+            }
+          },
+          {
+            "dayName": "vrijdag",
+            "date": "2026-12-18",
+            "type": "FUTURE",
+            "openingHour": {
+              "openFrom": "07:00",
+              "openUntil": "22:00"
+            }
+          },
+          {
+            "dayName": "zaterdag",
+            "date": "2026-12-19",
+            "type": "FUTURE",
+            "openingHour": {
+              "openFrom": "08:00",
+              "openUntil": "22:00"
+            }
+          },
+          {
+            "dayName": "zondag",
+            "date": "2026-12-20",
+            "type": "FUTURE",
+            "openingHour": {
+              "openFrom": "08:00",
+              "openUntil": "22:00"
+            }
+          }
+        ]
+      ]
+    }
+  ],
+  "aggregation": {
+    "storeTypes": [
+      {
+        "type": "REGULAR",
+        "count": 979
+      },
+      {
+        "type": "XL",
+        "count": 37
+      },
+      {
+        "type": "TOGO",
+        "count": 81
+      }
+    ]
+  }
+}

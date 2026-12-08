@@ -1,0 +1,110 @@
+{
+  "data": {
+    "recipeSummary": {
+      "id": 1303275,
+      "title": "Rodebietenravioli met citroen-roomsaus",
+      "slug": "rodebietenravioli-met-citroen-roomsaus",
+      "time": {
+        "cook": 40,
+        "oven": null,
+        "wait": 30
+      },
+      "rating": {
+        "count": 1,
+        "average": 5
+      },
+      "serving": {
+        "number": 4,
+        "servingType": "PERSONS"
+      },
+      "nutrition": {
+        "energy": {
+          "value": 815,
+          "unit": "kcal"
+        }
+      },
+      "images": [
+        {
+          "rendition": "D220X162",
+          "url": "https://static.ah.nl/static/recepten/img_4037158_220x162_JPG.jpg"
+        },
+        {
+          "rendition": "D302X220",
+          "url": "https://static.ah.nl/static/recepten/img_4037158_302x220_JPG.jpg"
+        },
+        {
+          "rendition": "D440X324",
+          "url": "https://static.ah.nl/static/recepten/img_4037158_440x324_JPG.jpg"
+        },
+        {
+          "rendition": "D445X297",
+          "url": "https://static.ah.nl/static/recepten/img_4037158_445x297_JPG.jpg"
+        },
+        {
+          "rendition": "D612X450",
+          "url": "https://static.ah.nl/static/recepten/img_4037158_612x450_JPG.jpg"
+        },
+        {
+          "rendition": "D680X320",
+          "url": "https://static.ah.nl/static/recepten/img_4037158_680x320_JPG.jpg"
+        },
+        {
+          "rendition": "D890X594",
+          "url": "https://static.ah.nl/static/recepten/img_4037158_890x594_JPG.jpg"
+        },
+        {
+          "rendition": "D1024X748",
+          "url": "https://static.ah.nl/static/recepten/img_4037158_1024x748_JPG.jpg"
+        },
+        {
+          "rendition": "D1224X900",
+          "url": "https://static.ah.nl/static/recepten/img_4037158_1224x900_JPG.jpg"
+        },
+        {
+          "rendition": "D1600X560",
+          "url": "https://static.ah.nl/static/recepten/img_4037158_1600x560_JPG.jpg"
+        },
+        {
+          "rendition": "D1920X1080",
+          "url": "https://static.ah.nl/static/recepten/img_4037158_1920x1080_JPG.jpg"
+        },
+        {
+          "rendition": "D2048X1496",
+          "url": "https://static.ah.nl/static/recepten/img_4037158_2048x1496_JPG.jpg"
+        }
+      ],
+      "diet": [
+        "zonder vlees/vis"
+      ],
+      "courses": [
+        "hoofdgerecht"
+      ],
+      "tags": [
+        {
+          "key": "speciale-wensen",
+          "value": "zonder vlees/vis"
+        },
+        {
+          "key": "soort-gerecht",
+          "value": "pasta"
+        },
+        {
+          "key": "menugang",
+          "value": "hoofdgerecht"
+        },
+        {
+          "key": "momenten",
+          "value": "kerst"
+        },
+        {
+          "key": "seizoen",
+          "value": "winter"
+        },
+        {
+          "key": "kooktechniek",
+          "value": "koken"
+        }
+      ]
+    }
+  }
+}

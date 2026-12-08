@@ -1,0 +1,2298 @@
+{
+  "data": {
+    "productTaxonomyById": [
+      {
+        "id": 6401,
+        "name": "Groente, aardappelen",
+        "slug": "groente-aardappelen",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 1164,
+        "topLevelImage": null,
+        "parents": [
+          0
+        ],
+        "children": [
+          5159,
+          8552,
+          1262,
+          1789,
+          7086,
+          1342,
+          1768,
+          5897,
+          10151,
+          1419,
+          1709,
+          5898,
+          1945,
+          1385,
+          1628,
+          19790,
+          44383,
+          2723,
+          5883,
+          44135,
+          1125
+        ]
+      },
+      {
+        "id": 5159,
+        "name": "Snoepgroente",
+        "slug": "snoepgroente",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 32,
+        "topLevelImage": null,
+        "parents": [
+          6401,
+          2457,
+          1125
+        ],
+        "children": []
+      },
+      {
+        "id": 8552,
+        "name": "Verspakketten",
+        "slug": "verspakketten",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 106,
+        "topLevelImage": null,
+        "parents": [
+          6401,
+          1301,
+          1125,
+          8551
+        ],
+        "children": [
+          18160,
+          18162,
+          11777
+        ]
+      },
+      {
+        "id": 1262,
+        "name": "Groentemixen",
+        "slug": "groentemixen",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 66,
+        "topLevelImage": null,
+        "parents": [
+          6401,
+          1125
+        ],
+        "children": [
+          6307,
+          1702,
+          1124,
+          19711,
+          43934
+        ]
+      },
+      {
+        "id": 1789,
+        "name": "Aardappelen",
+        "slug": "aardappelen",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 64,
+        "topLevelImage": null,
+        "parents": [
+          6401
+        ],
+        "children": [
+          2341,
+          10942,
+          9607,
+          10816,
+          9746,
+          44136,
+          5243
+        ]
+      },
+      {
+        "id": 7086,
+        "name": "Sla, rauwkost en kiemgroenten",
+        "slug": "sla-rauwkost-en-kiemgroenten",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 63,
+        "topLevelImage": null,
+        "parents": [
+          6401,
+          1125
+        ],
+        "children": [
+          1525,
+          2543,
+          20897,
+          44517,
+          4149
+        ]
+      },
+      {
+        "id": 1342,
+        "name": "Spinazie, andijvie, witlof, kool",
+        "slug": "spinazie-andijvie-witlof-kool",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 62,
+        "topLevelImage": null,
+        "parents": [
+          6401,
+          1125
+        ],
+        "children": [
+          2695,
+          877,
+          1696,
+          1765
+        ]
+      },
+      {
+        "id": 1768,
+        "name": "Paprika, courgette, aubergine",
+        "slug": "paprika-courgette-aubergine",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 19,
+        "topLevelImage": null,
+        "parents": [
+          6401,
+          1125
+        ],
+        "children": [
+          1397,
+          5214,
+          2709
+        ]
+      },
+      {
+        "id": 5897,
+        "name": "Komkommer, tomaten, avocado",
+        "slug": "komkommer-tomaten-avocado",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 32,
+        "topLevelImage": null,
+        "parents": [
+          6401,
+          1125
+        ],
+        "children": [
+          4979,
+          19688,
+          900
+        ]
+      },
+      {
+        "id": 10151,
+        "name": "Ui, prei en knoflook",
+        "slug": "ui-prei-en-knoflook",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 28,
+        "topLevelImage": null,
+        "parents": [
+          6401,
+          1125
+        ],
+        "children": [
+          5208,
+          5210,
+          4806
+        ]
+      },
+      {
+        "id": 1419,
+        "name": "Sperziebonen, snijbonen",
+        "slug": "sperziebonen-snijbonen",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 31,
+        "topLevelImage": null,
+        "parents": [
+          6401,
+          1125
+        ],
+        "children": [
+          1577,
+          2715,
+          2692,
+          6314,
+          2704
+        ]
+      },
+      {
+        "id": 1709,
+        "name": "Wortel, pompoen, knollen",
+        "slug": "wortel-pompoen-knollen",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 34,
+        "topLevelImage": null,
+        "parents": [
+          6401,
+          1125
+        ],
+        "children": [
+          20903,
+          2507,
+          5160,
+          2710,
+          1245,
+          6137,
+          44465,
+          1265,
+          9607
+        ]
+      },
+      {
+        "id": 5898,
+        "name": "Bloemkool, broccoli, spruitjes",
+        "slug": "bloemkool-broccoli-spruitjes",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 22,
+        "topLevelImage": null,
+        "parents": [
+          6401,
+          1125
+        ],
+        "children": [
+          5193,
+          5195,
+          1586
+        ]
+      },
+      {
+        "id": 1945,
+        "name": "Asperges, venkel, mais",
+        "slug": "asperges-venkel-mais",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 17,
+        "topLevelImage": null,
+        "parents": [
+          6401,
+          1125
+        ],
+        "children": [
+          2682,
+          934,
+          1648,
+          2681,
+          2684
+        ]
+      },
+      {
+        "id": 1385,
+        "name": "Paddenstoelen en champignons",
+        "slug": "paddenstoelen-en-champignons",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 20,
+        "topLevelImage": null,
+        "parents": [
+          6401,
+          1125
+        ],
+        "children": [
+          19712,
+          2713
+        ]
+      },
+      {
+        "id": 1628,
+        "name": "Verse kruiden, gember, pepers",
+        "slug": "verse-kruiden-gember-pepers",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 38,
+        "topLevelImage": null,
+        "parents": [
+          6401,
+          1125
+        ],
+        "children": [
+          5800,
+          20904,
+          4806
+        ]
+      },
+      {
+        "id": 19790,
+        "name": "Groentepasta, rijst",
+        "slug": "groentepasta-rijst",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 8,
+        "topLevelImage": null,
+        "parents": [
+          6401,
+          1125
+        ],
+        "children": []
+      },
+      {
+        "id": 44383,
+        "name": "Groentewraps",
+        "slug": "groentewraps",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 17,
+        "topLevelImage": null,
+        "parents": [
+          6401,
+          4182
+        ],
+        "children": []
+      },
+      {
+        "id": 2723,
+        "name": "Groenteconserven",
+        "slug": "groenteconserven",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 485,
+        "topLevelImage": null,
+        "parents": [
+          6401,
+          6409,
+          1125
+        ],
+        "children": [
+          20896,
+          9438,
+          10513,
+          20906,
+          20907,
+          20909,
+          9444,
+          10365,
+          2250,
+          2228,
+          9684,
+          4524,
+          10507
+        ]
+      },
+      {
+        "id": 5883,
+        "name": "Diepvries groente",
+        "slug": "diepvries-groente",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 57,
+        "topLevelImage": null,
+        "parents": [
+          6401,
+          5881
+        ],
+        "children": [
+          2506,
+          1579,
+          5196,
+          4041,
+          5194,
+          4083,
+          2688,
+          2690,
+          6318,
+          2697,
+          9912,
+          9610,
+          6324,
+          5211,
+          21044,
+          44078
+        ]
+      },
+      {
+        "id": 44135,
+        "name": "Kerst groente Excellent",
+        "slug": "kerst-groente-excellent",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 13,
+        "topLevelImage": null,
+        "parents": [
+          6401,
+          44137
+        ],
+        "children": []
+      },
+      {
+        "id": 18160,
+        "name": "Maaltijdpakketten",
+        "slug": "maaltijdpakketten",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 84,
+        "topLevelImage": null,
+        "parents": [
+          8552
+        ],
+        "children": [
+          18165,
+          12182,
+          43961
+        ]
+      },
+      {
+        "id": 18162,
+        "name": "Soeppakketten",
+        "slug": "soeppakketten",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 19,
+        "topLevelImage": null,
+        "parents": [
+          8552
+        ],
+        "children": []
+      },
+      {
+        "id": 11777,
+        "name": "Kerst verspakketten",
+        "slug": "kerst-verspakketten",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 3,
+        "topLevelImage": null,
+        "parents": [
+          44137,
+          8552
+        ],
+        "children": []
+      },
+      {
+        "id": 6307,
+        "name": "Roerbakgroente",
+        "slug": "roerbakgroente",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 26,
+        "topLevelImage": null,
+        "parents": [
+          1262
+        ],
+        "children": []
+      },
+      {
+        "id": 1702,
+        "name": "Wokgroente",
+        "slug": "wokgroente",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 28,
+        "topLevelImage": null,
+        "parents": [
+          1262
+        ],
+        "children": []
+      },
+      {
+        "id": 1124,
+        "name": "Ovengroente",
+        "slug": "ovengroente",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 6,
+        "topLevelImage": null,
+        "parents": [
+          1262
+        ],
+        "children": []
+      },
+      {
+        "id": 19711,
+        "name": "Soepgroente",
+        "slug": "soepgroente",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 6,
+        "topLevelImage": null,
+        "parents": [
+          1262,
+          19796
+        ],
+        "children": []
+      },
+      {
+        "id": 2341,
+        "name": "Aardappel ongeschild",
+        "slug": "aardappel-ongeschild",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 19,
+        "topLevelImage": null,
+        "parents": [
+          1789
+        ],
+        "children": [
+          5253,
+          5255,
+          5274,
+          5283
+        ]
+      },
+      {
+        "id": 10942,
+        "name": "Aardappel geschild",
+        "slug": "aardappel-geschild",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 22,
+        "topLevelImage": null,
+        "parents": [
+          1789
+        ],
+        "children": [
+          6368,
+          1112,
+          10944,
+          1777
+        ]
+      },
+      {
+        "id": 9607,
+        "name": "Zoete aardappelen",
+        "slug": "zoete-aardappelen",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 3,
+        "topLevelImage": null,
+        "parents": [
+          1789,
+          1709
+        ],
+        "children": []
+      },
+      {
+        "id": 10816,
+        "name": "Aardappel ovenschotel, gratin en puree",
+        "slug": "aardappel-ovenschotel-gratin-en-puree",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 7,
+        "topLevelImage": null,
+        "parents": [
+          1789
+        ],
+        "children": []
+      },
+      {
+        "id": 9746,
+        "name": "Verse friet",
+        "slug": "verse-friet",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 8,
+        "topLevelImage": null,
+        "parents": [
+          1789
+        ],
+        "children": []
+      },
+      {
+        "id": 44136,
+        "name": "Kerst aardappelen Excellent",
+        "slug": "kerst-aardappelen-excellent",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 5,
+        "topLevelImage": null,
+        "parents": [
+          44137,
+          1789
+        ],
+        "children": []
+      },
+      {
+        "id": 5243,
+        "name": "Krieltjes",
+        "slug": "krieltjes",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 13,
+        "topLevelImage": null,
+        "parents": [
+          1789
+        ],
+        "children": [
+          1777,
+          5283
+        ]
+      },
+      {
+        "id": 1525,
+        "name": "Sla",
+        "slug": "sla",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 38,
+        "topLevelImage": null,
+        "parents": [
+          7086
+        ],
+        "children": []
+      },
+      {
+        "id": 2543,
+        "name": "Rauwkost",
+        "slug": "rauwkost",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 6,
+        "topLevelImage": null,
+        "parents": [
+          7086
+        ],
+        "children": []
+      },
+      {
+        "id": 20897,
+        "name": "Kiemgroenten en tauge",
+        "slug": "kiemgroenten-en-tauge",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 7,
+        "topLevelImage": null,
+        "parents": [
+          7086
+        ],
+        "children": []
+      },
+      {
+        "id": 44517,
+        "name": "Slaverrijkers",
+        "slug": "slaverrijkers",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 8,
+        "topLevelImage": null,
+        "parents": [
+          7086
+        ],
+        "children": []
+      },
+      {
+        "id": 4149,
+        "name": "Zeegroenten",
+        "slug": "zeegroenten",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 4,
+        "topLevelImage": null,
+        "parents": [
+          7086
+        ],
+        "children": []
+      },
+      {
+        "id": 2695,
+        "name": "Spinazie",
+        "slug": "spinazie",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 26,
+        "topLevelImage": null,
+        "parents": [
+          1342
+        ],
+        "children": [
+          2693,
+          1579,
+          2694
+        ]
+      },
+      {
+        "id": 877,
+        "name": "Andijvie",
+        "slug": "andijvie",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 6,
+        "topLevelImage": null,
+        "parents": [
+          1342
+        ],
+        "children": []
+      },
+      {
+        "id": 1696,
+        "name": "Witlof en roodlof",
+        "slug": "witlof-en-roodlof",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 3,
+        "topLevelImage": null,
+        "parents": [
+          1342
+        ],
+        "children": []
+      },
+      {
+        "id": 1765,
+        "name": "Kool",
+        "slug": "kool",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 27,
+        "topLevelImage": null,
+        "parents": [
+          1342,
+          1125
+        ],
+        "children": [
+          1580,
+          1390,
+          2689,
+          1699,
+          5197,
+          5200
+        ]
+      },
+      {
+        "id": 1397,
+        "name": "Paprika",
+        "slug": "paprika",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 15,
+        "topLevelImage": null,
+        "parents": [
+          1768
+        ],
+        "children": []
+      },
+      {
+        "id": 5214,
+        "name": "Courgette",
+        "slug": "courgette",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 2,
+        "topLevelImage": null,
+        "parents": [
+          1768
+        ],
+        "children": []
+      },
+      {
+        "id": 2709,
+        "name": "Aubergine",
+        "slug": "aubergine",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 2,
+        "topLevelImage": null,
+        "parents": [
+          1768
+        ],
+        "children": []
+      },
+      {
+        "id": 4979,
+        "name": "Komkommer",
+        "slug": "komkommer",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 3,
+        "topLevelImage": null,
+        "parents": [
+          5897
+        ],
+        "children": []
+      },
+      {
+        "id": 19688,
+        "name": "Tomaten",
+        "slug": "tomaten",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 24,
+        "topLevelImage": null,
+        "parents": [
+          5897
+        ],
+        "children": []
+      },
+      {
+        "id": 900,
+        "name": "Avocado",
+        "slug": "avocado",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 5,
+        "topLevelImage": null,
+        "parents": [
+          5897
+        ],
+        "children": []
+      },
+      {
+        "id": 5208,
+        "name": "Ui",
+        "slug": "ui",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 18,
+        "topLevelImage": null,
+        "parents": [
+          10151
+        ],
+        "children": []
+      },
+      {
+        "id": 5210,
+        "name": "Prei",
+        "slug": "prei",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 5,
+        "topLevelImage": null,
+        "parents": [
+          10151
+        ],
+        "children": []
+      },
+      {
+        "id": 4806,
+        "name": "Knoflook",
+        "slug": "knoflook",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 5,
+        "topLevelImage": null,
+        "parents": [
+          10151,
+          1628
+        ],
+        "children": []
+      },
+      {
+        "id": 1577,
+        "name": "Sperziebonen",
+        "slug": "sperziebonen",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 8,
+        "topLevelImage": null,
+        "parents": [
+          1419
+        ],
+        "children": []
+      },
+      {
+        "id": 2715,
+        "name": "Haricots verts",
+        "slug": "haricots-verts",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 3,
+        "topLevelImage": null,
+        "parents": [
+          1419
+        ],
+        "children": []
+      },
+      {
+        "id": 2692,
+        "name": "Snijbonen",
+        "slug": "snijbonen",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 5,
+        "topLevelImage": null,
+        "parents": [
+          1419
+        ],
+        "children": []
+      },
+      {
+        "id": 6314,
+        "name": "Peultjes",
+        "slug": "peultjes",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 2,
+        "topLevelImage": null,
+        "parents": [
+          1419
+        ],
+        "children": []
+      },
+      {
+        "id": 2704,
+        "name": "Doperwten",
+        "slug": "doperwten",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 13,
+        "topLevelImage": null,
+        "parents": [
+          1419,
+          20896
+        ],
+        "children": []
+      },
+      {
+        "id": 20903,
+        "name": "Wortel en peen",
+        "slug": "wortel-en-peen",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 13,
+        "topLevelImage": null,
+        "parents": [
+          1709
+        ],
+        "children": []
+      },
+      {
+        "id": 2507,
+        "name": "Pompoen",
+        "slug": "pompoen",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 8,
+        "topLevelImage": null,
+        "parents": [
+          1709
+        ],
+        "children": []
+      },
+      {
+        "id": 5160,
+        "name": "Radijs",
+        "slug": "radijs",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 1,
+        "topLevelImage": null,
+        "parents": [
+          1709
+        ],
+        "children": []
+      },
+      {
+        "id": 2710,
+        "name": "Rode bieten",
+        "slug": "rode-bieten",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 6,
+        "topLevelImage": null,
+        "parents": [
+          1709
+        ],
+        "children": []
+      },
+      {
+        "id": 1245,
+        "name": "Knolselderij",
+        "slug": "knolselderij",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 1,
+        "topLevelImage": null,
+        "parents": [
+          1709
+        ],
+        "children": []
+      },
+      {
+        "id": 6137,
+        "name": "Pastinaak",
+        "slug": "pastinaak",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 1,
+        "topLevelImage": null,
+        "parents": [
+          1709
+        ],
+        "children": []
+      },
+      {
+        "id": 5193,
+        "name": "Bloemkool",
+        "slug": "bloemkool",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 11,
+        "topLevelImage": null,
+        "parents": [
+          5898
+        ],
+        "children": []
+      },
+      {
+        "id": 5195,
+        "name": "Broccoli",
+        "slug": "broccoli",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 7,
+        "topLevelImage": null,
+        "parents": [
+          5898
+        ],
+        "children": []
+      },
+      {
+        "id": 1586,
+        "name": "Spruitjes",
+        "slug": "spruitjes",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 4,
+        "topLevelImage": null,
+        "parents": [
+          5898
+        ],
+        "children": []
+      },
+      {
+        "id": 2682,
+        "name": "Asperges",
+        "slug": "asperges",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 2,
+        "topLevelImage": null,
+        "parents": [
+          1945
+        ],
+        "children": []
+      },
+      {
+        "id": 934,
+        "name": "Bleekselderij",
+        "slug": "bleekselderij",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 2,
+        "topLevelImage": null,
+        "parents": [
+          1945
+        ],
+        "children": []
+      },
+      {
+        "id": 1648,
+        "name": "Venkel",
+        "slug": "venkel",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 1,
+        "topLevelImage": null,
+        "parents": [
+          1945
+        ],
+        "children": []
+      },
+      {
+        "id": 2681,
+        "name": "Artisjok",
+        "slug": "artisjok",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 10,
+        "topLevelImage": null,
+        "parents": [
+          1945,
+          20907
+        ],
+        "children": []
+      },
+      {
+        "id": 2684,
+        "name": "Maiskolven",
+        "slug": "maiskolven",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 2,
+        "topLevelImage": null,
+        "parents": [
+          1945
+        ],
+        "children": []
+      },
+      {
+        "id": 19712,
+        "name": "Paddenstoelen",
+        "slug": "paddenstoelen",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 7,
+        "topLevelImage": null,
+        "parents": [
+          1385
+        ],
+        "children": []
+      },
+      {
+        "id": 2713,
+        "name": "Champignons",
+        "slug": "champignons",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 13,
+        "topLevelImage": null,
+        "parents": [
+          1385
+        ],
+        "children": []
+      },
+      {
+        "id": 5800,
+        "name": "Verse kruiden",
+        "slug": "verse-kruiden",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 26,
+        "topLevelImage": null,
+        "parents": [
+          1628,
+          20447
+        ],
+        "children": []
+      },
+      {
+        "id": 20904,
+        "name": "Gember en pepers",
+        "slug": "gember-en-pepers",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 7,
+        "topLevelImage": null,
+        "parents": [
+          1628
+        ],
+        "children": []
+      },
+      {
+        "id": 20896,
+        "name": "Peulvruchten, bonen, erwten",
+        "slug": "peulvruchten-bonen-erwten",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 201,
+        "topLevelImage": null,
+        "parents": [
+          2723,
+          1125
+        ],
+        "children": [
+          10641,
+          2720,
+          2719,
+          2699,
+          2711,
+          2702,
+          18759,
+          3041,
+          2721,
+          2696,
+          9609,
+          2404,
+          1622,
+          20900,
+          4022,
+          20901,
+          2408,
+          2704
+        ]
+      },
+      {
+        "id": 9438,
+        "name": "Mais conserven",
+        "slug": "mais-conserven",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 14,
+        "topLevelImage": null,
+        "parents": [
+          2723
+        ],
+        "children": []
+      },
+      {
+        "id": 10513,
+        "name": "Groentemix conserven",
+        "slug": "groentemix-conserven",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 31,
+        "topLevelImage": null,
+        "parents": [
+          2723
+        ],
+        "children": []
+      },
+      {
+        "id": 20906,
+        "name": "Sperziebonen-, snijbonenconserven",
+        "slug": "sperziebonen-snijbonenconserven",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 18,
+        "topLevelImage": null,
+        "parents": [
+          2723
+        ],
+        "children": [
+          4042,
+          2691,
+          1143
+        ]
+      },
+      {
+        "id": 20907,
+        "name": "Spinazie, spruiten, artisjok, koolsoorten conserven",
+        "slug": "spinazie-spruiten-artisjok-koolsoorten-conserven",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 29,
+        "topLevelImage": null,
+        "parents": [
+          2723
+        ],
+        "children": [
+          2694,
+          1458,
+          2681
+        ]
+      },
+      {
+        "id": 20909,
+        "name": "Wortelen, asperges, knollen, champignons conserven",
+        "slug": "wortelen-asperges-knollen-champignons-conserven",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 24,
+        "topLevelImage": null,
+        "parents": [
+          2723
+        ],
+        "children": [
+          1771,
+          926,
+          892,
+          2712
+        ]
+      },
+      {
+        "id": 9444,
+        "name": "Tomatenconserven",
+        "slug": "tomatenconserven",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 86,
+        "topLevelImage": null,
+        "parents": [
+          2723
+        ],
+        "children": [
+          9443,
+          9446,
+          10449,
+          1784,
+          2244,
+          1785
+        ]
+      },
+      {
+        "id": 10365,
+        "name": "Paprikaconserven",
+        "slug": "paprikaconserven",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 8,
+        "topLevelImage": null,
+        "parents": [
+          2723
+        ],
+        "children": []
+      },
+      {
+        "id": 2250,
+        "name": "Augurken, uitjes",
+        "slug": "augurken-uitjes",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 42,
+        "topLevelImage": null,
+        "parents": [
+          2723
+        ],
+        "children": [
+          896,
+          1630,
+          9442
+        ]
+      },
+      {
+        "id": 2228,
+        "name": "Kappertjes",
+        "slug": "kappertjes",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 12,
+        "topLevelImage": null,
+        "parents": [
+          2723
+        ],
+        "children": []
+      },
+      {
+        "id": 9684,
+        "name": "Jalapeno, pepers",
+        "slug": "jalapeno-pepers",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 12,
+        "topLevelImage": null,
+        "parents": [
+          4182,
+          2723
+        ],
+        "children": []
+      },
+      {
+        "id": 4524,
+        "name": "Turkse groente conserven",
+        "slug": "turkse-groente-conserven",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 8,
+        "topLevelImage": null,
+        "parents": [
+          4509,
+          2723
+        ],
+        "children": []
+      },
+      {
+        "id": 2506,
+        "name": "Groentemix (diepvries)",
+        "slug": "groentemix-diepvries",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 9,
+        "topLevelImage": null,
+        "parents": [
+          5883
+        ],
+        "children": []
+      },
+      {
+        "id": 1579,
+        "name": "Spinazie (diepvries)",
+        "slug": "spinazie-diepvries",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 13,
+        "topLevelImage": null,
+        "parents": [
+          2695,
+          5883
+        ],
+        "children": []
+      },
+      {
+        "id": 5196,
+        "name": "Broccoli (diepvries)",
+        "slug": "broccoli-diepvries",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 4,
+        "topLevelImage": null,
+        "parents": [
+          5883
+        ],
+        "children": []
+      },
+      {
+        "id": 4041,
+        "name": "Sperziebonen (diepvries)",
+        "slug": "sperziebonen-diepvries",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 5,
+        "topLevelImage": null,
+        "parents": [
+          5883
+        ],
+        "children": []
+      },
+      {
+        "id": 5194,
+        "name": "Bloemkool (diepvries)",
+        "slug": "bloemkool-diepvries",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 5,
+        "topLevelImage": null,
+        "parents": [
+          5883
+        ],
+        "children": []
+      },
+      {
+        "id": 4083,
+        "name": "Spruiten (diepvries)",
+        "slug": "spruiten-diepvries",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 1,
+        "topLevelImage": null,
+        "parents": [
+          5883
+        ],
+        "children": []
+      },
+      {
+        "id": 2688,
+        "name": "Rode kool (diepvries)",
+        "slug": "rode-kool-diepvries",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 3,
+        "topLevelImage": null,
+        "parents": [
+          5883
+        ],
+        "children": []
+      },
+      {
+        "id": 6318,
+        "name": "Edamame bonen (diepvries)",
+        "slug": "edamame-bonen-diepvries",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 4,
+        "topLevelImage": null,
+        "parents": [
+          5883
+        ],
+        "children": []
+      },
+      {
+        "id": 2697,
+        "name": "Tuinbonen (diepvries)",
+        "slug": "tuinbonen-diepvries",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 2,
+        "topLevelImage": null,
+        "parents": [
+          5883
+        ],
+        "children": []
+      },
+      {
+        "id": 9610,
+        "name": "Tuinerwten, velderwten (diepvries)",
+        "slug": "tuinerwten-velderwten-diepvries",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 5,
+        "topLevelImage": null,
+        "parents": [
+          5883
+        ],
+        "children": []
+      },
+      {
+        "id": 6324,
+        "name": "Doperwten/wortelen (diepvries)",
+        "slug": "doperwten-wortelen-diepvries",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 1,
+        "topLevelImage": null,
+        "parents": [
+          5883
+        ],
+        "children": []
+      },
+      {
+        "id": 5211,
+        "name": "Prei (diepvries)",
+        "slug": "prei-diepvries",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 1,
+        "topLevelImage": null,
+        "parents": [
+          5883
+        ],
+        "children": []
+      },
+      {
+        "id": 21044,
+        "name": "Avocado (diepvries)",
+        "slug": "avocado-diepvries",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 1,
+        "topLevelImage": null,
+        "parents": [
+          5883
+        ],
+        "children": []
+      },
+      {
+        "id": 44078,
+        "name": "Boerenkool (diepvries)",
+        "slug": "boerenkool-diepvries",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 2,
+        "topLevelImage": null,
+        "parents": [
+          5883
+        ],
+        "children": []
+      },
+      {
+        "id": 19796,
+        "name": "Soepgroente en pureersoepen",
+        "slug": "soepgroente-en-pureersoepen",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 6,
+        "topLevelImage": null,
+        "parents": [
+          1125
+        ],
+        "children": [
+          19711
+        ]
+      },
+      {
+        "id": 8551,
+        "name": "Groentepakket",
+        "slug": "groentepakket",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 106,
+        "topLevelImage": null,
+        "parents": [
+          1125
+        ],
+        "children": [
+          8552
+        ]
+      },
+      {
+        "id": 18165,
+        "name": "Complete verspakketten",
+        "slug": "complete-verspakketten",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 32,
+        "topLevelImage": null,
+        "parents": [
+          18160
+        ],
+        "children": []
+      },
+      {
+        "id": 12182,
+        "name": "Gesneden verspakketten",
+        "slug": "gesneden-verspakketten",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 31,
+        "topLevelImage": null,
+        "parents": [
+          18160
+        ],
+        "children": []
+      },
+      {
+        "id": 43961,
+        "name": "Ongesneden verspakketten",
+        "slug": "ongesneden-verspakketten",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 21,
+        "topLevelImage": null,
+        "parents": [
+          18160
+        ],
+        "children": []
+      },
+      {
+        "id": 5253,
+        "name": "Kruimige aardappelen",
+        "slug": "kruimige-aardappelen",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 4,
+        "topLevelImage": null,
+        "parents": [
+          2341
+        ],
+        "children": []
+      },
+      {
+        "id": 5255,
+        "name": "Iets kruimige aardappelen",
+        "slug": "iets-kruimige-aardappelen",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 6,
+        "topLevelImage": null,
+        "parents": [
+          2341
+        ],
+        "children": []
+      },
+      {
+        "id": 5274,
+        "name": "Vastkokende aardappelen",
+        "slug": "vastkokende-aardappelen",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 5,
+        "topLevelImage": null,
+        "parents": [
+          2341
+        ],
+        "children": []
+      },
+      {
+        "id": 5283,
+        "name": "Krieltjes ongeschild",
+        "slug": "krieltjes-ongeschild",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 4,
+        "topLevelImage": null,
+        "parents": [
+          2341,
+          5243
+        ],
+        "children": []
+      },
+      {
+        "id": 6368,
+        "name": "Aardappelpartjes",
+        "slug": "aardappelpartjes",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 6,
+        "topLevelImage": null,
+        "parents": [
+          10942
+        ],
+        "children": []
+      },
+      {
+        "id": 1112,
+        "name": "Aardappelschijfjes",
+        "slug": "aardappelschijfjes",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 3,
+        "topLevelImage": null,
+        "parents": [
+          10942
+        ],
+        "children": []
+      },
+      {
+        "id": 10944,
+        "name": "Stamppot aardappelen",
+        "slug": "stamppot-aardappelen",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 4,
+        "topLevelImage": null,
+        "parents": [
+          10942
+        ],
+        "children": []
+      },
+      {
+        "id": 1777,
+        "name": "Krieltjes geschild",
+        "slug": "krieltjes-geschild",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 9,
+        "topLevelImage": null,
+        "parents": [
+          10942,
+          5243
+        ],
+        "children": []
+      },
+      {
+        "id": 2693,
+        "name": "Spinazie (vers)",
+        "slug": "spinazie-vers",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 7,
+        "topLevelImage": null,
+        "parents": [
+          2695
+        ],
+        "children": []
+      },
+      {
+        "id": 2694,
+        "name": "Spinazie (conserven)",
+        "slug": "spinazie-conserven",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 6,
+        "topLevelImage": null,
+        "parents": [
+          2695,
+          20907
+        ],
+        "children": []
+      },
+      {
+        "id": 1580,
+        "name": "Spitskool",
+        "slug": "spitskool",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 5,
+        "topLevelImage": null,
+        "parents": [
+          1765
+        ],
+        "children": []
+      },
+      {
+        "id": 1390,
+        "name": "Paksoi",
+        "slug": "paksoi",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 2,
+        "topLevelImage": null,
+        "parents": [
+          1765
+        ],
+        "children": []
+      },
+      {
+        "id": 2689,
+        "name": "Rode kool",
+        "slug": "rode-kool",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 3,
+        "topLevelImage": null,
+        "parents": [
+          1765
+        ],
+        "children": []
+      },
+      {
+        "id": 1699,
+        "name": "Witte kool, Chinese kool en koolrabi",
+        "slug": "witte-kool-chinese-kool-en-koolrabi",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 4,
+        "topLevelImage": null,
+        "parents": [
+          1765
+        ],
+        "children": []
+      },
+      {
+        "id": 5197,
+        "name": "Boerenkool",
+        "slug": "boerenkool",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 7,
+        "topLevelImage": null,
+        "parents": [
+          1765
+        ],
+        "children": []
+      },
+      {
+        "id": 5200,
+        "name": "Zuurkool",
+        "slug": "zuurkool",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 6,
+        "topLevelImage": null,
+        "parents": [
+          1765
+        ],
+        "children": []
+      },
+      {
+        "id": 10641,
+        "name": "Gedroogde peulvruchten",
+        "slug": "gedroogde-peulvruchten",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 8,
+        "topLevelImage": null,
+        "parents": [
+          20896,
+          10507
+        ],
+        "children": []
+      },
+      {
+        "id": 2720,
+        "name": "Kikkererwten",
+        "slug": "kikkererwten",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 26,
+        "topLevelImage": null,
+        "parents": [
+          20896,
+          10507
+        ],
+        "children": []
+      },
+      {
+        "id": 2719,
+        "name": "Kidney bonen",
+        "slug": "kidney-bonen",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 23,
+        "topLevelImage": null,
+        "parents": [
+          20896
+        ],
+        "children": []
+      },
+      {
+        "id": 2699,
+        "name": "Witte bonen",
+        "slug": "witte-bonen",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 21,
+        "topLevelImage": null,
+        "parents": [
+          20896,
+          10507
+        ],
+        "children": []
+      },
+      {
+        "id": 2711,
+        "name": "Bruine bonen",
+        "slug": "bruine-bonen",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 13,
+        "topLevelImage": null,
+        "parents": [
+          20896,
+          10507
+        ],
+        "children": []
+      },
+      {
+        "id": 2702,
+        "name": "Zwarte bonen",
+        "slug": "zwarte-bonen",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 15,
+        "topLevelImage": null,
+        "parents": [
+          20896,
+          10507
+        ],
+        "children": []
+      },
+      {
+        "id": 18759,
+        "name": "Edamame bonen",
+        "slug": "edamame-bonen",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 4,
+        "topLevelImage": null,
+        "parents": [
+          20896,
+          10507
+        ],
+        "children": []
+      },
+      {
+        "id": 3041,
+        "name": "Limabonen",
+        "slug": "limabonen",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 3,
+        "topLevelImage": null,
+        "parents": [
+          20896,
+          10507
+        ],
+        "children": []
+      },
+      {
+        "id": 2721,
+        "name": "Linzen",
+        "slug": "linzen",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 25,
+        "topLevelImage": null,
+        "parents": [
+          20896,
+          10507
+        ],
+        "children": []
+      },
+      {
+        "id": 2696,
+        "name": "Spliterwten",
+        "slug": "spliterwten",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 3,
+        "topLevelImage": null,
+        "parents": [
+          20896,
+          10507
+        ],
+        "children": []
+      },
+      {
+        "id": 9609,
+        "name": "Cannellini bonen",
+        "slug": "cannellini-bonen",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 6,
+        "topLevelImage": null,
+        "parents": [
+          20896,
+          10507
+        ],
+        "children": []
+      },
+      {
+        "id": 2404,
+        "name": "Chilibonen",
+        "slug": "chilibonen",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 7,
+        "topLevelImage": null,
+        "parents": [
+          20896,
+          10507
+        ],
+        "children": []
+      },
+      {
+        "id": 1622,
+        "name": "Tuinbonen",
+        "slug": "tuinbonen",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 8,
+        "topLevelImage": null,
+        "parents": [
+          20896,
+          10507
+        ],
+        "children": []
+      },
+      {
+        "id": 4022,
+        "name": "Borlotti bonen",
+        "slug": "borlotti-bonen",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 1,
+        "topLevelImage": null,
+        "parents": [
+          20896,
+          10507
+        ],
+        "children": []
+      },
+      {
+        "id": 20901,
+        "name": "Kapucijners en velderwten",
+        "slug": "kapucijners-en-velderwten",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 11,
+        "topLevelImage": null,
+        "parents": [
+          20896
+        ],
+        "children": []
+      },
+      {
+        "id": 2408,
+        "name": "Bonenschotel en bonenmix",
+        "slug": "bonenschotel-en-bonenmix",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 14,
+        "topLevelImage": null,
+        "parents": [
+          20896,
+          10507
+        ],
+        "children": []
+      },
+      {
+        "id": 4042,
+        "name": "Sperziebonen (conserven)",
+        "slug": "sperziebonen-conserven",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 12,
+        "topLevelImage": null,
+        "parents": [
+          20906,
+          10507
+        ],
+        "children": []
+      },
+      {
+        "id": 2691,
+        "name": "Snijbonen (conserven)",
+        "slug": "snijbonen-conserven",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 3,
+        "topLevelImage": null,
+        "parents": [
+          20906,
+          10507
+        ],
+        "children": []
+      },
+      {
+        "id": 1143,
+        "name": "Haricots verts (conserven)",
+        "slug": "haricots-verts-conserven",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 3,
+        "topLevelImage": null,
+        "parents": [
+          20906,
+          10507
+        ],
+        "children": []
+      },
+      {
+        "id": 1458,
+        "name": "Rode kool (conserven)",
+        "slug": "rode-kool-conserven",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 13,
+        "topLevelImage": null,
+        "parents": [
+          20907
+        ],
+        "children": []
+      },
+      {
+        "id": 1771,
+        "name": "Wortelen (conserven)",
+        "slug": "wortelen-conserven",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 8,
+        "topLevelImage": null,
+        "parents": [
+          20909
+        ],
+        "children": []
+      },
+      {
+        "id": 926,
+        "name": "Bietjes (conserven)",
+        "slug": "bietjes-conserven",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 11,
+        "topLevelImage": null,
+        "parents": [
+          20909
+        ],
+        "children": []
+      },
+      {
+        "id": 892,
+        "name": "Asperges (conserven)",
+        "slug": "asperges-conserven",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 3,
+        "topLevelImage": null,
+        "parents": [
+          20909
+        ],
+        "children": []
+      },
+      {
+        "id": 2712,
+        "name": "Champignons (conserven)",
+        "slug": "champignons-conserven",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 2,
+        "topLevelImage": null,
+        "parents": [
+          20909
+        ],
+        "children": []
+      },
+      {
+        "id": 9443,
+        "name": "Gezeefde tomaten, frito, passata",
+        "slug": "gezeefde-tomaten-frito-passata",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 32,
+        "topLevelImage": null,
+        "parents": [
+          19595,
+          9444
+        ],
+        "children": []
+      },
+      {
+        "id": 9446,
+        "name": "Gepelde tomaten",
+        "slug": "gepelde-tomaten",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 10,
+        "topLevelImage": null,
+        "parents": [
+          19595,
+          9444
+        ],
+        "children": []
+      },
+      {
+        "id": 10449,
+        "name": "Tomatenpulp",
+        "slug": "tomatenpulp",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 12,
+        "topLevelImage": null,
+        "parents": [
+          19595,
+          9444
+        ],
+        "children": []
+      },
+      {
+        "id": 1784,
+        "name": "Tomatenblokjes",
+        "slug": "tomatenblokjes",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 11,
+        "topLevelImage": null,
+        "parents": [
+          19595,
+          9444
+        ],
+        "children": []
+      },
+      {
+        "id": 2244,
+        "name": "Tomatenpuree",
+        "slug": "tomatenpuree",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 13,
+        "topLevelImage": null,
+        "parents": [
+          19595,
+          9444
+        ],
+        "children": []
+      },
+      {
+        "id": 1785,
+        "name": "Zongedroogde tomaten",
+        "slug": "zongedroogde-tomaten",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 8,
+        "topLevelImage": null,
+        "parents": [
+          19595,
+          9444
+        ],
+        "children": []
+      },
+      {
+        "id": 896,
+        "name": "Augurken",
+        "slug": "augurken",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 32,
+        "topLevelImage": null,
+        "parents": [
+          2250
+        ],
+        "children": []
+      },
+      {
+        "id": 1630,
+        "name": "Amsterdamse uien",
+        "slug": "amsterdamse-uien",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 7,
+        "topLevelImage": null,
+        "parents": [
+          2250
+        ],
+        "children": []
+      },
+      {
+        "id": 9442,
+        "name": "Zilveruitjes",
+        "slug": "zilveruitjes",
+        "active": true,
+        "ageCheck": false,
+        "totalProductCount": 3,
+        "topLevelImage": null,
+        "parents": [
+          2250
+        ],
+        "children": []
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "data": {
+    "productOtherSorts": [
+      {
+        "id": 594895,
+        "title": "AH Halfvolle zuiveldrink",
+        "salesUnitSize": "1 l"
+      },
+      {
+        "id": 33691,
+        "title": "AH Halfvolle melk",
+        "salesUnitSize": "0,5 l"
+      },
+      {
+        "id": 33693,
+        "title": "AH Halfvolle melk",
+        "salesUnitSize": "1,5 l"
+      },
+      {
+        "id": 121577,
+        "title": "AH Halfvolle melkdrank extra calcium",
+        "salesUnitSize": "1 l"
+      }
+    ]
+  }
+}

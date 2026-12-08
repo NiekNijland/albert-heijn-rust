@@ -1,0 +1,311 @@
+{
+  "data": {
+    "product": {
+      "id": 129400,
+      "hqId": 571118,
+      "title": "AH Avocado eetrijp",
+      "brand": "AH",
+      "category": "Groente, aardappelen/Avocado",
+      "summary": "Avocado is een zachte en romige vrucht. Lekker in een salade of\n\t\t\t\t  op brood. Avocado is het hoofdingredient voor het maken van verse guacamole.",
+      "highlights": [
+        "Smaak: De avocado heeft een zacht en romige \t\t\t\t\t\tsmaak.",
+        "Bewaren: In de koelkast."
+      ],
+      "highlight": null,
+      "additionalInformation": null,
+      "icons": [
+        "NUTRISCORE_A",
+        "AVAILABLE_IN_STORE"
+      ],
+      "salesUnitSize": "2 stuks",
+      "webPath": "/producten/product/wi129400/ah-avocado-eetrijp",
+      "ageCheck": false,
+      "privateLabel": true,
+      "isSponsored": null,
+      "isSample": false,
+      "minBestBeforeDays": 2,
+      "isDeactivated": false,
+      "isMedicine": false,
+      "isMedicalDevice": false,
+      "shopType": "AH",
+      "priceV2": {
+        "now": {
+          "amount": 3.19,
+          "formattedV2": "€3.19"
+        },
+        "was": {
+          "amount": 3.19
+        },
+        "unitInfo": null,
+        "discount": null,
+        "promotionLabel": null
+      },
+      "availability": {
+        "isOrderable": true,
+        "isVisible": true,
+        "availabilityLabel": null,
+        "maxUnits": null,
+        "online": {
+          "status": "AVAILABLE"
+        },
+        "offline": {
+          "status": "AVAILABLE"
+        },
+        "unavailableForOrder": null
+      },
+      "imagePack": [
+        {
+          "small": {
+            "url": "https://static.ah.nl/dam/product/AHI_43545239393339323834?revLabel=1&rendition=200x200_WEBP&fileType=binary",
+            "width": 200,
+            "height": 200
+          },
+          "medium": {
+            "url": "https://static.ah.nl/dam/product/AHI_43545239393339323834?revLabel=1&rendition=400x400_WEBP&fileType=binary",
+            "width": 400,
+            "height": 400
+          },
+          "large": {
+            "url": "https://static.ah.nl/dam/product/AHI_43545239393339323834?revLabel=1&rendition=800x800_WEBP&fileType=binary",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "small": {
+            "url": "https://static.ah.nl/dam/product/AHI_4354523130323031353339?revLabel=1&rendition=200x200_WEBP&fileType=binary",
+            "width": 200,
+            "height": 200
+          },
+          "medium": {
+            "url": "https://static.ah.nl/dam/product/AHI_4354523130323031353339?revLabel=1&rendition=400x400_WEBP&fileType=binary",
+            "width": 400,
+            "height": 400
+          },
+          "large": {
+            "url": "https://static.ah.nl/dam/product/AHI_4354523130323031353339?revLabel=1&rendition=800x800_WEBP&fileType=binary",
+            "width": 800,
+            "height": 800
+          }
+        }
+      ],
+      "taxonomyPath": [
+        {
+          "id": 6401,
+          "name": "Groente, aardappelen",
+          "slugifiedName": "groente-aardappelen",
+          "active": true
+        },
+        {
+          "id": 5897,
+          "name": "Komkommer, tomaten, avocado",
+          "slugifiedName": "komkommer-tomaten-avocado",
+          "active": true
+        },
+        {
+          "id": 900,
+          "name": "Avocado",
+          "slugifiedName": "avocado",
+          "active": true
+        }
+      ],
+      "tradeItem": {
+        "gtin": "08710400388142",
+        "gln": "8722800000012",
+        "contents": {
+          "netContents": [
+            "2.0 Stuks"
+          ],
+          "servingSize": "1 stuk(s)",
+          "drainedWeight": null,
+          "servingsPerPackage": null,
+          "statement": null,
+          "eMark": false
+        },
+        "ingredients": {
+          "statement": "Ingrediënten: \nWaarvan toegevoegde suikers 0.00g per 100 gram en waarvan toegevoegd zout 0.00g per 100 gram",
+          "nonfoodIngredientStatement": null,
+          "allergens": {
+            "list": null,
+            "contains": null,
+            "mayContain": null,
+            "freeFrom": [
+              "Schaaldieren",
+              "Eieren",
+              "Vis",
+              "Melk",
+              "Pinda's",
+              "Sesamzaad",
+              "Sulfieten",
+              "Glutenbevattende Granen",
+              "Soja",
+              "Selderij",
+              "Mosterd",
+              "Gerst",
+              "Khorasan",
+              "Haver",
+              "Spelt",
+              "Lactose",
+              "Lupine",
+              "Rogge",
+              "Amandel",
+              "Cashewnoot",
+              "Hazelnoot",
+              "Macadamianoot",
+              "Pecannoot",
+              "Paranoot",
+              "Pistachenoot",
+              "Walnoot",
+              "Weekdieren",
+              "Tarwe"
+            ]
+          }
+        },
+        "nutritions": [
+          {
+            "basisQuantity": "100.0 Gram",
+            "basisQuantityDescription": "1 stuk(s)",
+            "servingSize": "100.0 Gram",
+            "servingSizeDescription": "1 stuk(s)",
+            "preparationState": "Onbereide",
+            "dailyValueIntakeReference": "Referentie-inname van een gemiddelde volwassene is 8400 kJ / 2000 kcal",
+            "nutrients": [
+              {
+                "type": "ENER-",
+                "name": "Energie",
+                "value": "755.0 kJ (183.0 kcal)",
+                "superscript": null,
+                "dailyValue": null
+              },
+              {
+                "type": "FAT",
+                "name": "Vet",
+                "value": "18.0 g",
+                "superscript": null,
+                "dailyValue": null
+              },
+              {
+                "type": "FASAT",
+                "name": "waarvan verzadigd",
+                "value": "2.1 g",
+                "superscript": null,
+                "dailyValue": null
+              },
+              {
+                "type": "X_FUNS",
+                "name": "waarvan onverzadigd",
+                "value": "15.0 g",
+                "superscript": null,
+                "dailyValue": null
+              },
+              {
+                "type": "CHOAVL",
+                "name": "Koolhydraten",
+                "value": "1.8 g",
+                "superscript": null,
+                "dailyValue": null
+              },
+              {
+                "type": "SUGAR-",
+                "name": "waarvan suikers",
+                "value": "0.5 g",
+                "superscript": null,
+                "dailyValue": null
+              },
+              {
+                "type": "FIBTG",
+                "name": "Voedingsvezel",
+                "value": "3.1 g",
+                "superscript": null,
+                "dailyValue": null
+              },
+              {
+                "type": "PRO-",
+                "name": "Eiwitten",
+                "value": "2.0 g",
+                "superscript": null,
+                "dailyValue": null
+              },
+              {
+                "type": "SALTEQ",
+                "name": "Zout",
+                "value": "0.03 g",
+                "superscript": null,
+                "dailyValue": null
+              },
+              {
+                "type": "VITB6-",
+                "name": "Vitamine B6 / Pyridoxine",
+                "value": "0.32 mg",
+                "superscript": null,
+                "dailyValue": "22.0%"
+              },
+              {
+                "type": "VITE-",
+                "name": "Vitamine E",
+                "value": "2.7 mg",
+                "superscript": null,
+                "dailyValue": "22.0%"
+              },
+              {
+                "type": "VITK",
+                "name": "Vitamine K",
+                "value": "21.0 µg",
+                "superscript": null,
+                "dailyValue": "28.0%"
+              },
+              {
+                "type": "CU",
+                "name": "Koper",
+                "value": "0.3 mg",
+                "superscript": null,
+                "dailyValue": "30.0%"
+              },
+              {
+                "type": "K",
+                "name": "Kalium/Potassium",
+                "value": "429.0 mg",
+                "superscript": null,
+                "dailyValue": "21.0%"
+              }
+            ]
+          }
+        ],
+        "storage": {
+          "lifeSpan": []
+        },
+        "origin": {
+          "provenance": [
+            "Klasse: 1",
+            "#Maand;\tOorsprong",
+            "#Januari;\tChili / Colombia / Marokko / Spanje",
+            "#Februari;\tChili / Colombia / Marokko / Spanje",
+            "#Maart;\tChili / Colombia / Marokko / Spanje",
+            "#April;\tColombia / Peru / Spanje / Zuid-Afrika",
+            "#Mei;\tColombia / Peru / Zuid-Afrika",
+            "#Juni;\tColombia / Peru / Zuid-Afrika",
+            "#Juli;\tColombia / Peru / Zuid-Afrika",
+            "#Augustus;\tColombia / Peru / Zuid-Afrika",
+            "#September;\tColombia / Peru / Zuid-Afrika",
+            "#Oktober;\tChili / Colombia / Zuid-Afrika",
+            "#November;\tChili / Colombia / Zuid-Afrika",
+            "#December;\tChili / Colombia / Zuid-Afrika",
+            "Het land van oorsprong kan door onvoorziene omstandigheden afwijken van deze kalender."
+          ]
+        },
+        "usage": {
+          "ageDescription": null,
+          "servingSuggestion": "",
+          "precautions": null
+        },
+        "contact": {
+          "name": "Verpakt voor: Albert Heijn B.V.",
+          "address": "Provincialeweg 11, 1506 MA ZAANDAM, Nederland"
+        },
+        "marketing": {
+          "description": null
+        }
+      }
+    }
+  }
+}

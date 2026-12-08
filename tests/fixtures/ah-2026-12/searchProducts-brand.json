@@ -1,0 +1,831 @@
+{
+  "data": {
+    "searchProducts": {
+      "totalFound": 11,
+      "searchId": "01M997SA98K2ZCEA2FJ1K5QTVY",
+      "products": [
+        {
+          "id": 127496,
+          "title": "Old Amsterdam Oud 48+ plakken",
+          "brand": "Old Amsterdam",
+          "salesUnitSize": "ca. 205 g",
+          "icons": [
+            "NUTRISCORE_D",
+            "AVAILABLE_IN_STORE"
+          ],
+          "priceV2": {
+            "now": {
+              "amount": 5.81
+            },
+            "was": {
+              "amount": 5.81
+            },
+            "discount": null
+          },
+          "availability": {
+            "isOrderable": true
+          },
+          "imagePack": [
+            {
+              "small": {
+                "url": "https://static.ah.nl/dam/product/AHI_5f695f334c717446542d6d68476664462d486a327251?revLabel=1&rendition=200x200_WEBP&fileType=binary",
+                "width": 200,
+                "height": 200
+              }
+            }
+          ]
+        },
+        {
+          "id": 224071,
+          "title": "Old Amsterdam Oud 35+ plakken",
+          "brand": "Old Amsterdam",
+          "salesUnitSize": "ca. 210 g",
+          "icons": [
+            "NUTRISCORE_D",
+            "VEGETARIAN",
+            "AVAILABLE_IN_STORE"
+          ],
+          "priceV2": {
+            "now": {
+              "amount": 5.93
+            },
+            "was": {
+              "amount": 5.93
+            },
+            "discount": null
+          },
+          "availability": {
+            "isOrderable": true
+          },
+          "imagePack": [
+            {
+              "small": {
+                "url": "https://static.ah.nl/dam/product/AHI_526a68326871434154714b3565666c7a755532656977?revLabel=1&rendition=200x200_WEBP&fileType=binary",
+                "width": 200,
+                "height": 200
+              }
+            }
+          ]
+        },
+        {
+          "id": 605408,
+          "title": "Old Amsterdam Extra intens borrelstuk",
+          "brand": "Old Amsterdam",
+          "salesUnitSize": "150 g",
+          "icons": [
+            "NUTRISCORE_E",
+            "VEGETARIAN",
+            "AVAILABLE_IN_STORE"
+          ],
+          "priceV2": {
+            "now": {
+              "amount": 4.99
+            },
+            "was": {
+              "amount": 4.99
+            },
+            "discount": null
+          },
+          "availability": {
+            "isOrderable": true
+          },
+          "imagePack": [
+            {
+              "small": {
+                "url": "https://static.ah.nl/dam/product/AHI_6c4d4232546f654c52662d5072594d646332346e7277?revLabel=1&rendition=200x200_WEBP&fileType=binary",
+                "width": 200,
+                "height": 200
+              }
+            }
+          ]
+        },
+        {
+          "id": 188808,
+          "title": "Old Amsterdam Oud 48+ stuk",
+          "brand": "Old Amsterdam",
+          "salesUnitSize": "ca. 360 g",
+          "icons": [
+            "NUTRISCORE_D",
+            "VEGETARIAN",
+            "AVAILABLE_IN_STORE"
+          ],
+          "priceV2": {
+            "now": {
+              "amount": 8.35
+            },
+            "was": {
+              "amount": 8.35
+            },
+            "discount": null
+          },
+          "availability": {
+            "isOrderable": true
+          },
+          "imagePack": [
+            {
+              "small": {
+                "url": "https://static.ah.nl/dam/product/AHI_5f2d615f304f614d52767962334a3235787349557967?revLabel=1&rendition=200x200_WEBP&fileType=binary",
+                "width": 200,
+                "height": 200
+              }
+            }
+          ]
+        },
+        {
+          "id": 224072,
+          "title": "Old Amsterdam Oud 35+ stuk",
+          "brand": "Old Amsterdam",
+          "salesUnitSize": "ca. 340 g",
+          "icons": [
+            "NUTRISCORE_D",
+            "AVAILABLE_IN_STORE"
+          ],
+          "priceV2": {
+            "now": {
+              "amount": 8.33
+            },
+            "was": {
+              "amount": 8.33
+            },
+            "discount": null
+          },
+          "availability": {
+            "isOrderable": true
+          },
+          "imagePack": [
+            {
+              "small": {
+                "url": "https://static.ah.nl/dam/product/AHI_4f6738336f33756e514f714458485043357033353367?revLabel=1&rendition=200x200_WEBP&fileType=binary",
+                "width": 200,
+                "height": 200
+              }
+            }
+          ]
+        }
+      ],
+      "facets": {
+        "facets": [
+          {
+            "label": "taxonomy.nodes",
+            "name": "Soort",
+            "type": "SINGLE",
+            "options": [
+              {
+                "name": "Belegen kaas (plakken)",
+                "value": 1921,
+                "matches": 1,
+                "selected": false
+              },
+              {
+                "name": "Oude kaas (plakken)",
+                "value": 1922,
+                "matches": 6,
+                "selected": false
+              },
+              {
+                "name": "Oude kaas (stuk)",
+                "value": 4646,
+                "matches": 4,
+                "selected": false
+              },
+              {
+                "name": "Plakken kaas",
+                "value": 8444,
+                "matches": 7,
+                "selected": false
+              },
+              {
+                "name": "Stukken kaas",
+                "value": 8572,
+                "matches": 4,
+                "selected": false
+              }
+            ]
+          },
+          {
+            "label": "product.properties.dieet",
+            "name": "Dieet",
+            "type": "MULTIPLE",
+            "options": [
+              {
+                "name": "Laag suiker",
+                "value": "laag-suiker",
+                "matches": 11,
+                "selected": false
+              },
+              {
+                "name": "Vegetarisch",
+                "value": "vegetarisch",
+                "matches": 8,
+                "selected": false
+              }
+            ]
+          },
+          {
+            "label": "product.properties.allergie",
+            "name": "Allergie",
+            "type": "MULTIPLE",
+            "options": [
+              {
+                "name": "Zonder eieren",
+                "value": "zonder-eieren",
+                "matches": 11,
+                "selected": false
+              },
+              {
+                "name": "Zonder gluten",
+                "value": "zonder-gluten",
+                "matches": 11,
+                "selected": false
+              },
+              {
+                "name": "Zonder noten",
+                "value": "zonder-noten",
+                "matches": 11,
+                "selected": false
+              },
+              {
+                "name": "Zonder pinda's",
+                "value": "zonder-pindas",
+                "matches": 11,
+                "selected": false
+              },
+              {
+                "name": "Zonder schelpdieren",
+                "value": "zonder-schelpdieren",
+                "matches": 11,
+                "selected": false
+              },
+              {
+                "name": "Zonder soja",
+                "value": "zonder-soja",
+                "matches": 11,
+                "selected": false
+              },
+              {
+                "name": "Zonder lactose",
+                "value": "zonder-lactose",
+                "matches": 3,
+                "selected": false
+              }
+            ]
+          },
+          {
+            "label": "product.brand.name",
+            "name": "Merk",
+            "type": "SINGLE",
+            "options": [
+              {
+                "name": "AH",
+                "value": "ah",
+                "matches": 100,
+                "selected": false
+              },
+              {
+                "name": "AH Biologisch",
+                "value": "ah-biologisch",
+                "matches": 17,
+                "selected": false
+              },
+              {
+                "name": "AH Excellent",
+                "value": "ah-excellent",
+                "matches": 11,
+                "selected": false
+              },
+              {
+                "name": "AH Glutenvrij",
+                "value": "ah-glutenvrij",
+                "matches": 4,
+                "selected": false
+              },
+              {
+                "name": "AH Terra",
+                "value": "ah-terra",
+                "matches": 9,
+                "selected": false
+              },
+              {
+                "name": "AH Zaanlander",
+                "value": "ah-zaanlander",
+                "matches": 38,
+                "selected": false
+              },
+              {
+                "name": "Ajinomoto",
+                "value": "ajinomoto",
+                "matches": 1,
+                "selected": false
+              },
+              {
+                "name": "Ankly",
+                "value": "ankly",
+                "matches": 1,
+                "selected": false
+              },
+              {
+                "name": "Beemster",
+                "value": "beemster",
+                "matches": 27,
+                "selected": false
+              },
+              {
+                "name": "BioToday",
+                "value": "biotoday",
+                "matches": 1,
+                "selected": false
+              },
+              {
+                "name": "Bolletje",
+                "value": "bolletje",
+                "matches": 1,
+                "selected": false
+              },
+              {
+                "name": "Boursin",
+                "value": "boursin",
+                "matches": 1,
+                "selected": false
+              },
+              {
+                "name": "De Zaanse Hoeve",
+                "value": "de-zaanse-hoeve",
+                "matches": 22,
+                "selected": false
+              },
+              {
+                "name": "Edam",
+                "value": "edam",
+                "matches": 1,
+                "selected": false
+              },
+              {
+                "name": "Ella's kitchen",
+                "value": "ella-s-kitchen",
+                "matches": 2,
+                "selected": false
+              },
+              {
+                "name": "Emmi",
+                "value": "emmi",
+                "matches": 4,
+                "selected": false
+              },
+              {
+                "name": "Grand' Italia",
+                "value": "grand-italia",
+                "matches": 1,
+                "selected": false
+              },
+              {
+                "name": "Knorr",
+                "value": "knorr",
+                "matches": 2,
+                "selected": false
+              },
+              {
+                "name": "Kwekkeboom",
+                "value": "kwekkeboom",
+                "matches": 3,
+                "selected": false
+              },
+              {
+                "name": "Leerdammer",
+                "value": "leerdammer",
+                "matches": 4,
+                "selected": false
+              },
+              {
+                "name": "Maaslander",
+                "value": "maaslander",
+                "matches": 3,
+                "selected": false
+              },
+              {
+                "name": "Maggi",
+                "value": "maggi",
+                "matches": 1,
+                "selected": false
+              },
+              {
+                "name": "Marhaba",
+                "value": "marhaba",
+                "matches": 1,
+                "selected": false
+              },
+              {
+                "name": "Milner",
+                "value": "milner",
+                "matches": 9,
+                "selected": false
+              },
+              {
+                "name": "MinusL",
+                "value": "minusl",
+                "matches": 1,
+                "selected": false
+              },
+              {
+                "name": "Mora",
+                "value": "mora",
+                "matches": 3,
+                "selected": false
+              },
+              {
+                "name": "Mousline",
+                "value": "mousline",
+                "matches": 1,
+                "selected": false
+              },
+              {
+                "name": "Old Amsterdam",
+                "value": "old-amsterdam",
+                "matches": 11,
+                "selected": true
+              },
+              {
+                "name": "Paolo",
+                "value": "paolo",
+                "matches": 1,
+                "selected": false
+              },
+              {
+                "name": "Polderkaas",
+                "value": "polderkaas",
+                "matches": 1,
+                "selected": false
+              },
+              {
+                "name": "Président",
+                "value": "president",
+                "matches": 1,
+                "selected": false
+              },
+              {
+                "name": "Rotterdamsche Oude",
+                "value": "rotterdamsche-oude",
+                "matches": 1,
+                "selected": false
+              },
+              {
+                "name": "Silifke",
+                "value": "silifke",
+                "matches": 1,
+                "selected": false
+              },
+              {
+                "name": "TastyBasics",
+                "value": "tastybasics",
+                "matches": 1,
+                "selected": false
+              },
+              {
+                "name": "The Frosbro's",
+                "value": "the-frosbro-s",
+                "matches": 1,
+                "selected": false
+              },
+              {
+                "name": "Topking",
+                "value": "topking",
+                "matches": 2,
+                "selected": false
+              },
+              {
+                "name": "Violife",
+                "value": "violife",
+                "matches": 2,
+                "selected": false
+              },
+              {
+                "name": "Wagner",
+                "value": "wagner",
+                "matches": 1,
+                "selected": false
+              },
+              {
+                "name": "Wahid",
+                "value": "wahid",
+                "matches": 2,
+                "selected": false
+              },
+              {
+                "name": "Westfrieschlander",
+                "value": "westfrieschlander",
+                "matches": 2,
+                "selected": false
+              },
+              {
+                "name": "Westzaner",
+                "value": "westzaner",
+                "matches": 1,
+                "selected": false
+              },
+              {
+                "name": "Wyngaard",
+                "value": "wyngaard",
+                "matches": 3,
+                "selected": false
+              },
+              {
+                "name": "Zanetti",
+                "value": "zanetti",
+                "matches": 2,
+                "selected": false
+              }
+            ]
+          },
+          {
+            "label": "product.properties.vetgehalte",
+            "name": "Vetgehalte",
+            "type": "MULTIPLE",
+            "options": [
+              {
+                "name": "48+",
+                "value": "48",
+                "matches": 8,
+                "selected": false
+              },
+              {
+                "name": "35+",
+                "value": "35",
+                "matches": 3,
+                "selected": false
+              }
+            ]
+          },
+          {
+            "label": "product.properties.vorm",
+            "name": "Vorm",
+            "type": "MULTIPLE",
+            "options": [
+              {
+                "name": "Plak",
+                "value": "plak",
+                "matches": 7,
+                "selected": false
+              },
+              {
+                "name": "Stuk",
+                "value": "stuk",
+                "matches": 4,
+                "selected": false
+              }
+            ]
+          },
+          {
+            "label": "product.properties.rijping",
+            "name": "Rijping",
+            "type": "SINGLE",
+            "options": [
+              {
+                "name": "oud",
+                "value": "oud",
+                "matches": 10,
+                "selected": false
+              },
+              {
+                "name": "belegen",
+                "value": "belegen",
+                "matches": 1,
+                "selected": false
+              }
+            ]
+          },
+          {
+            "label": "product.properties.nutri-score",
+            "name": "Nutri-Score",
+            "type": "MULTIPLE",
+            "options": [
+              {
+                "name": "Score D",
+                "value": "d",
+                "matches": 9,
+                "selected": false
+              },
+              {
+                "name": "Score E",
+                "value": "e",
+                "matches": 2,
+                "selected": false
+              }
+            ]
+          },
+          {
+            "label": "product.properties.smaak",
+            "name": "Smaak",
+            "type": "SINGLE",
+            "options": [
+              {
+                "name": "Kaas",
+                "value": "kaas",
+                "matches": 11,
+                "selected": false
+              }
+            ]
+          },
+          {
+            "label": "product.properties.keurmerk",
+            "name": "Keurmerk",
+            "type": "SINGLE",
+            "options": [
+              {
+                "name": "Weidemelk",
+                "value": "weidemelk",
+                "matches": 7,
+                "selected": false
+              }
+            ]
+          },
+          {
+            "label": "price",
+            "name": "Prijs",
+            "type": "RANGE",
+            "options": [
+              {
+                "name": "0.00 tot 1.00",
+                "value": "[0,100)",
+                "matches": 0,
+                "selected": false
+              },
+              {
+                "name": "1.00 tot 2.00",
+                "value": "[100,200)",
+                "matches": 0,
+                "selected": false
+              },
+              {
+                "name": "2.00 tot 3.00",
+                "value": "[200,300)",
+                "matches": 2,
+                "selected": false
+              },
+              {
+                "name": "3.00 tot 4.00",
+                "value": "[300,400)",
+                "matches": 1,
+                "selected": false
+              },
+              {
+                "name": "4.00 tot 5.00",
+                "value": "[400,500)",
+                "matches": 2,
+                "selected": false
+              },
+              {
+                "name": "5.00 tot 6.00",
+                "value": "[500,600)",
+                "matches": 3,
+                "selected": false
+              },
+              {
+                "name": "6.00 tot 7.00",
+                "value": "[600,700)",
+                "matches": 0,
+                "selected": false
+              },
+              {
+                "name": "7.00 tot 8.00",
+                "value": "[700,800)",
+                "matches": 0,
+                "selected": false
+              },
+              {
+                "name": "8.00 tot 9.00",
+                "value": "[800,900)",
+                "matches": 2,
+                "selected": false
+              },
+              {
+                "name": "9.00 tot 10.00",
+                "value": "[900,1000)",
+                "matches": 1,
+                "selected": false
+              },
+              {
+                "name": "10.00 tot 11.00",
+                "value": "[1000,1100)",
+                "matches": 0,
+                "selected": false
+              },
+              {
+                "name": "11.00 tot 12.00",
+                "value": "[1100,1200)",
+                "matches": 0,
+                "selected": false
+              },
+              {
+                "name": "12.00 tot 13.00",
+                "value": "[1200,1300)",
+                "matches": 0,
+                "selected": false
+              },
+              {
+                "name": "13.00 tot 14.00",
+                "value": "[1300,1400)",
+                "matches": 0,
+                "selected": false
+              },
+              {
+                "name": "14.00 tot 15.00",
+                "value": "[1400,1500)",
+                "matches": 0,
+                "selected": false
+              },
+              {
+                "name": "15.00 tot 16.00",
+                "value": "[1500,1600)",
+                "matches": 0,
+                "selected": false
+              },
+              {
+                "name": "16.00 tot 17.00",
+                "value": "[1600,1700)",
+                "matches": 0,
+                "selected": false
+              },
+              {
+                "name": "17.00 tot 18.00",
+                "value": "[1700,1800)",
+                "matches": 0,
+                "selected": false
+              },
+              {
+                "name": "18.00 tot 19.00",
+                "value": "[1800,1900)",
+                "matches": 0,
+                "selected": false
+              },
+              {
+                "name": "19.00 tot 20.00",
+                "value": "[1900,2000)",
+                "matches": 0,
+                "selected": false
+              },
+              {
+                "name": "gelijk aan of meer dan 20.00",
+                "value": ">= 2000",
+                "matches": 0,
+                "selected": false
+              }
+            ]
+          }
+        ],
+        "quickFilters": [
+          {
+            "label": "taxonomy.nodes",
+            "name": "taxonomy.nodes",
+            "type": "SINGLE",
+            "options": [
+              {
+                "name": "Stukken kaas",
+                "value": 8572,
+                "matches": 4,
+                "selected": false
+              }
+            ]
+          },
+          {
+            "label": "taxonomy.nodes",
+            "name": "taxonomy.nodes",
+            "type": "SINGLE",
+            "options": [
+              {
+                "name": "Plakken kaas",
+                "value": 8444,
+                "matches": 7,
+                "selected": false
+              }
+            ]
+          },
+          {
+            "label": "taxonomy.nodes",
+            "name": "taxonomy.nodes",
+            "type": "SINGLE",
+            "options": [
+              {
+                "name": "Belegen kaas (plakken)",
+                "value": 1921,
+                "matches": 1,
+                "selected": false
+              }
+            ]
+          },
+          {
+            "label": "product.properties.dieet",
+            "name": "Dieet",
+            "type": "MULTIPLE",
+            "options": [
+              {
+                "name": "Vegetarisch",
+                "value": "vegetarisch",
+                "matches": 8,
+                "selected": false
+              }
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

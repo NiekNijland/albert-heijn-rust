@@ -1,0 +1,17 @@
+{
+  "data": {
+    "addressSearch": {
+      "isComplete": true,
+      "isValid": true,
+      "isDeliveryAvailable": true,
+      "address": {
+        "street": "Provincialeweg",
+        "houseNumber": 11,
+        "houseNumberExtra": null,
+        "postalCode": "1506MA",
+        "city": "ZAANDAM",
+        "countryCode": "NLD"
+      }
+    }
+  }
+}

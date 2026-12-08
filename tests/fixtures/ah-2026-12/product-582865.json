@@ -1,0 +1,120 @@
+{
+  "data": {
+    "product": {
+      "id": 582865,
+      "hqId": null,
+      "title": "Arla Biologisch halfvolle melk 3-pack",
+      "brand": "Arla",
+      "category": "Zuivel, eieren/Halfvolle melk",
+      "summary": "Melk van Arla biologisch. Goed voor de natuur en goed voor jou. Gewoon puur natuur, daar hoeven we niets aan toe te voegen.",
+      "highlights": [
+        "Arla Biologisch halfvolle melk 1L 3x"
+      ],
+      "highlight": null,
+      "additionalInformation": "Dit pakket wordt als losse artikelen geleverd.",
+      "icons": [
+        "AVAILABLE_IN_STORE"
+      ],
+      "salesUnitSize": "3 stuks",
+      "webPath": "/producten/product/wi582865/arla-biologisch-halfvolle-melk-3-pack",
+      "ageCheck": false,
+      "privateLabel": false,
+      "isSponsored": null,
+      "isSample": false,
+      "minBestBeforeDays": null,
+      "isDeactivated": false,
+      "isMedicine": false,
+      "isMedicalDevice": false,
+      "shopType": "AH",
+      "priceV2": {
+        "now": {
+          "amount": 5.39,
+          "formattedV2": "€5.39"
+        },
+        "was": {
+          "amount": 5.67
+        },
+        "unitInfo": {
+          "description": null,
+          "price": {
+            "amount": 5.67,
+            "formattedV2": "€5.67"
+          }
+        },
+        "discount": {
+          "segmentId": null,
+          "description": "5% volume voordeel",
+          "type": "Bundle",
+          "promotionType": "AHONLINE",
+          "segmentType": "AH_ONLINE_ONLY",
+          "subtitle": null,
+          "wasPriceVisible": true,
+          "productCount": null,
+          "multipleItemPromotion": null,
+          "smartLabel": null
+        },
+        "promotionLabel": {
+          "tiers": [
+            {
+              "mechanism": "BUNDLE_BULK",
+              "description": "5% volume voordeel"
+            }
+          ]
+        }
+      },
+      "availability": {
+        "isOrderable": true,
+        "isVisible": true,
+        "availabilityLabel": null,
+        "maxUnits": null,
+        "online": {
+          "status": "AVAILABLE"
+        },
+        "offline": {
+          "status": "AVAILABLE"
+        },
+        "unavailableForOrder": null
+      },
+      "imagePack": [
+        {
+          "small": {
+            "url": "https://static.ah.nl/dam/product/AHI_4649746361317a775370437a44354e58573837772d77?revLabel=1&rendition=200x200_WEBP&fileType=binary",
+            "width": 200,
+            "height": 200
+          },
+          "medium": {
+            "url": "https://static.ah.nl/dam/product/AHI_4649746361317a775370437a44354e58573837772d77?revLabel=1&rendition=400x400_WEBP&fileType=binary",
+            "width": 400,
+            "height": 400
+          },
+          "large": {
+            "url": "https://static.ah.nl/dam/product/AHI_4649746361317a775370437a44354e58573837772d77?revLabel=1&rendition=800x800_WEBP&fileType=binary",
+            "width": 800,
+            "height": 800
+          }
+        }
+      ],
+      "taxonomyPath": [
+        {
+          "id": 1730,
+          "name": "Zuivel, eieren",
+          "slugifiedName": "zuivel-eieren",
+          "active": true
+        },
+        {
+          "id": 1319,
+          "name": "Melk",
+          "slugifiedName": "melk",
+          "active": true
+        },
+        {
+          "id": 2390,
+          "name": "Halfvolle melk",
+          "slugifiedName": "halfvolle-melk",
+          "active": true
+        }
+      ],
+      "tradeItem": null
+    }
+  }
+}

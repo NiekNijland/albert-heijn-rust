@@ -1,0 +1,851 @@
+{
+  "page": {
+    "size": 5,
+    "totalElements": 68,
+    "totalPages": 14,
+    "number": 0
+  },
+  "products": [
+    {
+      "webshopId": 582865,
+      "hqId": 0,
+      "title": "Arla Biologisch halfvolle melk 3-pack",
+      "salesUnitSize": "3 stuks",
+      "unitPriceDescription": null,
+      "images": [
+        {
+          "width": 800,
+          "height": 800,
+          "url": "https://static.ah.nl/dam/product/AHI_4649746361317a775370437a44354e58573837772d77?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+        },
+        {
+          "width": 400,
+          "height": 400,
+          "url": "https://static.ah.nl/dam/product/AHI_4649746361317a775370437a44354e58573837772d77?revLabel=1&rendition=400x400_WEBP&fileType=binary"
+        },
+        {
+          "width": 200,
+          "height": 200,
+          "url": "https://static.ah.nl/dam/product/AHI_4649746361317a775370437a44354e58573837772d77?revLabel=1&rendition=200x200_WEBP&fileType=binary"
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "url": "https://static.ah.nl/dam/product/AHI_4649746361317a775370437a44354e58573837772d77?revLabel=1&rendition=48x48_GIF&fileType=binary"
+        },
+        {
+          "width": 80,
+          "height": 80,
+          "url": "https://static.ah.nl/dam/product/AHI_4649746361317a775370437a44354e58573837772d77?revLabel=1&rendition=80x80_JPG&fileType=binary"
+        }
+      ],
+      "bonusStartDate": "2026-12-07",
+      "bonusEndDate": "2999-12-31",
+      "discountType": "AHOO",
+      "segmentType": "AHOO",
+      "promotionType": "AHONLINE",
+      "bonusMechanism": "5% volume voordeel",
+      "currentPrice": 5.39,
+      "priceBeforeBonus": 5.67,
+      "orderAvailabilityStatus": "IN_ASSORTMENT",
+      "orderAvailabilityDescription": null,
+      "mainCategory": "Zuivel, eieren",
+      "subCategory": "Halfvolle melk",
+      "brand": "Arla",
+      "shopType": "AH",
+      "bonusPeriodDescription": "",
+      "availableOnline": true,
+      "isPreviouslyBought": false,
+      "descriptionHighlights": "<p>Melk van Arla biologisch. Goed voor de natuur en goed voor jou. Gewoon puur natuur, daar hoeven we niets aan toe te voegen.</p><p><ul><li>Arla Biologisch halfvolle melk 1L 3x</li></ul></p>",
+      "propertyIcons": [],
+      "stickers": null,
+      "nutriscore": null,
+      "nix18": false,
+      "isStapelBonus": false,
+      "extraDescriptions": [],
+      "bonusSegmentId": null,
+      "bonusSegmentDescription": "",
+      "isBonus": true,
+      "hasListPrice": false,
+      "descriptionFull": "Dit pakket wordt als losse artikelen geleverd.",
+      "isOrderable": true,
+      "isInfiniteBonus": false,
+      "isSample": false,
+      "isBonusPrice": true,
+      "isSponsored": false,
+      "auctionId": null,
+      "isVirtualBundle": true,
+      "virtualBundleItems": [
+        {
+          "productId": 168925,
+          "quantity": 3
+        }
+      ],
+      "productCount": null,
+      "multipleItemPromotion": false,
+      "labelType": "ONLINE",
+      "discountLabels": [
+        {
+          "code": "DISCOUNT_BUNDLE_BULK",
+          "defaultDescription": "5% volume voordeel",
+          "amount": null,
+          "deliveryType": null,
+          "count": null,
+          "freeCount": null,
+          "actualCount": null,
+          "price": null,
+          "percentage": 5,
+          "unit": null,
+          "precisePercentage": 5
+        }
+      ],
+      "isFavorite": null,
+      "externalWebshopUrl": null,
+      "minBestBeforeDays": null,
+      "medicalDeviceTypeCode": null,
+      "medicineTypeCode": null
+    },
+    {
+      "webshopId": 609790,
+      "hqId": 0,
+      "title": "Campina Langlekker halfvol extra proteine 3-pack",
+      "salesUnitSize": "3 stuks",
+      "unitPriceDescription": null,
+      "images": [
+        {
+          "width": 800,
+          "height": 800,
+          "url": "https://static.ah.nl/dam/product/AHI_625f6f4f64614e75515a4373494e346b683662744851?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+        },
+        {
+          "width": 400,
+          "height": 400,
+          "url": "https://static.ah.nl/dam/product/AHI_625f6f4f64614e75515a4373494e346b683662744851?revLabel=1&rendition=400x400_WEBP&fileType=binary"
+        },
+        {
+          "width": 200,
+          "height": 200,
+          "url": "https://static.ah.nl/dam/product/AHI_625f6f4f64614e75515a4373494e346b683662744851?revLabel=1&rendition=200x200_WEBP&fileType=binary"
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "url": "https://static.ah.nl/dam/product/AHI_625f6f4f64614e75515a4373494e346b683662744851?revLabel=1&rendition=48x48_GIF&fileType=binary"
+        },
+        {
+          "width": 80,
+          "height": 80,
+          "url": "https://static.ah.nl/dam/product/AHI_625f6f4f64614e75515a4373494e346b683662744851?revLabel=1&rendition=80x80_JPG&fileType=binary"
+        }
+      ],
+      "bonusStartDate": "2026-12-07",
+      "bonusEndDate": "2999-12-31",
+      "discountType": "AHOO",
+      "segmentType": "AHOO",
+      "promotionType": "AHONLINE",
+      "bonusMechanism": "10% volume voordeel",
+      "currentPrice": 5.91,
+      "priceBeforeBonus": 6.57,
+      "orderAvailabilityStatus": "IN_ASSORTMENT",
+      "orderAvailabilityDescription": null,
+      "mainCategory": "Zuivel, eieren",
+      "subCategory": "Houdbare melk",
+      "brand": "Campina",
+      "shopType": "AH",
+      "bonusPeriodDescription": "",
+      "availableOnline": true,
+      "isPreviouslyBought": false,
+      "descriptionHighlights": "<p><ul><li>Campina Langlekker halfvol extra proteine 3x</li></ul></p>",
+      "propertyIcons": [],
+      "stickers": null,
+      "nutriscore": null,
+      "nix18": false,
+      "isStapelBonus": false,
+      "extraDescriptions": [],
+      "bonusSegmentId": null,
+      "bonusSegmentDescription": "",
+      "isBonus": true,
+      "hasListPrice": false,
+      "descriptionFull": "Dit pakket wordt als losse artikelen geleverd.",
+      "isOrderable": true,
+      "isInfiniteBonus": false,
+      "isSample": false,
+      "isBonusPrice": true,
+      "isSponsored": false,
+      "auctionId": null,
+      "isVirtualBundle": true,
+      "virtualBundleItems": [
+        {
+          "productId": 605202,
+          "quantity": 3
+        }
+      ],
+      "productCount": null,
+      "multipleItemPromotion": false,
+      "labelType": "ONLINE",
+      "discountLabels": [
+        {
+          "code": "DISCOUNT_BUNDLE_BULK",
+          "defaultDescription": "10% volume voordeel",
+          "amount": null,
+          "deliveryType": null,
+          "count": null,
+          "freeCount": null,
+          "actualCount": null,
+          "price": null,
+          "percentage": 10,
+          "unit": null,
+          "precisePercentage": 10
+        }
+      ],
+      "isFavorite": null,
+      "externalWebshopUrl": null,
+      "minBestBeforeDays": null,
+      "medicalDeviceTypeCode": null,
+      "medicineTypeCode": null
+    },
+    {
+      "webshopId": 1525,
+      "hqId": 11943,
+      "title": "AH Halfvolle melk",
+      "salesUnitSize": "1 l",
+      "unitPriceDescription": "prijs per liter €1.29",
+      "images": [
+        {
+          "width": 800,
+          "height": 800,
+          "url": "https://static.ah.nl/dam/product/AHI_4879643562737165522d474542375145444f4f694667?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+        },
+        {
+          "width": 400,
+          "height": 400,
+          "url": "https://static.ah.nl/dam/product/AHI_4879643562737165522d474542375145444f4f694667?revLabel=1&rendition=400x400_WEBP&fileType=binary"
+        },
+        {
+          "width": 200,
+          "height": 200,
+          "url": "https://static.ah.nl/dam/product/AHI_4879643562737165522d474542375145444f4f694667?revLabel=1&rendition=200x200_WEBP&fileType=binary"
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "url": "https://static.ah.nl/dam/product/AHI_4879643562737165522d474542375145444f4f694667?revLabel=1&rendition=48x48_GIF&fileType=binary"
+        },
+        {
+          "width": 80,
+          "height": 80,
+          "url": "https://static.ah.nl/dam/product/AHI_4879643562737165522d474542375145444f4f694667?revLabel=1&rendition=80x80_JPG&fileType=binary"
+        }
+      ],
+      "bonusStartDate": null,
+      "bonusEndDate": null,
+      "discountType": null,
+      "segmentType": null,
+      "promotionType": null,
+      "bonusMechanism": null,
+      "currentPrice": null,
+      "priceBeforeBonus": 1.29,
+      "orderAvailabilityStatus": "IN_ASSORTMENT",
+      "orderAvailabilityDescription": null,
+      "mainCategory": "Zuivel, eieren",
+      "subCategory": "Halfvolle melk",
+      "brand": "AH",
+      "shopType": "AH",
+      "bonusPeriodDescription": null,
+      "availableOnline": true,
+      "isPreviouslyBought": false,
+      "descriptionHighlights": "<p>Verse halfvolle melk voor iedere dag. Een natuurlijke bron van calcium.</p><p><ul><li>Weidemelk keurmerk: koeien die minimaal 120 dagen, 6 uur per dag in de wei lopen.||Lekker met ontbijtgranen||[Beter voor tekst graag in 1 bulletpoint dus niet splitsen over meerdere bulletpoints! (in omschrijving tekst)]. \"BETER VOOR NATUUR & BOER. Dit product is afkomstig van boeren en. telers die bovenwettelijke inspanningen. leveren op biodiversiteit, klimaat en. dierenwelzijn. Voor hun inspanningen. ontvangen zij een premie. De naleving. van dit onafhankelijke keurmerk wordt. jaarlijks gecontroleerd. Meer informatie:. betervoornatuurenboer.nl\". [Weidegang tekst graag in 1 bulletpoint dus niet split</li></ul></p>",
+      "propertyIcons": [
+        "vega",
+        "lokaal"
+      ],
+      "stickers": null,
+      "nutriscore": "B",
+      "nix18": false,
+      "isStapelBonus": false,
+      "extraDescriptions": [],
+      "bonusSegmentId": null,
+      "bonusSegmentDescription": null,
+      "isBonus": false,
+      "hasListPrice": null,
+      "descriptionFull": "",
+      "isOrderable": true,
+      "isInfiniteBonus": false,
+      "isSample": false,
+      "isBonusPrice": null,
+      "isSponsored": false,
+      "auctionId": null,
+      "isVirtualBundle": false,
+      "virtualBundleItems": null,
+      "productCount": null,
+      "multipleItemPromotion": null,
+      "labelType": null,
+      "discountLabels": [],
+      "isFavorite": null,
+      "externalWebshopUrl": null,
+      "minBestBeforeDays": null,
+      "medicalDeviceTypeCode": null,
+      "medicineTypeCode": null
+    },
+    {
+      "webshopId": 33693,
+      "hqId": 92154,
+      "title": "AH Halfvolle melk",
+      "salesUnitSize": "1,5 l",
+      "unitPriceDescription": "prijs per liter €1.19",
+      "images": [
+        {
+          "width": 800,
+          "height": 800,
+          "url": "https://static.ah.nl/dam/product/AHI_6450356b7238614d537371596c645f596a686e315a67?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+        },
+        {
+          "width": 400,
+          "height": 400,
+          "url": "https://static.ah.nl/dam/product/AHI_6450356b7238614d537371596c645f596a686e315a67?revLabel=1&rendition=400x400_WEBP&fileType=binary"
+        },
+        {
+          "width": 200,
+          "height": 200,
+          "url": "https://static.ah.nl/dam/product/AHI_6450356b7238614d537371596c645f596a686e315a67?revLabel=1&rendition=200x200_WEBP&fileType=binary"
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "url": "https://static.ah.nl/dam/product/AHI_6450356b7238614d537371596c645f596a686e315a67?revLabel=1&rendition=48x48_GIF&fileType=binary"
+        },
+        {
+          "width": 80,
+          "height": 80,
+          "url": "https://static.ah.nl/dam/product/AHI_6450356b7238614d537371596c645f596a686e315a67?revLabel=1&rendition=80x80_JPG&fileType=binary"
+        }
+      ],
+      "bonusStartDate": null,
+      "bonusEndDate": null,
+      "discountType": null,
+      "segmentType": null,
+      "promotionType": null,
+      "bonusMechanism": null,
+      "currentPrice": null,
+      "priceBeforeBonus": 1.79,
+      "orderAvailabilityStatus": "IN_ASSORTMENT",
+      "orderAvailabilityDescription": null,
+      "mainCategory": "Zuivel, eieren",
+      "subCategory": "Halfvolle melk",
+      "brand": "AH",
+      "shopType": "AH",
+      "bonusPeriodDescription": null,
+      "availableOnline": true,
+      "isPreviouslyBought": false,
+      "descriptionHighlights": "<p>Verse halfvolle melk voor iedere dag. Een natuurlijke bron van calcium.</p><p><ul><li>Weidemelk keurmerk: koeien die minimaal 120 dagen, 6 uur per dag in de wei lopen.||Lekker met ontbijtgranen||[Beter voor tekst graag in 1 bulletpoint dus niet splitsen over meerdere bulletpoints! (in omschrijving tekst)]. \"BETER VOOR NATUUR & BOER. Dit product is afkomstig van boeren en. telers die bovenwettelijke inspanningen. leveren op biodiversiteit, klimaat en. dierenwelzijn. Voor hun inspanningen. ontvangen zij een premie. De naleving. van dit onafhankelijke keurmerk wordt. jaarlijks gecontroleerd. Meer informatie:. betervoornatuurenboer.nl\". [Weidegang tekst graag in 1 bulletpoint dus niet split</li></ul></p>",
+      "propertyIcons": [
+        "vega",
+        "lokaal"
+      ],
+      "stickers": null,
+      "nutriscore": "B",
+      "nix18": false,
+      "isStapelBonus": false,
+      "extraDescriptions": [],
+      "bonusSegmentId": null,
+      "bonusSegmentDescription": null,
+      "isBonus": false,
+      "hasListPrice": null,
+      "descriptionFull": "<p> halfvolle melk zit vol voedingstoffen die je elke dag nodig hebt zoals calcium voor sterke botten en tanden, prote en #x00ef:ne voor de groei en het herstel van je spieren en vitamine B2 en b12 voor extra energie. met elke slok halfvolle melk word je sterker! en #x00a0:door de jarenlange ervaring van onze boeren maken we de beste en de lekkerste producten van oer-hollandse zuivel. Al bijna 150 jaar. We halen de eerlijke en pure kracht uit de natuur. En dat proef je. </p>",
+      "isOrderable": true,
+      "isInfiniteBonus": false,
+      "isSample": false,
+      "isBonusPrice": null,
+      "isSponsored": false,
+      "auctionId": null,
+      "isVirtualBundle": false,
+      "virtualBundleItems": null,
+      "productCount": null,
+      "multipleItemPromotion": null,
+      "labelType": null,
+      "discountLabels": [],
+      "isFavorite": null,
+      "externalWebshopUrl": null,
+      "minBestBeforeDays": 6,
+      "medicalDeviceTypeCode": null,
+      "medicineTypeCode": null
+    },
+    {
+      "webshopId": 382907,
+      "hqId": 842195,
+      "title": "AH Biologisch Halfvolle melk",
+      "salesUnitSize": "1,5 l",
+      "unitPriceDescription": "prijs per liter €1.30",
+      "images": [
+        {
+          "width": 800,
+          "height": 800,
+          "url": "https://static.ah.nl/dam/product/AHI_4354523130313836303331?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+        },
+        {
+          "width": 400,
+          "height": 400,
+          "url": "https://static.ah.nl/dam/product/AHI_4354523130313836303331?revLabel=1&rendition=400x400_WEBP&fileType=binary"
+        },
+        {
+          "width": 200,
+          "height": 200,
+          "url": "https://static.ah.nl/dam/product/AHI_4354523130313836303331?revLabel=1&rendition=200x200_WEBP&fileType=binary"
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "url": "https://static.ah.nl/dam/product/AHI_4354523130313836303331?revLabel=1&rendition=48x48_GIF&fileType=binary"
+        },
+        {
+          "width": 80,
+          "height": 80,
+          "url": "https://static.ah.nl/dam/product/AHI_4354523130313836303331?revLabel=1&rendition=80x80_JPG&fileType=binary"
+        }
+      ],
+      "bonusStartDate": null,
+      "bonusEndDate": null,
+      "discountType": null,
+      "segmentType": null,
+      "promotionType": null,
+      "bonusMechanism": null,
+      "currentPrice": null,
+      "priceBeforeBonus": 1.95,
+      "orderAvailabilityStatus": "IN_ASSORTMENT",
+      "orderAvailabilityDescription": null,
+      "mainCategory": "Zuivel, eieren",
+      "subCategory": "Halfvolle melk",
+      "brand": "AH Biologisch",
+      "shopType": "AH",
+      "bonusPeriodDescription": null,
+      "availableOnline": true,
+      "isPreviouslyBought": false,
+      "descriptionHighlights": "<p>Een lekker glas koude halfvolle melk voor ieder moment van de dag.</p><p><ul><li>Melk van koeien die grazen op weilanden en biologisch voer krijgen||Om zo te drinken maar ook voor toetjes, bij het bakken of voor havermout||Voor het hele gezin||Een lekkere dorstlesser</li></ul></p>",
+      "propertyIcons": [
+        "vega",
+        "lokaal"
+      ],
+      "stickers": null,
+      "nutriscore": "B",
+      "nix18": false,
+      "isStapelBonus": false,
+      "extraDescriptions": [],
+      "bonusSegmentId": null,
+      "bonusSegmentDescription": null,
+      "isBonus": false,
+      "hasListPrice": null,
+      "descriptionFull": "<p> Neem het ervan en geniet van het lekkerste dat de natuur te bieden heeft. Van onze biologische producten kun je met een goed gevoel genieten dankzij de aandacht en inspanning van de boeren en producenten die ze voor ons maken. Natuurlijk worden al onze biologische producten onafhankelijk gecontroleerd en daarom verdienen ze het Europese keurmerk. Biologisch van Albert Heijn: dat smaakt naar meer!  </p>",
+      "isOrderable": true,
+      "isInfiniteBonus": false,
+      "isSample": false,
+      "isBonusPrice": null,
+      "isSponsored": false,
+      "auctionId": null,
+      "isVirtualBundle": false,
+      "virtualBundleItems": null,
+      "productCount": null,
+      "multipleItemPromotion": null,
+      "labelType": null,
+      "discountLabels": [],
+      "isFavorite": null,
+      "externalWebshopUrl": null,
+      "minBestBeforeDays": 6,
+      "medicalDeviceTypeCode": null,
+      "medicineTypeCode": null
+    }
+  ],
+  "links": {
+    "first": {
+      "href": "https://ms.ah.nl:8080/mobile-services/product/search/v2?application=AHWEBSHOP&availableOnline=true&bonus=NONE&orderable=any&query=halfvolle%20melk&sortBy=RELEVANCE&page=0&size=5"
+    },
+    "current": {
+      "href": "https://ms.ah.nl:8080/mobile-services/product/search/v2?application=AHWEBSHOP&availableOnline=true&bonus=NONE&orderable=any&query=halfvolle%20melk&sortBy=RELEVANCE&page=0&size=5"
+    },
+    "next": {
+      "href": "https://ms.ah.nl:8080/mobile-services/product/search/v2?application=AHWEBSHOP&availableOnline=true&bonus=NONE&orderable=any&query=halfvolle%20melk&sortBy=RELEVANCE&page=1&size=5"
+    },
+    "prev": null,
+    "last": {
+      "href": "https://ms.ah.nl:8080/mobile-services/product/search/v2?application=AHWEBSHOP&availableOnline=true&bonus=NONE&orderable=any&query=halfvolle%20melk&sortBy=RELEVANCE&page=13&size=5"
+    }
+  },
+  "filters": [
+    {
+      "id": "brand",
+      "allLabel": null,
+      "label": "Merk",
+      "options": [
+        {
+          "id": "AH",
+          "label": "AH",
+          "count": 16,
+          "display": true
+        },
+        {
+          "id": "AH Biologisch",
+          "label": "AH Biologisch",
+          "count": 7,
+          "display": true
+        },
+        {
+          "id": "Arla",
+          "label": "Arla",
+          "count": 17,
+          "display": true
+        },
+        {
+          "id": "Campina",
+          "label": "Campina",
+          "count": 25,
+          "display": true
+        },
+        {
+          "id": "De Zaanse Hoeve",
+          "label": "De Zaanse Hoeve",
+          "count": 1,
+          "display": true
+        },
+        {
+          "id": "Kalverliefde",
+          "label": "Kalverliefde",
+          "count": 2,
+          "display": true
+        }
+      ],
+      "type": "BRAND",
+      "booleanFilter": false
+    },
+    {
+      "id": "taxonomy",
+      "allLabel": null,
+      "label": "Soort",
+      "options": [
+        {
+          "id": "18279",
+          "label": "Chocolademelk",
+          "count": 2,
+          "display": true
+        },
+        {
+          "id": "8304",
+          "label": "Drinkpakjes",
+          "count": 7,
+          "display": true
+        },
+        {
+          "id": "20879",
+          "label": "Drinkyoghurt, chocolademelk, ontbijtdranken",
+          "count": 2,
+          "display": true
+        },
+        {
+          "id": "2390",
+          "label": "Halfvolle melk",
+          "count": 27,
+          "display": true
+        },
+        {
+          "id": "5923",
+          "label": "Houdbare melk",
+          "count": 16,
+          "display": true
+        },
+        {
+          "id": "10135",
+          "label": "Koffiemelk",
+          "count": 5,
+          "display": true
+        },
+        {
+          "id": "2765",
+          "label": "Koffiemelk, koffieroom, koffiecreamer",
+          "count": 5,
+          "display": true
+        },
+        {
+          "id": "10118",
+          "label": "Lactosevrije melk",
+          "count": 11,
+          "display": true
+        },
+        {
+          "id": "18282",
+          "label": "Lactosevrije zuivel",
+          "count": 11,
+          "display": true
+        },
+        {
+          "id": "1319",
+          "label": "Melk",
+          "count": 61,
+          "display": true
+        },
+        {
+          "id": "10170",
+          "label": "Melk drinkpakjes",
+          "count": 7,
+          "display": true
+        }
+      ],
+      "type": "TAXONOMY",
+      "booleanFilter": false
+    },
+    {
+      "id": "intolerance",
+      "allLabel": null,
+      "label": "Allergie",
+      "options": [
+        {
+          "id": "sp_include_intolerance_geen_eieren",
+          "label": "eieren",
+          "count": 41,
+          "display": true
+        },
+        {
+          "id": "sp_include_intolerance_geen_gluten",
+          "label": "gluten",
+          "count": 41,
+          "display": true
+        },
+        {
+          "id": "sp_include_intolerance_geen_lactose",
+          "label": "lactose",
+          "count": 6,
+          "display": true
+        },
+        {
+          "id": "sp_include_intolerance_geen_lupine",
+          "label": "lupine",
+          "count": 41,
+          "display": true
+        },
+        {
+          "id": "sp_include_intolerance_geen_mosterd",
+          "label": "mosterd",
+          "count": 41,
+          "display": true
+        },
+        {
+          "id": "sp_include_intolerance_geen_noten",
+          "label": "noten",
+          "count": 41,
+          "display": true
+        },
+        {
+          "id": "sp_include_intolerance_geen_pindas",
+          "label": "pinda's",
+          "count": 41,
+          "display": true
+        },
+        {
+          "id": "sp_include_intolerance_geen_schelpdieren",
+          "label": "schelpdieren",
+          "count": 41,
+          "display": true
+        },
+        {
+          "id": "sp_include_intolerance_geen_selderij",
+          "label": "selderij",
+          "count": 41,
+          "display": true
+        },
+        {
+          "id": "sp_include_intolerance_geen_sesam",
+          "label": "sesam",
+          "count": 41,
+          "display": true
+        },
+        {
+          "id": "sp_include_intolerance_geen_soja",
+          "label": "soja",
+          "count": 41,
+          "display": true
+        },
+        {
+          "id": "sp_include_intolerance_geen_sulfiet",
+          "label": "sulfiet",
+          "count": 41,
+          "display": true
+        },
+        {
+          "id": "sp_include_intolerance_geen_vis",
+          "label": "vis",
+          "count": 41,
+          "display": true
+        }
+      ],
+      "type": "PROPERTY",
+      "booleanFilter": false
+    },
+    {
+      "id": "diet",
+      "allLabel": null,
+      "label": "Dieet",
+      "options": [
+        {
+          "id": "sp_include_dieet_laag_suiker",
+          "label": "Laag suiker",
+          "count": 2,
+          "display": true
+        },
+        {
+          "id": "sp_include_dieet_laag_vet",
+          "label": "Laag vet",
+          "count": 32,
+          "display": true
+        },
+        {
+          "id": "sp_include_dieet_laag_zout",
+          "label": "Laag zout",
+          "count": 40,
+          "display": true
+        },
+        {
+          "id": "sp_include_dieet_vegetarisch",
+          "label": "Vegetarisch",
+          "count": 34,
+          "display": true
+        }
+      ],
+      "type": "PROPERTY",
+      "booleanFilter": false
+    },
+    {
+      "id": "nutriscore",
+      "allLabel": null,
+      "label": "Nutri-Score",
+      "options": [
+        {
+          "id": "b",
+          "label": "Score B",
+          "count": 34,
+          "display": true
+        },
+        {
+          "id": "c",
+          "label": "Score C",
+          "count": 2,
+          "display": true
+        },
+        {
+          "id": "e",
+          "label": "Score E",
+          "count": 5,
+          "display": true
+        }
+      ],
+      "type": "NUTRISCORE",
+      "booleanFilter": false
+    },
+    {
+      "id": "bonus",
+      "allLabel": null,
+      "label": "Bonus",
+      "options": [
+        {
+          "id": "Bonus",
+          "label": "Bonus",
+          "count": 25,
+          "display": true
+        }
+      ],
+      "type": "BONUS",
+      "booleanFilter": true
+    },
+    {
+      "id": "np_biologisch",
+      "allLabel": null,
+      "label": "Biologisch",
+      "options": [
+        {
+          "id": "np_biologisch",
+          "label": "Biologisch",
+          "count": 11,
+          "display": true
+        }
+      ],
+      "type": "PROPERTY",
+      "booleanFilter": true
+    },
+    {
+      "id": "np_lokaal",
+      "allLabel": null,
+      "label": "Uit Nederland",
+      "options": [
+        {
+          "id": "np_lokaal",
+          "label": "Uit Nederland",
+          "count": 9,
+          "display": true
+        }
+      ],
+      "type": "PROPERTY",
+      "booleanFilter": true
+    },
+    {
+      "id": "np_goedkoopje",
+      "allLabel": null,
+      "label": "Prijsfavoriet",
+      "options": [
+        {
+          "id": "np_goedkoopje",
+          "label": "Prijsfavoriet",
+          "count": 8,
+          "display": true
+        }
+      ],
+      "type": "PROPERTY",
+      "booleanFilter": true
+    },
+    {
+      "id": "np_nieuw",
+      "allLabel": null,
+      "label": "Nieuw",
+      "options": [
+        {
+          "id": "np_nieuw",
+          "label": "Nieuw",
+          "count": 1,
+          "display": true
+        }
+      ],
+      "type": "PROPERTY",
+      "booleanFilter": true
+    },
+    {
+      "id": "sp_include_dieet_vegetarisch",
+      "allLabel": null,
+      "label": "Vegetarisch",
+      "options": [
+        {
+          "id": "sp_include_dieet_vegetarisch",
+          "label": "Vegetarisch",
+          "count": 34,
+          "display": true
+        }
+      ],
+      "type": "PROPERTY",
+      "booleanFilter": true
+    }
+  ],
+  "sortOn": [
+    "RELEVANCE",
+    "PRICEHIGHLOW",
+    "PRICELOWHIGH",
+    "TAXONOMY",
+    "PURCHASE_FREQUENCY",
+    "PURCHASE_DATE",
+    "PURCHASE_DEPARTMENT",
+    "NUTRISCORE"
+  ],
+  "configuration": {
+    "googleBanners": {
+      "adUnitMainPath": "/21888805090/ah.nl_app/zoeken/1",
+      "adUnitSecondaryPath": "/21888805090/ah.nl_app/zoeken/2",
+      "customTemplateId": "11894057",
+      "divGptAd": "1577185579002-0"
+    }
+  },
+  "ads": [],
+  "taxonomyNodes": []
+}

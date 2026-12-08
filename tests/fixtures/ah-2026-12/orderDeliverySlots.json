@@ -1,0 +1,707 @@
+{
+  "data": {
+    "orderDeliverySlots": [
+      {
+        "date": "2026-12-07T23:00:00.000Z",
+        "dateFormatted": "2026-12-08",
+        "isFullyBooked": false,
+        "slots": [
+          {
+            "startTime": "2026-12-08T14:00:00.000Z",
+            "startTimeFormatted": "15:00:00",
+            "endTime": "2026-12-08T16:00:00.000Z",
+            "endTimeFormatted": "17:00:00",
+            "day": 2,
+            "isFullyBooked": true,
+            "shiftCode": "27",
+            "serviceCharge": {
+              "price": {
+                "amount": 7.95
+              },
+              "defaultPrice": {
+                "amount": 7.95
+              }
+            }
+          },
+          {
+            "startTime": "2026-12-08T15:00:00.000Z",
+            "startTimeFormatted": "16:00:00",
+            "endTime": "2026-12-08T17:00:00.000Z",
+            "endTimeFormatted": "18:00:00",
+            "day": 2,
+            "isFullyBooked": true,
+            "shiftCode": "28",
+            "serviceCharge": {
+              "price": {
+                "amount": 7.95
+              },
+              "defaultPrice": {
+                "amount": 7.95
+              }
+            }
+          },
+          {
+            "startTime": "2026-12-08T15:00:00.000Z",
+            "startTimeFormatted": "16:00:00",
+            "endTime": "2026-12-08T19:00:00.000Z",
+            "endTimeFormatted": "20:00:00",
+            "day": 2,
+            "isFullyBooked": false,
+            "shiftCode": "26",
+            "serviceCharge": {
+              "price": {
+                "amount": 5.95
+              },
+              "defaultPrice": {
+                "amount": 5.95
+              }
+            }
+          },
+          {
+            "startTime": "2026-12-08T16:00:00.000Z",
+            "startTimeFormatted": "17:00:00",
+            "endTime": "2026-12-08T18:00:00.000Z",
+            "endTimeFormatted": "19:00:00",
+            "day": 2,
+            "isFullyBooked": false,
+            "shiftCode": "29",
+            "serviceCharge": {
+              "price": {
+                "amount": 7.95
+              },
+              "defaultPrice": {
+                "amount": 7.95
+              }
+            }
+          },
+          {
+            "startTime": "2026-12-08T17:00:00.000Z",
+            "startTimeFormatted": "18:00:00",
+            "endTime": "2026-12-08T19:00:00.000Z",
+            "endTimeFormatted": "20:00:00",
+            "day": 2,
+            "isFullyBooked": false,
+            "shiftCode": "2A",
+            "serviceCharge": {
+              "price": {
+                "amount": 7.95
+              },
+              "defaultPrice": {
+                "amount": 7.95
+              }
+            }
+          },
+          {
+            "startTime": "2026-12-08T17:00:00.000Z",
+            "startTimeFormatted": "18:00:00",
+            "endTime": "2026-12-08T21:00:00.000Z",
+            "endTimeFormatted": "22:00:00",
+            "day": 2,
+            "isFullyBooked": false,
+            "shiftCode": "2K",
+            "serviceCharge": {
+              "price": {
+                "amount": 5.95
+              },
+              "defaultPrice": {
+                "amount": 5.95
+              }
+            }
+          },
+          {
+            "startTime": "2026-12-08T18:00:00.000Z",
+            "startTimeFormatted": "19:00:00",
+            "endTime": "2026-12-08T20:00:00.000Z",
+            "endTimeFormatted": "21:00:00",
+            "day": 2,
+            "isFullyBooked": true,
+            "shiftCode": "2B",
+            "serviceCharge": {
+              "price": {
+                "amount": 7.95
+              },
+              "defaultPrice": {
+                "amount": 7.95
+              }
+            }
+          },
+          {
+            "startTime": "2026-12-08T19:00:00.000Z",
+            "startTimeFormatted": "20:00:00",
+            "endTime": "2026-12-08T21:00:00.000Z",
+            "endTimeFormatted": "22:00:00",
+            "day": 2,
+            "isFullyBooked": true,
+            "shiftCode": "2C",
+            "serviceCharge": {
+              "price": {
+                "amount": 7.95
+              },
+              "defaultPrice": {
+                "amount": 7.95
+              }
+            }
+          }
+        ]
+      },
+      {
+        "date": "2026-12-08T23:00:00.000Z",
+        "dateFormatted": "2026-12-09",
+        "isFullyBooked": false,
+        "slots": [
+          {
+            "startTime": "2026-12-09T06:00:00.000Z",
+            "startTimeFormatted": "07:00:00",
+            "endTime": "2026-12-09T07:00:00.000Z",
+            "endTimeFormatted": "08:00:00",
+            "day": 3,
+            "isFullyBooked": true,
+            "shiftCode": "2E",
+            "serviceCharge": {
+              "price": {
+                "amount": 4.95
+              },
+              "defaultPrice": {
+                "amount": 4.95
+              }
+            }
+          },
+          {
+            "startTime": "2026-12-09T07:00:00.000Z",
+            "startTimeFormatted": "08:00:00",
+            "endTime": "2026-12-09T09:00:00.000Z",
+            "endTimeFormatted": "10:00:00",
+            "day": 3,
+            "isFullyBooked": true,
+            "shiftCode": "20",
+            "serviceCharge": {
+              "price": {
+                "amount": 4.95
+              },
+              "defaultPrice": {
+                "amount": 4.95
+              }
+            }
+          },
+          {
+            "startTime": "2026-12-09T07:00:00.000Z",
+            "startTimeFormatted": "08:00:00",
+            "endTime": "2026-12-09T11:00:00.000Z",
+            "endTimeFormatted": "12:00:00",
+            "day": 3,
+            "isFullyBooked": false,
+            "shiftCode": "2M",
+            "serviceCharge": {
+              "price": {
+                "amount": 0
+              },
+              "defaultPrice": {
+                "amount": 0
+              }
+            }
+          },
+          {
+            "startTime": "2026-12-09T08:00:00.000Z",
+            "startTimeFormatted": "09:00:00",
+            "endTime": "2026-12-09T10:00:00.000Z",
+            "endTimeFormatted": "11:00:00",
+            "day": 3,
+            "isFullyBooked": false,
+            "shiftCode": "21",
+            "serviceCharge": {
+              "price": {
+                "amount": 4.95
+              },
+              "defaultPrice": {
+                "amount": 4.95
+              }
+            }
+          },
+          {
+            "startTime": "2026-12-09T09:00:00.000Z",
+            "startTimeFormatted": "10:00:00",
+            "endTime": "2026-12-09T11:00:00.000Z",
+            "endTimeFormatted": "12:00:00",
+            "day": 3,
+            "isFullyBooked": false,
+            "shiftCode": "22",
+            "serviceCharge": {
+              "price": {
+                "amount": 4.95
+              },
+              "defaultPrice": {
+                "amount": 4.95
+              }
+            }
+          },
+          {
+            "startTime": "2026-12-09T09:00:00.000Z",
+            "startTimeFormatted": "10:00:00",
+            "endTime": "2026-12-09T13:00:00.000Z",
+            "endTimeFormatted": "14:00:00",
+            "day": 3,
+            "isFullyBooked": false,
+            "shiftCode": "2L",
+            "serviceCharge": {
+              "price": {
+                "amount": 0
+              },
+              "defaultPrice": {
+                "amount": 0
+              }
+            }
+          },
+          {
+            "startTime": "2026-12-09T10:00:00.000Z",
+            "startTimeFormatted": "11:00:00",
+            "endTime": "2026-12-09T12:00:00.000Z",
+            "endTimeFormatted": "13:00:00",
+            "day": 3,
+            "isFullyBooked": true,
+            "shiftCode": "23",
+            "serviceCharge": {
+              "price": {
+                "amount": 4.95
+              },
+              "defaultPrice": {
+                "amount": 4.95
+              }
+            }
+          },
+          {
+            "startTime": "2026-12-09T11:00:00.000Z",
+            "startTimeFormatted": "12:00:00",
+            "endTime": "2026-12-09T13:00:00.000Z",
+            "endTimeFormatted": "14:00:00",
+            "day": 3,
+            "isFullyBooked": true,
+            "shiftCode": "24",
+            "serviceCharge": {
+              "price": {
+                "amount": 4.95
+              },
+              "defaultPrice": {
+                "amount": 4.95
+              }
+            }
+          },
+          {
+            "startTime": "2026-12-09T14:00:00.000Z",
+            "startTimeFormatted": "15:00:00",
+            "endTime": "2026-12-09T16:00:00.000Z",
+            "endTimeFormatted": "17:00:00",
+            "day": 3,
+            "isFullyBooked": true,
+            "shiftCode": "27",
+            "serviceCharge": {
+              "price": {
+                "amount": 4.95
+              },
+              "defaultPrice": {
+                "amount": 4.95
+              }
+            }
+          },
+          {
+            "startTime": "2026-12-09T15:00:00.000Z",
+            "startTimeFormatted": "16:00:00",
+            "endTime": "2026-12-09T17:00:00.000Z",
+            "endTimeFormatted": "18:00:00",
+            "day": 3,
+            "isFullyBooked": false,
+            "shiftCode": "28",
+            "serviceCharge": {
+              "price": {
+                "amount": 4.95
+              },
+              "defaultPrice": {
+                "amount": 4.95
+              }
+            }
+          },
+          {
+            "startTime": "2026-12-09T15:00:00.000Z",
+            "startTimeFormatted": "16:00:00",
+            "endTime": "2026-12-09T19:00:00.000Z",
+            "endTimeFormatted": "20:00:00",
+            "day": 3,
+            "isFullyBooked": false,
+            "shiftCode": "26",
+            "serviceCharge": {
+              "price": {
+                "amount": 0
+              },
+              "defaultPrice": {
+                "amount": 0
+              }
+            }
+          },
+          {
+            "startTime": "2026-12-09T16:00:00.000Z",
+            "startTimeFormatted": "17:00:00",
+            "endTime": "2026-12-09T18:00:00.000Z",
+            "endTimeFormatted": "19:00:00",
+            "day": 3,
+            "isFullyBooked": false,
+            "shiftCode": "29",
+            "serviceCharge": {
+              "price": {
+                "amount": 4.95
+              },
+              "defaultPrice": {
+                "amount": 4.95
+              }
+            }
+          },
+          {
+            "startTime": "2026-12-09T17:00:00.000Z",
+            "startTimeFormatted": "18:00:00",
+            "endTime": "2026-12-09T19:00:00.000Z",
+            "endTimeFormatted": "20:00:00",
+            "day": 3,
+            "isFullyBooked": true,
+            "shiftCode": "2A",
+            "serviceCharge": {
+              "price": {
+                "amount": 4.95
+              },
+              "defaultPrice": {
+                "amount": 4.95
+              }
+            }
+          },
+          {
+            "startTime": "2026-12-09T17:00:00.000Z",
+            "startTimeFormatted": "18:00:00",
+            "endTime": "2026-12-09T21:00:00.000Z",
+            "endTimeFormatted": "22:00:00",
+            "day": 3,
+            "isFullyBooked": false,
+            "shiftCode": "2K",
+            "serviceCharge": {
+              "price": {
+                "amount": 0
+              },
+              "defaultPrice": {
+                "amount": 0
+              }
+            }
+          },
+          {
+            "startTime": "2026-12-09T18:00:00.000Z",
+            "startTimeFormatted": "19:00:00",
+            "endTime": "2026-12-09T20:00:00.000Z",
+            "endTimeFormatted": "21:00:00",
+            "day": 3,
+            "isFullyBooked": false,
+            "shiftCode": "2B",
+            "serviceCharge": {
+              "price": {
+                "amount": 4.95
+              },
+              "defaultPrice": {
+                "amount": 4.95
+              }
+            }
+          },
+          {
+            "startTime": "2026-12-09T19:00:00.000Z",
+            "startTimeFormatted": "20:00:00",
+            "endTime": "2026-12-09T21:00:00.000Z",
+            "endTimeFormatted": "22:00:00",
+            "day": 3,
+            "isFullyBooked": false,
+            "shiftCode": "2C",
+            "serviceCharge": {
+              "price": {
+                "amount": 4.95
+              },
+              "defaultPrice": {
+                "amount": 4.95
+              }
+            }
+          }
+        ]
+      },
+      {
+        "date": "2026-12-09T23:00:00.000Z",
+        "dateFormatted": "2026-12-10",
+        "isFullyBooked": false,
+        "slots": [
+          {
+            "startTime": "2026-12-10T06:00:00.000Z",
+            "startTimeFormatted": "07:00:00",
+            "endTime": "2026-12-10T07:00:00.000Z",
+            "endTimeFormatted": "08:00:00",
+            "day": 4,
+            "isFullyBooked": true,
+            "shiftCode": "2E",
+            "serviceCharge": {
+              "price": {
+                "amount": 4.95
+              },
+              "defaultPrice": {
+                "amount": 4.95
+              }
+            }
+          },
+          {
+            "startTime": "2026-12-10T07:00:00.000Z",
+            "startTimeFormatted": "08:00:00",
+            "endTime": "2026-12-10T09:00:00.000Z",
+            "endTimeFormatted": "10:00:00",
+            "day": 4,
+            "isFullyBooked": true,
+            "shiftCode": "20",
+            "serviceCharge": {
+              "price": {
+                "amount": 4.95
+              },
+              "defaultPrice": {
+                "amount": 4.95
+              }
+            }
+          },
+          {
+            "startTime": "2026-12-10T07:00:00.000Z",
+            "startTimeFormatted": "08:00:00",
+            "endTime": "2026-12-10T11:00:00.000Z",
+            "endTimeFormatted": "12:00:00",
+            "day": 4,
+            "isFullyBooked": true,
+            "shiftCode": "2M",
+            "serviceCharge": {
+              "price": {
+                "amount": 0
+              },
+              "defaultPrice": {
+                "amount": 0
+              }
+            }
+          },
+          {
+            "startTime": "2026-12-10T08:00:00.000Z",
+            "startTimeFormatted": "09:00:00",
+            "endTime": "2026-12-10T10:00:00.000Z",
+            "endTimeFormatted": "11:00:00",
+            "day": 4,
+            "isFullyBooked": true,
+            "shiftCode": "21",
+            "serviceCharge": {
+              "price": {
+                "amount": 4.95
+              },
+              "defaultPrice": {
+                "amount": 4.95
+              }
+            }
+          },
+          {
+            "startTime": "2026-12-10T09:00:00.000Z",
+            "startTimeFormatted": "10:00:00",
+            "endTime": "2026-12-10T11:00:00.000Z",
+            "endTimeFormatted": "12:00:00",
+            "day": 4,
+            "isFullyBooked": true,
+            "shiftCode": "22",
+            "serviceCharge": {
+              "price": {
+                "amount": 4.95
+              },
+              "defaultPrice": {
+                "amount": 4.95
+              }
+            }
+          },
+          {
+            "startTime": "2026-12-10T09:00:00.000Z",
+            "startTimeFormatted": "10:00:00",
+            "endTime": "2026-12-10T13:00:00.000Z",
+            "endTimeFormatted": "14:00:00",
+            "day": 4,
+            "isFullyBooked": false,
+            "shiftCode": "2L",
+            "serviceCharge": {
+              "price": {
+                "amount": 0
+              },
+              "defaultPrice": {
+                "amount": 0
+              }
+            }
+          },
+          {
+            "startTime": "2026-12-10T10:00:00.000Z",
+            "startTimeFormatted": "11:00:00",
+            "endTime": "2026-12-10T12:00:00.000Z",
+            "endTimeFormatted": "13:00:00",
+            "day": 4,
+            "isFullyBooked": false,
+            "shiftCode": "23",
+            "serviceCharge": {
+              "price": {
+                "amount": 4.95
+              },
+              "defaultPrice": {
+                "amount": 4.95
+              }
+            }
+          },
+          {
+            "startTime": "2026-12-10T11:00:00.000Z",
+            "startTimeFormatted": "12:00:00",
+            "endTime": "2026-12-10T13:00:00.000Z",
+            "endTimeFormatted": "14:00:00",
+            "day": 4,
+            "isFullyBooked": false,
+            "shiftCode": "24",
+            "serviceCharge": {
+              "price": {
+                "amount": 4.95
+              },
+              "defaultPrice": {
+                "amount": 4.95
+              }
+            }
+          },
+          {
+            "startTime": "2026-12-10T14:00:00.000Z",
+            "startTimeFormatted": "15:00:00",
+            "endTime": "2026-12-10T16:00:00.000Z",
+            "endTimeFormatted": "17:00:00",
+            "day": 4,
+            "isFullyBooked": true,
+            "shiftCode": "27",
+            "serviceCharge": {
+              "price": {
+                "amount": 7.95
+              },
+              "defaultPrice": {
+                "amount": 7.95
+              }
+            }
+          },
+          {
+            "startTime": "2026-12-10T15:00:00.000Z",
+            "startTimeFormatted": "16:00:00",
+            "endTime": "2026-12-10T17:00:00.000Z",
+            "endTimeFormatted": "18:00:00",
+            "day": 4,
+            "isFullyBooked": true,
+            "shiftCode": "28",
+            "serviceCharge": {
+              "price": {
+                "amount": 7.95
+              },
+              "defaultPrice": {
+                "amount": 7.95
+              }
+            }
+          },
+          {
+            "startTime": "2026-12-10T15:00:00.000Z",
+            "startTimeFormatted": "16:00:00",
+            "endTime": "2026-12-10T19:00:00.000Z",
+            "endTimeFormatted": "20:00:00",
+            "day": 4,
+            "isFullyBooked": false,
+            "shiftCode": "26",
+            "serviceCharge": {
+              "price": {
+                "amount": 5.95
+              },
+              "defaultPrice": {
+                "amount": 5.95
+              }
+            }
+          },
+          {
+            "startTime": "2026-12-10T16:00:00.000Z",
+            "startTimeFormatted": "17:00:00",
+            "endTime": "2026-12-10T18:00:00.000Z",
+            "endTimeFormatted": "19:00:00",
+            "day": 4,
+            "isFullyBooked": false,
+            "shiftCode": "29",
+            "serviceCharge": {
+              "price": {
+                "amount": 7.95
+              },
+              "defaultPrice": {
+                "amount": 7.95
+              }
+            }
+          },
+          {
+            "startTime": "2026-12-10T17:00:00.000Z",
+            "startTimeFormatted": "18:00:00",
+            "endTime": "2026-12-10T19:00:00.000Z",
+            "endTimeFormatted": "20:00:00",
+            "day": 4,
+            "isFullyBooked": false,
+            "shiftCode": "2A",
+            "serviceCharge": {
+              "price": {
+                "amount": 7.95
+              },
+              "defaultPrice": {
+                "amount": 7.95
+              }
+            }
+          },
+          {
+            "startTime": "2026-12-10T17:00:00.000Z",
+            "startTimeFormatted": "18:00:00",
+            "endTime": "2026-12-10T21:00:00.000Z",
+            "endTimeFormatted": "22:00:00",
+            "day": 4,
+            "isFullyBooked": false,
+            "shiftCode": "2K",
+            "serviceCharge": {
+              "price": {
+                "amount": 5.95
+              },
+              "defaultPrice": {
+                "amount": 5.95
+              }
+            }
+          },
+          {
+            "startTime": "2026-12-10T18:00:00.000Z",
+            "startTimeFormatted": "19:00:00",
+            "endTime": "2026-12-10T20:00:00.000Z",
+            "endTimeFormatted": "21:00:00",
+            "day": 4,
+            "isFullyBooked": false,
+            "shiftCode": "2B",
+            "serviceCharge": {
+              "price": {
+                "amount": 7.95
+              },
+              "defaultPrice": {
+                "amount": 7.95
+              }
+            }
+          },
+          {
+            "startTime": "2026-12-10T19:00:00.000Z",
+            "startTimeFormatted": "20:00:00",
+            "endTime": "2026-12-10T21:00:00.000Z",
+            "endTimeFormatted": "22:00:00",
+            "day": 4,
+            "isFullyBooked": true,
+            "shiftCode": "2C",
+            "serviceCharge": {
+              "price": {
+                "amount": 7.95
+              },
+              "defaultPrice": {
+                "amount": 7.95
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "data": {
+    "recipeSuggestionsForProductId": [
+      {
+        "id": 443478,
+        "title": "Eenvoudige lasagne"
+      },
+      {
+        "id": 1199953,
+        "title": "Stamppot boerenkool "
+      },
+      {
+        "id": 84452,
+        "title": "Kip in de hoed"
+      },
+      {
+        "id": 1201361,
+        "title": "Gezonde lasagne met spinazie en ricotta"
+      },
+      {
+        "id": 1192924,
+        "title": "Klassieke hutspot"
+      }
+    ]
+  }
+}

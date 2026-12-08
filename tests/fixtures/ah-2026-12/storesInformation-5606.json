@@ -1,0 +1,21 @@
+{
+  "data": {
+    "storesInformation": {
+      "id": 5606,
+      "name": "Amsterdam Damrak",
+      "phone": "020 4235888",
+      "storeType": "TOGO",
+      "address": {
+        "street": "Damrak",
+        "houseNumber": "89",
+        "postalCode": "1012LP",
+        "city": "Amsterdam"
+      },
+      "geoLocation": {
+        "latitude": 52.3740059,
+        "longitude": 4.893675
+      },
+      "services": null
+    }
+  }
+}

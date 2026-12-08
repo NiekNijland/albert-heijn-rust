@@ -1,0 +1,1026 @@
+{
+  "data": {
+    "searchCategory": {
+      "totalFound": 17,
+      "searchId": "01M997JVS0NWWZV5NSY4X06RQA",
+      "products": [
+        {
+          "id": 1525,
+          "title": "AH Halfvolle melk",
+          "brand": "AH",
+          "salesUnitSize": "1 l",
+          "icons": [
+            "NUTRISCORE_B",
+            "VEGETARIAN",
+            "LOCALLY_PRODUCED",
+            "AVAILABLE_IN_STORE"
+          ],
+          "priceV2": {
+            "now": {
+              "amount": 1.29
+            },
+            "was": {
+              "amount": 1.29
+            },
+            "discount": null
+          },
+          "availability": {
+            "isOrderable": true
+          },
+          "imagePack": [
+            {
+              "small": {
+                "url": "https://static.ah.nl/dam/product/AHI_4879643562737165522d474542375145444f4f694667?revLabel=1&rendition=200x200_WEBP&fileType=binary",
+                "width": 200,
+                "height": 200
+              }
+            }
+          ]
+        },
+        {
+          "id": 33691,
+          "title": "AH Halfvolle melk",
+          "brand": "AH",
+          "salesUnitSize": "0,5 l",
+          "icons": [
+            "NUTRISCORE_B",
+            "VEGETARIAN",
+            "LOCALLY_PRODUCED",
+            "AVAILABLE_IN_STORE"
+          ],
+          "priceV2": {
+            "now": {
+              "amount": 0.79
+            },
+            "was": {
+              "amount": 0.79
+            },
+            "discount": null
+          },
+          "availability": {
+            "isOrderable": true
+          },
+          "imagePack": [
+            {
+              "small": {
+                "url": "https://static.ah.nl/dam/product/AHI_55783357433677465354616d6a324943746345576567?revLabel=1&rendition=200x200_WEBP&fileType=binary",
+                "width": 200,
+                "height": 200
+              }
+            }
+          ]
+        },
+        {
+          "id": 33693,
+          "title": "AH Halfvolle melk",
+          "brand": "AH",
+          "salesUnitSize": "1,5 l",
+          "icons": [
+            "NUTRISCORE_B",
+            "VEGETARIAN",
+            "LOCALLY_PRODUCED",
+            "AVAILABLE_IN_STORE"
+          ],
+          "priceV2": {
+            "now": {
+              "amount": 1.79
+            },
+            "was": {
+              "amount": 1.79
+            },
+            "discount": null
+          },
+          "availability": {
+            "isOrderable": true
+          },
+          "imagePack": [
+            {
+              "small": {
+                "url": "https://static.ah.nl/dam/product/AHI_6450356b7238614d537371596c645f596a686e315a67?revLabel=1&rendition=200x200_WEBP&fileType=binary",
+                "width": 200,
+                "height": 200
+              }
+            }
+          ]
+        },
+        {
+          "id": 61007,
+          "title": "AH Biologisch Halfvolle melk",
+          "brand": "AH Biologisch",
+          "salesUnitSize": "1 l",
+          "icons": [
+            "NUTRISCORE_B",
+            "VEGETARIAN",
+            "LOCALLY_PRODUCED",
+            "ORGANIC",
+            "AVAILABLE_IN_STORE"
+          ],
+          "priceV2": {
+            "now": {
+              "amount": 1.39
+            },
+            "was": {
+              "amount": 1.39
+            },
+            "discount": null
+          },
+          "availability": {
+            "isOrderable": true
+          },
+          "imagePack": [
+            {
+              "small": {
+                "url": "https://static.ah.nl/dam/product/AHI_4354523130313931343832?revLabel=1&rendition=200x200_WEBP&fileType=binary",
+                "width": 200,
+                "height": 200
+              }
+            }
+          ]
+        },
+        {
+          "id": 121577,
+          "title": "AH Halfvolle melkdrank extra calcium",
+          "brand": "AH",
+          "salesUnitSize": "1 l",
+          "icons": [
+            "NUTRISCORE_B",
+            "VEGETARIAN",
+            "LOCALLY_PRODUCED",
+            "AVAILABLE_IN_STORE"
+          ],
+          "priceV2": {
+            "now": {
+              "amount": 1.49
+            },
+            "was": {
+              "amount": 1.49
+            },
+            "discount": null
+          },
+          "availability": {
+            "isOrderable": true
+          },
+          "imagePack": [
+            {
+              "small": {
+                "url": "https://static.ah.nl/dam/product/AHI_4d334f5f5977793054626d4d506e356163634a637141?revLabel=1&rendition=200x200_WEBP&fileType=binary",
+                "width": 200,
+                "height": 200
+              }
+            }
+          ]
+        },
+        {
+          "id": 168925,
+          "title": "Arla Biologisch halfvolle melk",
+          "brand": "Arla",
+          "salesUnitSize": "1 l",
+          "icons": [
+            "NUTRISCORE_B",
+            "VEGETARIAN",
+            "ORGANIC",
+            "AVAILABLE_IN_STORE"
+          ],
+          "priceV2": {
+            "now": {
+              "amount": 1.89
+            },
+            "was": {
+              "amount": 1.89
+            },
+            "discount": null
+          },
+          "availability": {
+            "isOrderable": true
+          },
+          "imagePack": [
+            {
+              "small": {
+                "url": "https://static.ah.nl/dam/product/AHI_6667366a3571336b5444714f75305565674e45797267?revLabel=1&rendition=200x200_WEBP&fileType=binary",
+                "width": 200,
+                "height": 200
+              }
+            }
+          ]
+        },
+        {
+          "id": 200486,
+          "title": "De Zaanse Hoeve Halfvolle melk",
+          "brand": "De Zaanse Hoeve",
+          "salesUnitSize": "2 l",
+          "icons": [
+            "PRICE_FAVORITE",
+            "NUTRISCORE_B",
+            "VEGETARIAN",
+            "LOCALLY_PRODUCED",
+            "AVAILABLE_IN_STORE"
+          ],
+          "priceV2": {
+            "now": {
+              "amount": 1.45
+            },
+            "was": {
+              "amount": 1.45
+            },
+            "discount": null
+          },
+          "availability": {
+            "isOrderable": true
+          },
+          "imagePack": [
+            {
+              "small": {
+                "url": "https://static.ah.nl/dam/product/AHI_4354523130303533333732?revLabel=1&rendition=200x200_WEBP&fileType=binary",
+                "width": 200,
+                "height": 200
+              }
+            }
+          ]
+        },
+        {
+          "id": 208300,
+          "title": "Campina Halfvolle melk",
+          "brand": "Campina",
+          "salesUnitSize": "1 l",
+          "icons": [
+            "NUTRISCORE_B",
+            "AVAILABLE_IN_STORE"
+          ],
+          "priceV2": {
+            "now": {
+              "amount": 1.49
+            },
+            "was": {
+              "amount": 1.49
+            },
+            "discount": null
+          },
+          "availability": {
+            "isOrderable": true
+          },
+          "imagePack": [
+            {
+              "small": {
+                "url": "https://static.ah.nl/dam/product/AHI_4a524d38565f696f53557138764b33704676564b6b51?revLabel=1&rendition=200x200_WEBP&fileType=binary",
+                "width": 200,
+                "height": 200
+              }
+            }
+          ]
+        },
+        {
+          "id": 208278,
+          "title": "Campina Halfvolle melk voordeelpak",
+          "brand": "Campina",
+          "salesUnitSize": "2,4 l",
+          "icons": [
+            "NUTRISCORE_B",
+            "AVAILABLE_IN_STORE"
+          ],
+          "priceV2": {
+            "now": {
+              "amount": 2.79
+            },
+            "was": {
+              "amount": 2.79
+            },
+            "discount": null
+          },
+          "availability": {
+            "isOrderable": true
+          },
+          "imagePack": [
+            {
+              "small": {
+                "url": "https://static.ah.nl/dam/product/AHI_30374176436d4979526d69544a6b68546d546e5a6341?revLabel=1&rendition=200x200_WEBP&fileType=binary",
+                "width": 200,
+                "height": 200
+              }
+            }
+          ]
+        },
+        {
+          "id": 382907,
+          "title": "AH Biologisch Halfvolle melk",
+          "brand": "AH Biologisch",
+          "salesUnitSize": "1,5 l",
+          "icons": [
+            "NUTRISCORE_B",
+            "VEGETARIAN",
+            "LOCALLY_PRODUCED",
+            "ORGANIC",
+            "AVAILABLE_IN_STORE"
+          ],
+          "priceV2": {
+            "now": {
+              "amount": 1.95
+            },
+            "was": {
+              "amount": 1.95
+            },
+            "discount": null
+          },
+          "availability": {
+            "isOrderable": true
+          },
+          "imagePack": [
+            {
+              "small": {
+                "url": "https://static.ah.nl/dam/product/AHI_4354523130313836303331?revLabel=1&rendition=200x200_WEBP&fileType=binary",
+                "width": 200,
+                "height": 200
+              }
+            }
+          ]
+        },
+        {
+          "id": 389106,
+          "title": "AH Biologisch Halfvolle melk",
+          "brand": "AH Biologisch",
+          "salesUnitSize": "0,5 l",
+          "icons": [
+            "NUTRISCORE_B",
+            "VEGETARIAN",
+            "LOCALLY_PRODUCED",
+            "ORGANIC",
+            "AVAILABLE_IN_STORE"
+          ],
+          "priceV2": {
+            "now": {
+              "amount": 0.89
+            },
+            "was": {
+              "amount": 0.89
+            },
+            "discount": null
+          },
+          "availability": {
+            "isOrderable": true
+          },
+          "imagePack": [
+            {
+              "small": {
+                "url": "https://static.ah.nl/dam/product/AHI_304d6a7470627262516f47674e58393566384f324741?revLabel=1&rendition=200x200_WEBP&fileType=binary",
+                "width": 200,
+                "height": 200
+              }
+            }
+          ]
+        },
+        {
+          "id": 407049,
+          "title": "Arla Biologisch halfvolle melk",
+          "brand": "Arla",
+          "salesUnitSize": "1,5 l",
+          "icons": [
+            "NUTRISCORE_B",
+            "VEGETARIAN",
+            "ORGANIC",
+            "AVAILABLE_IN_STORE"
+          ],
+          "priceV2": {
+            "now": {
+              "amount": 2.49
+            },
+            "was": {
+              "amount": 2.49
+            },
+            "discount": null
+          },
+          "availability": {
+            "isOrderable": true
+          },
+          "imagePack": [
+            {
+              "small": {
+                "url": "https://static.ah.nl/dam/product/AHI_4254666a7339533251586d624577534a4b764d667351?revLabel=1&rendition=200x200_WEBP&fileType=binary",
+                "width": 200,
+                "height": 200
+              }
+            }
+          ]
+        },
+        {
+          "id": 441199,
+          "title": "Campina Halfvolle melk voordeelverpakking",
+          "brand": "Campina",
+          "salesUnitSize": "1,5 l",
+          "icons": [
+            "NUTRISCORE_B",
+            "AVAILABLE_IN_STORE"
+          ],
+          "priceV2": {
+            "now": {
+              "amount": 1.89
+            },
+            "was": {
+              "amount": 1.89
+            },
+            "discount": null
+          },
+          "availability": {
+            "isOrderable": true
+          },
+          "imagePack": [
+            {
+              "small": {
+                "url": "https://static.ah.nl/dam/product/AHI_5f425a714e2d4c645247536f716169534c6e6e644b77?revLabel=1&rendition=200x200_WEBP&fileType=binary",
+                "width": 200,
+                "height": 200
+              }
+            }
+          ]
+        },
+        {
+          "id": 443661,
+          "title": "AH Biologisch Halfvolle melk",
+          "brand": "AH Biologisch",
+          "salesUnitSize": "2 l",
+          "icons": [
+            "NUTRISCORE_B",
+            "VEGETARIAN",
+            "LOCALLY_PRODUCED",
+            "ORGANIC",
+            "AVAILABLE_IN_STORE"
+          ],
+          "priceV2": {
+            "now": {
+              "amount": 2.55
+            },
+            "was": {
+              "amount": 2.55
+            },
+            "discount": null
+          },
+          "availability": {
+            "isOrderable": true
+          },
+          "imagePack": [
+            {
+              "small": {
+                "url": "https://static.ah.nl/dam/product/AHI_4354523130313832393537?revLabel=1&rendition=200x200_WEBP&fileType=binary",
+                "width": 200,
+                "height": 200
+              }
+            }
+          ]
+        },
+        {
+          "id": 537094,
+          "title": "Kalverliefde Biologische halfvolle melk",
+          "brand": "Kalverliefde",
+          "salesUnitSize": "1 l",
+          "icons": [
+            "NUTRISCORE_B",
+            "VEGETARIAN",
+            "ORGANIC",
+            "AVAILABLE_IN_STORE"
+          ],
+          "priceV2": {
+            "now": {
+              "amount": 2.39
+            },
+            "was": {
+              "amount": 2.39
+            },
+            "discount": null
+          },
+          "availability": {
+            "isOrderable": true
+          },
+          "imagePack": [
+            {
+              "small": {
+                "url": "https://static.ah.nl/dam/product/AHI_43545239383937383038?revLabel=1&rendition=200x200_WEBP&fileType=binary",
+                "width": 200,
+                "height": 200
+              }
+            }
+          ]
+        },
+        {
+          "id": 594895,
+          "title": "AH Halfvolle zuiveldrink",
+          "brand": "AH",
+          "salesUnitSize": "1 l",
+          "icons": [
+            "NUTRISCORE_B",
+            "VEGETARIAN",
+            "AVAILABLE_IN_STORE"
+          ],
+          "priceV2": {
+            "now": {
+              "amount": 1.19
+            },
+            "was": {
+              "amount": 1.19
+            },
+            "discount": null
+          },
+          "availability": {
+            "isOrderable": true
+          },
+          "imagePack": [
+            {
+              "small": {
+                "url": "https://static.ah.nl/dam/product/AHI_555378635436674d52726d4f643055537078426b7551?revLabel=1&rendition=200x200_WEBP&fileType=binary",
+                "width": 200,
+                "height": 200
+              }
+            }
+          ]
+        },
+        {
+          "id": 628199,
+          "title": "Kalverliefde Houdbare biologische halfvolle melk",
+          "brand": "Kalverliefde",
+          "salesUnitSize": "1 l",
+          "icons": [
+            "NUTRISCORE_B",
+            "VEGETARIAN",
+            "ORGANIC",
+            "AVAILABLE_IN_STORE"
+          ],
+          "priceV2": {
+            "now": {
+              "amount": 2.19
+            },
+            "was": {
+              "amount": 2.19
+            },
+            "discount": null
+          },
+          "availability": {
+            "isOrderable": true
+          },
+          "imagePack": [
+            {
+              "small": {
+                "url": "https://static.ah.nl/dam/product/AHI_333248577a6f383154326d4b4d513251714254363467?revLabel=1&rendition=200x200_WEBP&fileType=binary",
+                "width": 200,
+                "height": 200
+              }
+            },
+            {
+              "small": {
+                "url": "https://static.ah.nl/dam/product/AHI_7434304955466c7553464b414c316a4475536f685477?revLabel=1&rendition=200x200_WEBP&fileType=binary",
+                "width": 200,
+                "height": 200
+              }
+            },
+            {
+              "small": {
+                "url": "https://static.ah.nl/dam/product/AHI_6f584d5a5f43746b524336584872494a62656f335451?revLabel=1&rendition=200x200_WEBP&fileType=binary",
+                "width": 200,
+                "height": 200
+              }
+            },
+            {
+              "small": {
+                "url": "https://static.ah.nl/dam/product/AHI_4464345f66556c5a5154436e57305f62302d476a7751?revLabel=1&rendition=200x200_WEBP&fileType=binary",
+                "width": 200,
+                "height": 200
+              }
+            },
+            {
+              "small": {
+                "url": "https://static.ah.nl/dam/product/AHI_42746333544965645345654a6e52767258704b4a3067?revLabel=1&rendition=200x200_WEBP&fileType=binary",
+                "width": 200,
+                "height": 200
+              }
+            }
+          ]
+        }
+      ],
+      "facets": {
+        "facets": [
+          {
+            "label": "product.properties.nutri-score",
+            "name": "Nutri-Score",
+            "type": "MULTIPLE",
+            "options": [
+              {
+                "name": "Score B",
+                "value": "b",
+                "matches": 17,
+                "selected": false
+              }
+            ]
+          },
+          {
+            "label": "product.properties.dieet",
+            "name": "Dieet",
+            "type": "MULTIPLE",
+            "options": [
+              {
+                "name": "Laag zout",
+                "value": "laag-zout",
+                "matches": 17,
+                "selected": false
+              },
+              {
+                "name": "Laag vet",
+                "value": "laag-vet",
+                "matches": 16,
+                "selected": false
+              },
+              {
+                "name": "Schijf van Vijf",
+                "value": "schijf-van-vijf",
+                "matches": 15,
+                "selected": false
+              },
+              {
+                "name": "Vegetarisch",
+                "value": "vegetarisch",
+                "matches": 14,
+                "selected": false
+              },
+              {
+                "name": "Biologisch",
+                "value": "biologisch",
+                "matches": 8,
+                "selected": false
+              }
+            ]
+          },
+          {
+            "label": "product.properties.allergie",
+            "name": "Allergie",
+            "type": "MULTIPLE",
+            "options": [
+              {
+                "name": "Zonder eieren",
+                "value": "zonder-eieren",
+                "matches": 17,
+                "selected": false
+              },
+              {
+                "name": "Zonder gluten",
+                "value": "zonder-gluten",
+                "matches": 17,
+                "selected": false
+              },
+              {
+                "name": "Zonder noten",
+                "value": "zonder-noten",
+                "matches": 17,
+                "selected": false
+              },
+              {
+                "name": "Zonder pinda's",
+                "value": "zonder-pindas",
+                "matches": 17,
+                "selected": false
+              },
+              {
+                "name": "Zonder schelpdieren",
+                "value": "zonder-schelpdieren",
+                "matches": 17,
+                "selected": false
+              },
+              {
+                "name": "Zonder soja",
+                "value": "zonder-soja",
+                "matches": 17,
+                "selected": false
+              }
+            ]
+          },
+          {
+            "label": "product.brand.name",
+            "name": "Merk",
+            "type": "SINGLE",
+            "options": [
+              {
+                "name": "AH",
+                "value": "ah",
+                "matches": 5,
+                "selected": false
+              },
+              {
+                "name": "AH Biologisch",
+                "value": "ah-biologisch",
+                "matches": 4,
+                "selected": false
+              },
+              {
+                "name": "Arla",
+                "value": "arla",
+                "matches": 2,
+                "selected": false
+              },
+              {
+                "name": "Campina",
+                "value": "campina",
+                "matches": 3,
+                "selected": false
+              },
+              {
+                "name": "De Zaanse Hoeve",
+                "value": "de-zaanse-hoeve",
+                "matches": 1,
+                "selected": false
+              },
+              {
+                "name": "Kalverliefde",
+                "value": "kalverliefde",
+                "matches": 2,
+                "selected": false
+              }
+            ]
+          },
+          {
+            "label": "taxonomy.nodes",
+            "name": "Soort",
+            "type": "SINGLE",
+            "options": [
+              {
+                "name": "Halfvolle melk",
+                "value": 2390,
+                "matches": 17,
+                "selected": false
+              },
+              {
+                "name": "Melk",
+                "value": 1319,
+                "matches": 17,
+                "selected": false
+              }
+            ]
+          },
+          {
+            "label": "product.properties.vetgehalte",
+            "name": "Vetgehalte",
+            "type": "MULTIPLE",
+            "options": [
+              {
+                "name": "Halfvol",
+                "value": "halfvol",
+                "matches": 17,
+                "selected": false
+              }
+            ]
+          },
+          {
+            "label": "product.properties.gezouten-ongezouten",
+            "name": "Gezouten/ongezouten",
+            "type": "SINGLE",
+            "options": [
+              {
+                "name": "Ongezouten",
+                "value": "ongezouten",
+                "matches": 14,
+                "selected": false
+              },
+              {
+                "name": "Gezouten",
+                "value": "gezouten",
+                "matches": 1,
+                "selected": false
+              }
+            ]
+          },
+          {
+            "label": "product.properties.keurmerk",
+            "name": "Keurmerk",
+            "type": "SINGLE",
+            "options": [
+              {
+                "name": "Beter voor Koe, Natuur en Boer",
+                "value": "koenatuurboer",
+                "matches": 6,
+                "selected": false
+              },
+              {
+                "name": "Planet Proof",
+                "value": "onthewaytoplanetproof",
+                "matches": 3,
+                "selected": false
+              },
+              {
+                "name": "Weidemelk",
+                "value": "weidemelk",
+                "matches": 3,
+                "selected": false
+              }
+            ]
+          },
+          {
+            "label": "product.properties.diersoort",
+            "name": "Diersoort",
+            "type": "MULTIPLE",
+            "options": [
+              {
+                "name": "Rund",
+                "value": "rund",
+                "matches": 2,
+                "selected": false
+              }
+            ]
+          },
+          {
+            "label": "price",
+            "name": "Prijs",
+            "type": "RANGE",
+            "options": [
+              {
+                "name": "0.00 tot 1.00",
+                "value": "[0,100)",
+                "matches": 2,
+                "selected": false
+              },
+              {
+                "name": "1.00 tot 2.00",
+                "value": "[100,200)",
+                "matches": 10,
+                "selected": false
+              },
+              {
+                "name": "2.00 tot 3.00",
+                "value": "[200,300)",
+                "matches": 5,
+                "selected": false
+              },
+              {
+                "name": "3.00 tot 4.00",
+                "value": "[300,400)",
+                "matches": 0,
+                "selected": false
+              },
+              {
+                "name": "4.00 tot 5.00",
+                "value": "[400,500)",
+                "matches": 0,
+                "selected": false
+              },
+              {
+                "name": "5.00 tot 6.00",
+                "value": "[500,600)",
+                "matches": 0,
+                "selected": false
+              },
+              {
+                "name": "6.00 tot 7.00",
+                "value": "[600,700)",
+                "matches": 0,
+                "selected": false
+              },
+              {
+                "name": "7.00 tot 8.00",
+                "value": "[700,800)",
+                "matches": 0,
+                "selected": false
+              },
+              {
+                "name": "8.00 tot 9.00",
+                "value": "[800,900)",
+                "matches": 0,
+                "selected": false
+              },
+              {
+                "name": "9.00 tot 10.00",
+                "value": "[900,1000)",
+                "matches": 0,
+                "selected": false
+              },
+              {
+                "name": "10.00 tot 11.00",
+                "value": "[1000,1100)",
+                "matches": 0,
+                "selected": false
+              },
+              {
+                "name": "11.00 tot 12.00",
+                "value": "[1100,1200)",
+                "matches": 0,
+                "selected": false
+              },
+              {
+                "name": "12.00 tot 13.00",
+                "value": "[1200,1300)",
+                "matches": 0,
+                "selected": false
+              },
+              {
+                "name": "13.00 tot 14.00",
+                "value": "[1300,1400)",
+                "matches": 0,
+                "selected": false
+              },
+              {
+                "name": "14.00 tot 15.00",
+                "value": "[1400,1500)",
+                "matches": 0,
+                "selected": false
+              },
+              {
+                "name": "15.00 tot 16.00",
+                "value": "[1500,1600)",
+                "matches": 0,
+                "selected": false
+              },
+              {
+                "name": "16.00 tot 17.00",
+                "value": "[1600,1700)",
+                "matches": 0,
+                "selected": false
+              },
+              {
+                "name": "17.00 tot 18.00",
+                "value": "[1700,1800)",
+                "matches": 0,
+                "selected": false
+              },
+              {
+                "name": "18.00 tot 19.00",
+                "value": "[1800,1900)",
+                "matches": 0,
+                "selected": false
+              },
+              {
+                "name": "19.00 tot 20.00",
+                "value": "[1900,2000)",
+                "matches": 0,
+                "selected": false
+              },
+              {
+                "name": "gelijk aan of meer dan 20.00",
+                "value": ">= 2000",
+                "matches": 0,
+                "selected": false
+              }
+            ]
+          }
+        ],
+        "quickFilters": [
+          {
+            "label": "product.properties.uitgelicht",
+            "name": "Uitgelicht",
+            "type": "MULTIPLE",
+            "options": [
+              {
+                "name": "Prijsfavoriet",
+                "value": "prijsfavoriet",
+                "matches": 1,
+                "selected": false
+              }
+            ]
+          },
+          {
+            "label": "product.properties.dieet",
+            "name": "Dieet",
+            "type": "MULTIPLE",
+            "options": [
+              {
+                "name": "Biologisch",
+                "value": "biologisch",
+                "matches": 8,
+                "selected": false
+              }
+            ]
+          },
+          {
+            "label": "product.properties.uitgelicht",
+            "name": "Uitgelicht",
+            "type": "MULTIPLE",
+            "options": [
+              {
+                "name": "Uit Nederland",
+                "value": "uit-nederland",
+                "matches": 9,
+                "selected": false
+              }
+            ]
+          },
+          {
+            "label": "product.properties.dieet",
+            "name": "Dieet",
+            "type": "MULTIPLE",
+            "options": [
+              {
+                "name": "Vegetarisch",
+                "value": "vegetarisch",
+                "matches": 14,
+                "selected": false
+              }
+            ]
+          },
+          {
+            "label": "product.properties.dieet",
+            "name": "Dieet",
+            "type": "MULTIPLE",
+            "options": [
+              {
+                "name": "Schijf van Vijf",
+                "value": "schijf-van-vijf",
+                "matches": 15,
+                "selected": false
+              }
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "data": {
+    "product": {
+      "id": 485120,
+      "hqId": 884392,
+      "title": "Syoss Keratin shampoo",
+      "brand": "Syoss",
+      "category": "Drogisterij/Shampoo alle haartypes",
+      "summary": "Syoss intense keratin deep caring shampoo 440ml herstelt broos en breekbaar haar en vult het haar aan met keratine, voor tot 5x sterker haar.",
+      "highlights": [
+        "Tot 5x sterker haar (vs. Onbehandeld haar)",
+        "De shampoo is speciaal ontwikkeld voor sterk beschadigd haar",
+        "Met 4% plex-bond-complex",
+        "De formule bevat 88% ingredienten van natuurlijke oorsprong (incl. Water)"
+      ],
+      "highlight": null,
+      "additionalInformation": "<p>Syoss intense keratin shampoo 440ml - shampoo voor broos en breekbaar haar, met 5% keratin-strong-complex<br></p><ul><li>Met meer dan 45 jaar ervaring in haarverzorging zijn Syoss haarproducten ontwikkeld voor professionele resultaten. </li><li>De diep verzorgende formule met 5% keratin-strong-complex versterkt het haar van binnenin. </li><li>Voor prachtig en gezond uitziend haar van binnenuit.</li><li>Deze shampoo herstelt broos en breekbaar haar en vult het haar aan met keratine, voor tot 5x sterker haar.</li></ul>",
+      "icons": [
+        "AVAILABLE_IN_STORE"
+      ],
+      "salesUnitSize": "440 ml",
+      "webPath": "/producten/product/wi485120/syoss-keratin-shampoo",
+      "ageCheck": false,
+      "privateLabel": false,
+      "isSponsored": null,
+      "isSample": false,
+      "minBestBeforeDays": null,
+      "isDeactivated": false,
+      "isMedicine": false,
+      "isMedicalDevice": false,
+      "shopType": "AH",
+      "priceV2": {
+        "now": {
+          "amount": 7.99,
+          "formattedV2": "€7.99"
+        },
+        "was": {
+          "amount": 7.99
+        },
+        "unitInfo": {
+          "description": "LT",
+          "price": {
+            "amount": 18.16,
+            "formattedV2": "€18.16"
+          }
+        },
+        "discount": {
+          "segmentId": 821737,
+          "description": "1 + 1 gratis",
+          "type": "Normal",
+          "promotionType": "NATIONAL",
+          "segmentType": "AH",
+          "subtitle": null,
+          "wasPriceVisible": true,
+          "productCount": 310,
+          "multipleItemPromotion": true,
+          "smartLabel": ""
+        },
+        "promotionLabel": {
+          "tiers": [
+            {
+              "mechanism": "X_PLUS_Y_FREE",
+              "description": "1+1 gratis"
+            }
+          ]
+        }
+      },
+      "availability": {
+        "isOrderable": true,
+        "isVisible": true,
+        "availabilityLabel": null,
+        "maxUnits": null,
+        "online": {
+          "status": "AVAILABLE"
+        },
+        "offline": {
+          "status": "AVAILABLE"
+        },
+        "unavailableForOrder": null
+      },
+      "imagePack": [
+        {
+          "small": {
+            "url": "https://static.ah.nl/dam/product/AHI_73745744517373615459795f4c73752d6c6141696467?revLabel=1&rendition=200x200_WEBP&fileType=binary",
+            "width": 200,
+            "height": 200
+          },
+          "medium": {
+            "url": "https://static.ah.nl/dam/product/AHI_73745744517373615459795f4c73752d6c6141696467?revLabel=1&rendition=400x400_WEBP&fileType=binary",
+            "width": 400,
+            "height": 400
+          },
+          "large": {
+            "url": "https://static.ah.nl/dam/product/AHI_73745744517373615459795f4c73752d6c6141696467?revLabel=1&rendition=800x800_WEBP&fileType=binary",
+            "width": 800,
+            "height": 800
+          }
+        }
+      ],
+      "taxonomyPath": [
+        {
+          "id": 1045,
+          "name": "Drogisterij",
+          "slugifiedName": "drogisterij",
+          "active": true
+        },
+        {
+          "id": 1958,
+          "name": "Haarverzorging",
+          "slugifiedName": "haarverzorging",
+          "active": true
+        },
+        {
+          "id": 4862,
+          "name": "Shampoo",
+          "slugifiedName": "shampoo",
+          "active": true
+        },
+        {
+          "id": 1511,
+          "name": "Shampoo alle haartypes",
+          "slugifiedName": "shampoo-alle-haartypes",
+          "active": true
+        }
+      ],
+      "tradeItem": {
+        "gtin": "05410091775421",
+        "gln": "5410091300081",
+        "contents": {
+          "netContents": [
+            "440.0 Milliliter"
+          ],
+          "servingSize": null,
+          "drainedWeight": null,
+          "servingsPerPackage": null,
+          "statement": null,
+          "eMark": false
+        },
+        "ingredients": {
+          "statement": null,
+          "nonfoodIngredientStatement": "INGREDIENTS: Aqua (Water, Eau) · Sodium Laureth Sulfate · Cocamidopropyl Betaine · Sodium Chloride · PEG-7 Glyceryl Cocoate · Hydrolyzed Keratin · Dimethicone · Sodium Benzoate · Parfum (Fragrance) · Citric Acid · Amodimethicone · Guar Hydroxypropyltrimonium Chloride · Hydrogenated Castor Oil · Glycol Distearate · Laureth-4 · PEG-40 Hydrogenated Castor Oil · PEG-120 Methyl Glucose Dioleate · Tetramethyl Acetyloctahydronaphthalenes · Laureth-23 · Prunus Armeniaca (Apricot) Kernel Oil · Trideceth-10 · Sodium Hydroxide · Linalool · Linalyl Acetate · Propylene Glycol · Acetyl Cedrene · Phenoxyethanol · Sodium Salicylate\n",
+          "allergens": null
+        },
+        "nutritions": null,
+        "storage": {
+          "lifeSpan": [
+            "12 mnds"
+          ]
+        },
+        "origin": null,
+        "usage": {
+          "ageDescription": null,
+          "servingSuggestion": null,
+          "precautions": null
+        },
+        "contact": {
+          "name": "Henkel AG & Co. KGaA",
+          "address": "www.syoss.nl"
+        },
+        "marketing": null
+      }
+    }
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "data": {
+    "products": [
+      {
+        "id": 582865,
+        "title": "Arla Biologisch halfvolle melk 3-pack",
+        "brand": "Arla",
+        "salesUnitSize": "3 stuks",
+        "icons": [
+          "AVAILABLE_IN_STORE"
+        ],
+        "priceV2": {
+          "now": {
+            "amount": 5.39
+          },
+          "was": {
+            "amount": 5.67
+          },
+          "discount": {
+            "description": "5% volume voordeel"
+          }
+        },
+        "availability": {
+          "isOrderable": true
+        },
+        "tradeItem": null
+      },
+      {
+        "id": 1525,
+        "title": "AH Halfvolle melk",
+        "brand": "AH",
+        "salesUnitSize": "1 l",
+        "icons": [
+          "NUTRISCORE_B",
+          "VEGETARIAN",
+          "LOCALLY_PRODUCED",
+          "AVAILABLE_IN_STORE"
+        ],
+        "priceV2": {
+          "now": {
+            "amount": 1.29
+          },
+          "was": {
+            "amount": 1.29
+          },
+          "discount": null
+        },
+        "availability": {
+          "isOrderable": true
+        },
+        "tradeItem": {
+          "gtin": "08710400003601"
+        }
+      },
+      {
+        "id": 129400,
+        "title": "AH Avocado eetrijp",
+        "brand": "AH",
+        "salesUnitSize": "2 stuks",
+        "icons": [
+          "NUTRISCORE_A",
+          "AVAILABLE_IN_STORE"
+        ],
+        "priceV2": {
+          "now": {
+            "amount": 3.19
+          },
+          "was": {
+            "amount": 3.19
+          },
+          "discount": null
+        },
+        "availability": {
+          "isOrderable": true
+        },
+        "tradeItem": {
+          "gtin": "08710400388142"
+        }
+      }
+    ]
+  }
+}

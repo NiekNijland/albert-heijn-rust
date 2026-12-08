@@ -1,0 +1,264 @@
+[
+  {
+    "webshopId": 582865,
+    "hqId": 0,
+    "title": "Arla Biologisch halfvolle melk 3-pack",
+    "salesUnitSize": "3 stuks",
+    "unitPriceDescription": null,
+    "images": [
+      {
+        "width": 800,
+        "height": 800,
+        "url": "https://static.ah.nl/dam/product/AHI_4649746361317a775370437a44354e58573837772d77?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+      },
+      {
+        "width": 400,
+        "height": 400,
+        "url": "https://static.ah.nl/dam/product/AHI_4649746361317a775370437a44354e58573837772d77?revLabel=1&rendition=400x400_WEBP&fileType=binary"
+      },
+      {
+        "width": 200,
+        "height": 200,
+        "url": "https://static.ah.nl/dam/product/AHI_4649746361317a775370437a44354e58573837772d77?revLabel=1&rendition=200x200_WEBP&fileType=binary"
+      },
+      {
+        "width": 48,
+        "height": 48,
+        "url": "https://static.ah.nl/dam/product/AHI_4649746361317a775370437a44354e58573837772d77?revLabel=1&rendition=48x48_GIF&fileType=binary"
+      },
+      {
+        "width": 80,
+        "height": 80,
+        "url": "https://static.ah.nl/dam/product/AHI_4649746361317a775370437a44354e58573837772d77?revLabel=1&rendition=80x80_JPG&fileType=binary"
+      }
+    ],
+    "bonusStartDate": "2026-12-07",
+    "bonusEndDate": "2999-12-31",
+    "discountType": "AHOO",
+    "segmentType": "AHOO",
+    "promotionType": "AHONLINE",
+    "bonusMechanism": "5% volume voordeel",
+    "currentPrice": 5.39,
+    "priceBeforeBonus": 5.67,
+    "orderAvailabilityStatus": "IN_ASSORTMENT",
+    "orderAvailabilityDescription": null,
+    "mainCategory": "Zuivel, eieren",
+    "subCategory": "Halfvolle melk",
+    "brand": "Arla",
+    "shopType": "AH",
+    "bonusPeriodDescription": "",
+    "availableOnline": true,
+    "isPreviouslyBought": false,
+    "descriptionHighlights": "<p>Melk van Arla biologisch. Goed voor de natuur en goed voor jou. Gewoon puur natuur, daar hoeven we niets aan toe te voegen.</p><p><ul><li>Arla Biologisch halfvolle melk 1L 3x</li></ul></p>",
+    "propertyIcons": [],
+    "stickers": null,
+    "nutriscore": null,
+    "nix18": false,
+    "isStapelBonus": false,
+    "extraDescriptions": [],
+    "bonusSegmentId": null,
+    "bonusSegmentDescription": "",
+    "isBonus": true,
+    "hasListPrice": false,
+    "descriptionFull": "Dit pakket wordt als losse artikelen geleverd.",
+    "isOrderable": true,
+    "isInfiniteBonus": false,
+    "isSample": false,
+    "isBonusPrice": true,
+    "isSponsored": false,
+    "auctionId": null,
+    "isVirtualBundle": true,
+    "virtualBundleItems": [
+      {
+        "productId": 168925,
+        "quantity": 3
+      }
+    ],
+    "productCount": null,
+    "multipleItemPromotion": false,
+    "labelType": "ONLINE",
+    "discountLabels": [
+      {
+        "code": "DISCOUNT_BUNDLE_BULK",
+        "defaultDescription": "5% volume voordeel",
+        "amount": null,
+        "deliveryType": null,
+        "count": null,
+        "freeCount": null,
+        "actualCount": null,
+        "price": null,
+        "percentage": 5,
+        "unit": null,
+        "precisePercentage": 5
+      }
+    ],
+    "isFavorite": null,
+    "externalWebshopUrl": null,
+    "minBestBeforeDays": null,
+    "medicalDeviceTypeCode": null,
+    "medicineTypeCode": null
+  },
+  {
+    "webshopId": 1525,
+    "hqId": 11943,
+    "title": "AH Halfvolle melk",
+    "salesUnitSize": "1 l",
+    "unitPriceDescription": "prijs per liter €1.29",
+    "images": [
+      {
+        "width": 800,
+        "height": 800,
+        "url": "https://static.ah.nl/dam/product/AHI_4879643562737165522d474542375145444f4f694667?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+      },
+      {
+        "width": 400,
+        "height": 400,
+        "url": "https://static.ah.nl/dam/product/AHI_4879643562737165522d474542375145444f4f694667?revLabel=1&rendition=400x400_WEBP&fileType=binary"
+      },
+      {
+        "width": 200,
+        "height": 200,
+        "url": "https://static.ah.nl/dam/product/AHI_4879643562737165522d474542375145444f4f694667?revLabel=1&rendition=200x200_WEBP&fileType=binary"
+      },
+      {
+        "width": 48,
+        "height": 48,
+        "url": "https://static.ah.nl/dam/product/AHI_4879643562737165522d474542375145444f4f694667?revLabel=1&rendition=48x48_GIF&fileType=binary"
+      },
+      {
+        "width": 80,
+        "height": 80,
+        "url": "https://static.ah.nl/dam/product/AHI_4879643562737165522d474542375145444f4f694667?revLabel=1&rendition=80x80_JPG&fileType=binary"
+      }
+    ],
+    "bonusStartDate": null,
+    "bonusEndDate": null,
+    "discountType": null,
+    "segmentType": null,
+    "promotionType": null,
+    "bonusMechanism": null,
+    "currentPrice": null,
+    "priceBeforeBonus": 1.29,
+    "orderAvailabilityStatus": "IN_ASSORTMENT",
+    "orderAvailabilityDescription": null,
+    "mainCategory": "Zuivel, eieren",
+    "subCategory": "Halfvolle melk",
+    "brand": "AH",
+    "shopType": "AH",
+    "bonusPeriodDescription": null,
+    "availableOnline": true,
+    "isPreviouslyBought": false,
+    "descriptionHighlights": "<p>Verse halfvolle melk voor iedere dag. Een natuurlijke bron van calcium.</p><p><ul><li>Weidemelk keurmerk: koeien die minimaal 120 dagen, 6 uur per dag in de wei lopen.||Lekker met ontbijtgranen||[Beter voor tekst graag in 1 bulletpoint dus niet splitsen over meerdere bulletpoints! (in omschrijving tekst)]. \"BETER VOOR NATUUR & BOER. Dit product is afkomstig van boeren en. telers die bovenwettelijke inspanningen. leveren op biodiversiteit, klimaat en. dierenwelzijn. Voor hun inspanningen. ontvangen zij een premie. De naleving. van dit onafhankelijke keurmerk wordt. jaarlijks gecontroleerd. Meer informatie:. betervoornatuurenboer.nl\". [Weidegang tekst graag in 1 bulletpoint dus niet split</li></ul></p>",
+    "propertyIcons": [
+      "vega",
+      "lokaal"
+    ],
+    "stickers": null,
+    "nutriscore": "B",
+    "nix18": false,
+    "isStapelBonus": false,
+    "extraDescriptions": [],
+    "bonusSegmentId": null,
+    "bonusSegmentDescription": null,
+    "isBonus": false,
+    "hasListPrice": null,
+    "descriptionFull": "",
+    "isOrderable": true,
+    "isInfiniteBonus": false,
+    "isSample": false,
+    "isBonusPrice": null,
+    "isSponsored": false,
+    "auctionId": null,
+    "isVirtualBundle": false,
+    "virtualBundleItems": null,
+    "productCount": null,
+    "multipleItemPromotion": null,
+    "labelType": null,
+    "discountLabels": [],
+    "isFavorite": null,
+    "externalWebshopUrl": null,
+    "minBestBeforeDays": null,
+    "medicalDeviceTypeCode": null,
+    "medicineTypeCode": null
+  },
+  {
+    "webshopId": 129400,
+    "hqId": 571118,
+    "title": "AH Avocado eetrijp",
+    "salesUnitSize": "2 stuks",
+    "unitPriceDescription": null,
+    "images": [
+      {
+        "width": 800,
+        "height": 800,
+        "url": "https://static.ah.nl/dam/product/AHI_43545239393339323834?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+      },
+      {
+        "width": 400,
+        "height": 400,
+        "url": "https://static.ah.nl/dam/product/AHI_43545239393339323834?revLabel=1&rendition=400x400_WEBP&fileType=binary"
+      },
+      {
+        "width": 200,
+        "height": 200,
+        "url": "https://static.ah.nl/dam/product/AHI_43545239393339323834?revLabel=1&rendition=200x200_WEBP&fileType=binary"
+      },
+      {
+        "width": 48,
+        "height": 48,
+        "url": "https://static.ah.nl/dam/product/AHI_43545239393339323834?revLabel=1&rendition=48x48_GIF&fileType=binary"
+      },
+      {
+        "width": 80,
+        "height": 80,
+        "url": "https://static.ah.nl/dam/product/AHI_43545239393339323834?revLabel=1&rendition=80x80_JPG&fileType=binary"
+      }
+    ],
+    "bonusStartDate": null,
+    "bonusEndDate": null,
+    "discountType": null,
+    "segmentType": null,
+    "promotionType": null,
+    "bonusMechanism": null,
+    "currentPrice": null,
+    "priceBeforeBonus": 3.19,
+    "orderAvailabilityStatus": "IN_ASSORTMENT",
+    "orderAvailabilityDescription": null,
+    "mainCategory": "Groente, aardappelen",
+    "subCategory": "Avocado",
+    "brand": "AH",
+    "shopType": "AH",
+    "bonusPeriodDescription": null,
+    "availableOnline": true,
+    "isPreviouslyBought": false,
+    "descriptionHighlights": "<p>Avocado is een zachte en romige vrucht. Lekker in een salade of\n\t\t\t\t  op brood. Avocado is het hoofdingredient voor het maken van verse guacamole.</p><p><ul><li>Smaak: De avocado heeft een zacht en romige \t\t\t\t\t\tsmaak.||Bewaren: In de koelkast.</li></ul></p>",
+    "propertyIcons": [],
+    "stickers": null,
+    "nutriscore": "A",
+    "nix18": false,
+    "isStapelBonus": false,
+    "extraDescriptions": [],
+    "bonusSegmentId": null,
+    "bonusSegmentDescription": null,
+    "isBonus": false,
+    "hasListPrice": null,
+    "descriptionFull": "",
+    "isOrderable": true,
+    "isInfiniteBonus": false,
+    "isSample": false,
+    "isBonusPrice": null,
+    "isSponsored": false,
+    "auctionId": null,
+    "isVirtualBundle": false,
+    "virtualBundleItems": null,
+    "productCount": null,
+    "multipleItemPromotion": null,
+    "labelType": null,
+    "discountLabels": [],
+    "isFavorite": null,
+    "externalWebshopUrl": null,
+    "minBestBeforeDays": 2,
+    "medicalDeviceTypeCode": null,
+    "medicineTypeCode": null
+  }
+]

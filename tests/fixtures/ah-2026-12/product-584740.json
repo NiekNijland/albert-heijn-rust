@@ -1,0 +1,126 @@
+{
+  "data": {
+    "product": {
+      "id": 584740,
+      "hqId": null,
+      "title": "Berberana Red dragon tempranillo 6 flessen",
+      "brand": "Berberana",
+      "category": "Bier, wijn, aperitieven/Tempranillo (Soepel)",
+      "summary": null,
+      "highlights": [
+        "Berberana Red dragon tempranillo 6x"
+      ],
+      "highlight": null,
+      "additionalInformation": "Dit pakket wordt als losse artikelen geleverd.",
+      "icons": [
+        "AVAILABLE_IN_STORE"
+      ],
+      "salesUnitSize": "6 stuks",
+      "webPath": "/producten/product/wi584740/berberana-red-dragon-tempranillo-6-flessen",
+      "ageCheck": true,
+      "privateLabel": false,
+      "isSponsored": null,
+      "isSample": false,
+      "minBestBeforeDays": null,
+      "isDeactivated": false,
+      "isMedicine": false,
+      "isMedicalDevice": false,
+      "shopType": "AH",
+      "priceV2": {
+        "now": {
+          "amount": 17.95,
+          "formattedV2": "€17.95"
+        },
+        "was": {
+          "amount": 23.94
+        },
+        "unitInfo": {
+          "description": null,
+          "price": {
+            "amount": 23.94,
+            "formattedV2": "€23.94"
+          }
+        },
+        "discount": {
+          "segmentId": null,
+          "description": "BONUS",
+          "type": "Bundle",
+          "promotionType": "AHONLINE",
+          "segmentType": "AH_ONLINE_ONLY",
+          "subtitle": null,
+          "wasPriceVisible": true,
+          "productCount": null,
+          "multipleItemPromotion": null,
+          "smartLabel": null
+        },
+        "promotionLabel": {
+          "tiers": [
+            {
+              "mechanism": "BONUS",
+              "description": "BONUS"
+            }
+          ]
+        }
+      },
+      "availability": {
+        "isOrderable": true,
+        "isVisible": true,
+        "availabilityLabel": null,
+        "maxUnits": null,
+        "online": {
+          "status": "AVAILABLE"
+        },
+        "offline": {
+          "status": "AVAILABLE"
+        },
+        "unavailableForOrder": null
+      },
+      "imagePack": [
+        {
+          "small": {
+            "url": "https://static.ah.nl/dam/product/AHI_467179754f69396d5471366357615648304c51746967?revLabel=1&rendition=200x200_WEBP&fileType=binary",
+            "width": 200,
+            "height": 200
+          },
+          "medium": {
+            "url": "https://static.ah.nl/dam/product/AHI_467179754f69396d5471366357615648304c51746967?revLabel=1&rendition=400x400_WEBP&fileType=binary",
+            "width": 400,
+            "height": 400
+          },
+          "large": {
+            "url": "https://static.ah.nl/dam/product/AHI_467179754f69396d5471366357615648304c51746967?revLabel=1&rendition=800x800_WEBP&fileType=binary",
+            "width": 800,
+            "height": 800
+          }
+        }
+      ],
+      "taxonomyPath": [
+        {
+          "id": 6406,
+          "name": "Bier, wijn, aperitieven",
+          "slugifiedName": "bier-wijn-aperitieven",
+          "active": true
+        },
+        {
+          "id": 1462,
+          "name": "Rode wijn",
+          "slugifiedName": "rode-wijn",
+          "active": true
+        },
+        {
+          "id": 6853,
+          "name": "Soepele rode wijn",
+          "slugifiedName": "soepele-rode-wijn",
+          "active": true
+        },
+        {
+          "id": 20338,
+          "name": "Tempranillo (Soepel)",
+          "slugifiedName": "tempranillo-soepel",
+          "active": true
+        }
+      ],
+      "tradeItem": null
+    }
+  }
+}

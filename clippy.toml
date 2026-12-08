@@ -1,0 +1,21 @@
+msrv = "1.89"
+allow-unwrap-in-tests = true
+allow-expect-in-tests = true
+allow-panic-in-tests = true
+allow-indexing-slicing-in-tests = true
+allow-print-in-tests = true
+allow-dbg-in-tests = true
+cognitive-complexity-threshold = 15
+too-many-arguments-threshold = 5
+too-many-lines-threshold = 80
+type-complexity-threshold = 150
+excessive-nesting-threshold = 4
+avoid-breaking-exported-api = false
+doc-valid-idents = ["GraphQL", "GitHub", "OAuth", "JSON-LD", "AppleScript", "TokenStore", "WebsiteFetcher", "ProductIter", "FileTokenStore", "MemoryTokenStore", "NutriScore", "AHWEBSHOP", ".."]
+disallowed-methods = [
+  { path = "std::thread::sleep", reason = "blocks the runtime; use the injected Clock or tokio::time::sleep" },
+  { path = "std::env::set_var", reason = "unsound in multithreaded programs" },
+]
+disallowed-types = [
+  { path = "std::collections::HashMap", reason = "iteration order is random; use BTreeMap or IndexMap where order is observable" },
+]

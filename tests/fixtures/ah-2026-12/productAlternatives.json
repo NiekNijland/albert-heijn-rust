@@ -1,0 +1,63 @@
+{
+  "data": {
+    "productAlternatives": {
+      "model": null,
+      "products": [
+        {
+          "id": 33691,
+          "title": "AH Halfvolle melk",
+          "brand": "AH",
+          "salesUnitSize": "0,5 l",
+          "priceV2": {
+            "now": {
+              "amount": 0.79
+            },
+            "was": {
+              "amount": 0.79
+            },
+            "discount": null
+          },
+          "availability": {
+            "isOrderable": true
+          }
+        },
+        {
+          "id": 33693,
+          "title": "AH Halfvolle melk",
+          "brand": "AH",
+          "salesUnitSize": "1,5 l",
+          "priceV2": {
+            "now": {
+              "amount": 1.79
+            },
+            "was": {
+              "amount": 1.79
+            },
+            "discount": null
+          },
+          "availability": {
+            "isOrderable": true
+          }
+        },
+        {
+          "id": 200486,
+          "title": "De Zaanse Hoeve Halfvolle melk",
+          "brand": "De Zaanse Hoeve",
+          "salesUnitSize": "2 l",
+          "priceV2": {
+            "now": {
+              "amount": 1.45
+            },
+            "was": {
+              "amount": 1.45
+            },
+            "discount": null
+          },
+          "availability": {
+            "isOrderable": true
+          }
+        }
+      ]
+    }
+  }
+}

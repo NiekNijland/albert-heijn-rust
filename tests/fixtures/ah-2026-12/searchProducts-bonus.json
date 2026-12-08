@@ -1,0 +1,68 @@
+{
+  "data": {
+    "searchProducts": {
+      "totalFound": 3,
+      "products": [
+        {
+          "id": 572635,
+          "title": "Milner Jong belegen 20+ plakken",
+          "icons": [
+            "NUTRISCORE_C",
+            "VEGETARIAN",
+            "AVAILABLE_IN_STORE"
+          ],
+          "priceV2": {
+            "now": {
+              "amount": 3.09
+            },
+            "was": {
+              "amount": 3.09
+            },
+            "discount": {
+              "description": "2 voor 3.99"
+            }
+          }
+        },
+        {
+          "id": 80126,
+          "title": "Grand' Italia 4 formaggi met 4 soorten kaas",
+          "icons": [
+            "NUTRISCORE_C",
+            "AVAILABLE_IN_STORE"
+          ],
+          "priceV2": {
+            "now": {
+              "amount": 3.39
+            },
+            "was": {
+              "amount": 3.39
+            },
+            "discount": {
+              "description": "2e Halve Prijs"
+            }
+          }
+        },
+        {
+          "id": 365406,
+          "title": "AH Blauwe kaas peer M",
+          "icons": [
+            "NUTRISCORE_C",
+            "VEGETARIAN",
+            "AVAILABLE_IN_STORE"
+          ],
+          "priceV2": {
+            "now": {
+              "amount": 4.49
+            },
+            "was": {
+              "amount": 4.49
+            },
+            "discount": {
+              "description": "2 voor 7.50"
+            }
+          }
+        }
+      ]
+    }
+  }
+}

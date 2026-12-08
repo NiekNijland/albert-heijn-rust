@@ -1,0 +1,42 @@
+{
+  "data": {
+    "productTaxonomyPath": [
+      {
+        "id": 6401,
+        "name": "Groente, aardappelen",
+        "slugifiedName": "groente-aardappelen",
+        "active": true
+      },
+      {
+        "id": 5897,
+        "name": "Komkommer, tomaten, avocado",
+        "slugifiedName": "komkommer-tomaten-avocado",
+        "active": true
+      },
+      {
+        "id": 900,
+        "name": "Avocado",
+        "slugifiedName": "avocado",
+        "active": true
+      },
+      {
+        "id": 1730,
+        "name": "Zuivel, eieren",
+        "slugifiedName": "zuivel-eieren",
+        "active": true
+      },
+      {
+        "id": 1319,
+        "name": "Melk",
+        "slugifiedName": "melk",
+        "active": true
+      },
+      {
+        "id": 2390,
+        "name": "Halfvolle melk",
+        "slugifiedName": "halfvolle-melk",
+        "active": true
+      }
+    ]
+  }
+}

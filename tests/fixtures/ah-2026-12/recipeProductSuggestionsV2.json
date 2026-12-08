@@ -1,0 +1,492 @@
+{
+  "data": {
+    "recipeProductSuggestionsV2": [
+      {
+        "index": null,
+        "optional": false,
+        "ingredient": {
+          "id": 2535617,
+          "name": "bloem voor verse pasta",
+          "quantityFloat": 350,
+          "quantityUnit": "g",
+          "additionalInfo": null,
+          "completeText": "350 g bloem voor verse pasta",
+          "rawIngredientText": null,
+          "description": {
+            "singular": "bloem voor verse pasta",
+            "plural": null
+          }
+        },
+        "productSuggestion": {
+          "id": 606662,
+          "quantity": 1,
+          "proposer": "A",
+          "product": {
+            "id": 606662,
+            "title": "Il Molino Bloem voor verse pasta",
+            "brand": "Il Molino",
+            "salesUnitSize": "500 g",
+            "priceV2": {
+              "now": {
+                "amount": 1.29
+              },
+              "was": {
+                "amount": 1.29
+              }
+            }
+          }
+        }
+      },
+      {
+        "index": null,
+        "optional": true,
+        "ingredient": {
+          "id": 161,
+          "name": "zout",
+          "quantityFloat": 0.5,
+          "quantityUnit": "tl",
+          "additionalInfo": null,
+          "completeText": "&#189; tl zout",
+          "rawIngredientText": null,
+          "description": {
+            "singular": "zout",
+            "plural": null
+          }
+        },
+        "productSuggestion": null
+      },
+      {
+        "index": null,
+        "optional": false,
+        "ingredient": {
+          "id": 1526,
+          "name": "bietensap",
+          "quantityFloat": 175,
+          "quantityUnit": "ml",
+          "additionalInfo": null,
+          "completeText": "175 ml bietensap",
+          "rawIngredientText": null,
+          "description": {
+            "singular": "bietensap",
+            "plural": null
+          }
+        },
+        "productSuggestion": {
+          "id": 474844,
+          "quantity": 1,
+          "proposer": "A",
+          "product": {
+            "id": 474844,
+            "title": "Zonnatura Rode bietensap",
+            "brand": "Zonnatura",
+            "salesUnitSize": "0,75 l",
+            "priceV2": {
+              "now": {
+                "amount": 3.59
+              },
+              "was": {
+                "amount": 3.59
+              }
+            }
+          }
+        }
+      },
+      {
+        "index": null,
+        "optional": false,
+        "ingredient": {
+          "id": 1953650,
+          "name": "biologische gekookte rode biet",
+          "quantityFloat": 100,
+          "quantityUnit": "g",
+          "additionalInfo": null,
+          "completeText": "100 g biologische gekookte rode bieten",
+          "rawIngredientText": null,
+          "description": {
+            "singular": "biologische gekookte rode biet",
+            "plural": "biologische gekookte rode bieten"
+          }
+        },
+        "productSuggestion": {
+          "id": 446488,
+          "quantity": 1,
+          "proposer": "A",
+          "product": {
+            "id": 446488,
+            "title": "AH Biologisch Mini rode gekookte bieten",
+            "brand": "AH Biologisch",
+            "salesUnitSize": "250 g",
+            "priceV2": {
+              "now": {
+                "amount": 1.29
+              },
+              "was": {
+                "amount": 1.29
+              }
+            }
+          }
+        }
+      },
+      {
+        "index": null,
+        "optional": false,
+        "ingredient": {
+          "id": 1102174,
+          "name": "gepelde pistachenoten",
+          "quantityFloat": 60,
+          "quantityUnit": "g",
+          "additionalInfo": null,
+          "completeText": "60 g gepelde pistachenoten",
+          "rawIngredientText": null,
+          "description": {
+            "singular": "gepelde pistachenoten",
+            "plural": null
+          }
+        },
+        "productSuggestion": {
+          "id": 161496,
+          "quantity": 1,
+          "proposer": "A",
+          "product": {
+            "id": 161496,
+            "title": "AH Pistachenoten",
+            "brand": "AH",
+            "salesUnitSize": "95 g",
+            "priceV2": {
+              "now": {
+                "amount": 4.99
+              },
+              "was": {
+                "amount": 4.99
+              }
+            }
+          }
+        }
+      },
+      {
+        "index": null,
+        "optional": false,
+        "ingredient": {
+          "id": 3490,
+          "name": "Parmigiano Reggiano",
+          "quantityFloat": 50,
+          "quantityUnit": "g",
+          "additionalInfo": null,
+          "completeText": "50 g Parmigiano Reggiano",
+          "rawIngredientText": null,
+          "description": {
+            "singular": "Parmigiano Reggiano",
+            "plural": null
+          }
+        },
+        "productSuggestion": {
+          "id": 163822,
+          "quantity": 1,
+          "proposer": "A",
+          "product": {
+            "id": 163822,
+            "title": "AH Parmigiano reggiano",
+            "brand": "AH",
+            "salesUnitSize": "ca. 165 g",
+            "priceV2": {
+              "now": {
+                "amount": 6.39
+              },
+              "was": {
+                "amount": 6.39
+              }
+            }
+          }
+        }
+      },
+      {
+        "index": null,
+        "optional": false,
+        "ingredient": {
+          "id": 3738,
+          "name": "ricotta",
+          "quantityFloat": 150,
+          "quantityUnit": "g",
+          "additionalInfo": null,
+          "completeText": "150 g ricotta",
+          "rawIngredientText": null,
+          "description": {
+            "singular": "ricotta",
+            "plural": null
+          }
+        },
+        "productSuggestion": {
+          "id": 497560,
+          "quantity": 1,
+          "proposer": "A",
+          "product": {
+            "id": 497560,
+            "title": "AH Ricotta",
+            "brand": "AH",
+            "salesUnitSize": "250 g",
+            "priceV2": {
+              "now": {
+                "amount": 1.99
+              },
+              "was": {
+                "amount": 1.99
+              }
+            }
+          }
+        }
+      },
+      {
+        "index": null,
+        "optional": false,
+        "ingredient": {
+          "id": 198298,
+          "name": "verse basilicum",
+          "quantityFloat": 22,
+          "quantityUnit": "g",
+          "additionalInfo": null,
+          "completeText": "22 g verse basilicum",
+          "rawIngredientText": null,
+          "description": {
+            "singular": "verse basilicum",
+            "plural": null
+          }
+        },
+        "productSuggestion": {
+          "id": 611642,
+          "quantity": 1,
+          "proposer": "A",
+          "product": {
+            "id": 611642,
+            "title": "AH Basilicum",
+            "brand": "AH",
+            "salesUnitSize": "22 g",
+            "priceV2": {
+              "now": {
+                "amount": 1.29
+              },
+              "was": {
+                "amount": 1.29
+              }
+            }
+          }
+        }
+      },
+      {
+        "index": null,
+        "optional": false,
+        "ingredient": {
+          "id": 1996,
+          "name": "extra vierge olijfolie",
+          "quantityFloat": 100,
+          "quantityUnit": "ml",
+          "additionalInfo": null,
+          "completeText": "100 ml extra vierge olijfolie",
+          "rawIngredientText": null,
+          "description": {
+            "singular": "extra vierge olijfolie",
+            "plural": null
+          }
+        },
+        "productSuggestion": {
+          "id": 63361,
+          "quantity": 1,
+          "proposer": "A",
+          "product": {
+            "id": 63361,
+            "title": "AH Olijfolie extra vierge",
+            "brand": "AH",
+            "salesUnitSize": "250 ml",
+            "priceV2": {
+              "now": {
+                "amount": 3.59
+              },
+              "was": {
+                "amount": 3.59
+              }
+            }
+          }
+        }
+      },
+      {
+        "index": null,
+        "optional": false,
+        "ingredient": {
+          "id": 71,
+          "name": "sjalot",
+          "quantityFloat": 1,
+          "quantityUnit": null,
+          "additionalInfo": null,
+          "completeText": "1 sjalot",
+          "rawIngredientText": null,
+          "description": {
+            "singular": "sjalot",
+            "plural": "sjalotten"
+          }
+        },
+        "productSuggestion": {
+          "id": 525846,
+          "quantity": 1,
+          "proposer": "A",
+          "product": {
+            "id": 525846,
+            "title": "AH Sjalotten",
+            "brand": "AH",
+            "salesUnitSize": "500 g",
+            "priceV2": {
+              "now": {
+                "amount": 1.39
+              },
+              "was": {
+                "amount": 1.39
+              }
+            }
+          }
+        }
+      },
+      {
+        "index": null,
+        "optional": false,
+        "ingredient": {
+          "id": 399,
+          "name": "knoflook",
+          "quantityFloat": 2,
+          "quantityUnit": "teen",
+          "additionalInfo": null,
+          "completeText": "2 tenen knoflook",
+          "rawIngredientText": null,
+          "description": {
+            "singular": "knoflook",
+            "plural": "knoflook"
+          }
+        },
+        "productSuggestion": {
+          "id": 4160,
+          "quantity": 1,
+          "proposer": "A",
+          "product": {
+            "id": 4160,
+            "title": "AH Knoflook",
+            "brand": "AH",
+            "salesUnitSize": "2 stuks",
+            "priceV2": {
+              "now": {
+                "amount": 1.19
+              },
+              "was": {
+                "amount": 1.19
+              }
+            }
+          }
+        }
+      },
+      {
+        "index": null,
+        "optional": false,
+        "ingredient": {
+          "id": 184322,
+          "name": "ongezouten roomboter",
+          "quantityFloat": 25,
+          "quantityUnit": "g",
+          "additionalInfo": null,
+          "completeText": "25 g ongezouten roomboter",
+          "rawIngredientText": null,
+          "description": {
+            "singular": "ongezouten roomboter",
+            "plural": null
+          }
+        },
+        "productSuggestion": {
+          "id": 429615,
+          "quantity": 1,
+          "proposer": "A",
+          "product": {
+            "id": 429615,
+            "title": "De Zaanse Hoeve Roomboter ongezouten",
+            "brand": "De Zaanse Hoeve",
+            "salesUnitSize": "250 g",
+            "priceV2": {
+              "now": {
+                "amount": 1.09
+              },
+              "was": {
+                "amount": 1.09
+              }
+            }
+          }
+        }
+      },
+      {
+        "index": null,
+        "optional": false,
+        "ingredient": {
+          "id": 2872,
+          "name": "kookroom",
+          "quantityFloat": 250,
+          "quantityUnit": "ml",
+          "additionalInfo": null,
+          "completeText": "250 ml kookroom",
+          "rawIngredientText": null,
+          "description": {
+            "singular": "kookroom",
+            "plural": null
+          }
+        },
+        "productSuggestion": {
+          "id": 509631,
+          "quantity": 1,
+          "proposer": "A",
+          "product": {
+            "id": 509631,
+            "title": "AH Kookroom",
+            "brand": "AH",
+            "salesUnitSize": "250 ml",
+            "priceV2": {
+              "now": {
+                "amount": 0.99
+              },
+              "was": {
+                "amount": 0.99
+              }
+            }
+          }
+        }
+      },
+      {
+        "index": null,
+        "optional": false,
+        "ingredient": {
+          "id": 1092218,
+          "name": "biologische citroen",
+          "quantityFloat": 1,
+          "quantityUnit": null,
+          "additionalInfo": null,
+          "completeText": "1 biologische citroen",
+          "rawIngredientText": null,
+          "description": {
+            "singular": "biologische citroen",
+            "plural": "biologische citroenen"
+          }
+        },
+        "productSuggestion": {
+          "id": 577892,
+          "quantity": 1,
+          "proposer": "A",
+          "product": {
+            "id": 577892,
+            "title": "AH Biologisch Citroenen",
+            "brand": "AH Biologisch",
+            "salesUnitSize": "300 g",
+            "priceV2": {
+              "now": {
+                "amount": 1.89
+              },
+              "was": {
+                "amount": 1.89
+              }
+            }
+          }
+        }
+      }
+    ]
+  }
+}

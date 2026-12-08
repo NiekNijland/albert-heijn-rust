@@ -1,0 +1,80 @@
+{
+  "data": {
+    "productCrossSellsV2": {
+      "model": {
+        "name": "TransformerModelWithCategory",
+        "version": "2026_10_09-11_28"
+      },
+      "products": [
+        {
+          "id": 162764,
+          "title": "Philadelphia Knoflook & fijne kruiden",
+          "brand": "Philadelphia",
+          "salesUnitSize": "185 g",
+          "priceV2": {
+            "now": {
+              "amount": 2.99
+            },
+            "was": {
+              "amount": 2.99
+            }
+          },
+          "availability": {
+            "isOrderable": true
+          }
+        },
+        {
+          "id": 54074,
+          "title": "AH Komkommer",
+          "brand": "AH",
+          "salesUnitSize": "per stuk",
+          "priceV2": {
+            "now": {
+              "amount": 0.85
+            },
+            "was": {
+              "amount": 0.85
+            }
+          },
+          "availability": {
+            "isOrderable": true
+          }
+        },
+        {
+          "id": 130191,
+          "title": "AH Gerookte zalm",
+          "brand": "AH",
+          "salesUnitSize": "100 g",
+          "priceV2": {
+            "now": {
+              "amount": 4.59
+            },
+            "was": {
+              "amount": 4.59
+            }
+          },
+          "availability": {
+            "isOrderable": true
+          }
+        },
+        {
+          "id": 111767,
+          "title": "AH Rucola",
+          "brand": "AH",
+          "salesUnitSize": "85 g",
+          "priceV2": {
+            "now": {
+              "amount": 1.09
+            },
+            "was": {
+              "amount": 1.09
+            }
+          },
+          "availability": {
+            "isOrderable": true
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "isPartOf": {
+    "@id": "https://www.ah.nl/allerhande#website"
+  },
+  "author": {
+    "@type": "Organization",
+    "@id": "https://www.ah.nl/allerhande#organization",
+    "name": "Albert Heijn"
+  },
+  "name": "Plaattaart met prei, spruitjes en spek",
+  "alternateName": "",
+  "url": "https://www.ah.nl/allerhande/recept/R-R1197537/plaattaart-met-prei-spruitjes-en-spek",
+  "totalTime": "PT50M",
+  "image": [
+    "",
+    "https://static.ah.nl/static/recepten/img_RAM_PRD171183_1224x900_JPG.jpg"
+  ],
+  "description": "Deze plaattaart met prei, spruitjes en spek is ideaal voor de doordeweekse avond. Extra lekker met bladerdeeg en mozzarella.",
+  "keywords": "budget, oven, hoofdgerecht, wat eten we vandaag, herfst, winter",
+  "recipeYield": "4",
+  "recipeCategory": "hoofdgerecht",
+  "recipeCuisine": "",
+  "suitableForDiet": [],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "780 kcal energie",
+    "fatContent": "53 g vet",
+    "saturatedFatContent": "25 g waarvan verzadigd",
+    "carbohydrateContent": "44 g koolhydraten",
+    "proteinContent": "27 g eiwit"
+  },
+  "recipeIngredient": [
+    "8 plakjes diepvries bladerdeeg",
+    "2 preien",
+    "500 g spruiten",
+    "2 el milde olijfolie",
+    "150 g gerookte spekreepjes",
+    "125 g Italiaanse mozzarella",
+    "60 g Grana Padano",
+    "100 g crème fraîche",
+    "0.25 tl chilivlokken"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "stap 1",
+      "text": "Verwarm de oven voor op 200 °C."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "stap 2",
+      "text": "Leg de plakjes bladerdeeg in een rechthoek op een met bakpapier beklede bakplaat. Laat ze elkaar iets overlappen en druk de randen goed aan."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "stap 3",
+      "text": "Prik het bladerdeeg in met een vork, druk de randen aan met een vork en bak ca. 15 min. in de oven."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "stap 4",
+      "text": "Spoel ondertussen de preien onder koud stromend water en snijd ze in halve ringen. Maak de spruitjes schoon en halveer ze."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "stap 5",
+      "text": "Verhit de olie in een hapjespan en bak de spekreepjes 1 min. op hoog vuur."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "name": "stap 6",
+      "text": "Voeg de prei en spruitjes toe en bak 5 min. op middelhoog vuur. Breng op smaak met peper."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 7,
+      "name": "stap 7",
+      "text": "Snijd ondertussen de mozzarella in plakken en rasp de grana padano fijn."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 8,
+      "name": "stap 8",
+      "text": "Haal de bladerdeegbodem uit de oven en bestrijk met de crème fraîche, houd rondom een rand vrij."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 9,
+      "name": "stap 9",
+      "text": "Verdeel de mozzarella en groenten met spekreepjes erover en bestrooi met de geraspte kaas en chilivlokken. Bak ca. 15 min. in de oven."
+    }
+  ],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": 4.45788,
+    "ratingCount": 463
+  },
+  "datePublished": "2024-01-09"
+}

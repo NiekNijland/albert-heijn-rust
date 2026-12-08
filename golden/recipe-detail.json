@@ -1,0 +1,482 @@
+{
+  "id": 1303275,
+  "title": "Rodebietenravioli met citroen-roomsaus",
+  "alternateTitle": "",
+  "description": "Enorm 2026: zelfgemaakte ravioli van rode biet. De pistache, ricotta en citroensaus brengen verschillende smaken op tafel.",
+  "href": "/allerhande/recept/R-R1303275/rodebietenravioli-met-citroen-roomsaus",
+  "slugifiedTitle": "rodebietenravioli-met-citroen-roomsaus",
+  "publishedAt": "2026-12-04T00:00Z",
+  "modifiedAt": "2026-12-07T12:30Z",
+  "cookTime": 40,
+  "ovenTime": null,
+  "waitTime": 30,
+  "spiciness": 0,
+  "servings": {
+    "number": 4,
+    "servingType": "PERSONS",
+    "min": 1,
+    "max": 40,
+    "scale": 1,
+    "isChangeable": true
+  },
+  "ingredients": [
+    {
+      "id": 2535617,
+      "name": {
+        "singular": "bloem voor verse pasta",
+        "plural": null
+      },
+      "quantity": 350,
+      "quantityUnit": {
+        "singular": "g",
+        "plural": "g"
+      },
+      "text": "350 g bloem voor verse pasta",
+      "servingsScale": 87.5,
+      "curatedBonus": null
+    },
+    {
+      "id": 161,
+      "name": {
+        "singular": "zout",
+        "plural": null
+      },
+      "quantity": 0.5,
+      "quantityUnit": {
+        "singular": "tl",
+        "plural": "tl"
+      },
+      "text": "&#189; tl zout",
+      "servingsScale": 0.125,
+      "curatedBonus": null
+    },
+    {
+      "id": 1526,
+      "name": {
+        "singular": "bietensap",
+        "plural": null
+      },
+      "quantity": 175,
+      "quantityUnit": {
+        "singular": "ml",
+        "plural": "ml"
+      },
+      "text": "175 ml bietensap",
+      "servingsScale": 43.75,
+      "curatedBonus": null
+    },
+    {
+      "id": 1953650,
+      "name": {
+        "singular": "biologische gekookte rode biet",
+        "plural": "biologische gekookte rode bieten"
+      },
+      "quantity": 100,
+      "quantityUnit": {
+        "singular": "g",
+        "plural": "g"
+      },
+      "text": "100 g biologische gekookte rode bieten",
+      "servingsScale": 25,
+      "curatedBonus": null
+    },
+    {
+      "id": 1102174,
+      "name": {
+        "singular": "gepelde pistachenoten",
+        "plural": null
+      },
+      "quantity": 60,
+      "quantityUnit": {
+        "singular": "g",
+        "plural": "g"
+      },
+      "text": "60 g gepelde pistachenoten",
+      "servingsScale": 15,
+      "curatedBonus": null
+    },
+    {
+      "id": 3490,
+      "name": {
+        "singular": "Parmigiano Reggiano",
+        "plural": null
+      },
+      "quantity": 50,
+      "quantityUnit": {
+        "singular": "g",
+        "plural": "g"
+      },
+      "text": "50 g Parmigiano Reggiano",
+      "servingsScale": 12.5,
+      "curatedBonus": null
+    },
+    {
+      "id": 3738,
+      "name": {
+        "singular": "ricotta",
+        "plural": null
+      },
+      "quantity": 150,
+      "quantityUnit": {
+        "singular": "g",
+        "plural": "g"
+      },
+      "text": "150 g ricotta",
+      "servingsScale": 37.5,
+      "curatedBonus": null
+    },
+    {
+      "id": 198298,
+      "name": {
+        "singular": "verse basilicum",
+        "plural": null
+      },
+      "quantity": 22,
+      "quantityUnit": {
+        "singular": "g",
+        "plural": "g"
+      },
+      "text": "22 g verse basilicum",
+      "servingsScale": 5.5,
+      "curatedBonus": null
+    },
+    {
+      "id": 1996,
+      "name": {
+        "singular": "extra vierge olijfolie",
+        "plural": null
+      },
+      "quantity": 100,
+      "quantityUnit": {
+        "singular": "ml",
+        "plural": "ml"
+      },
+      "text": "100 ml extra vierge olijfolie",
+      "servingsScale": 25,
+      "curatedBonus": null
+    },
+    {
+      "id": 71,
+      "name": {
+        "singular": "sjalot",
+        "plural": "sjalotten"
+      },
+      "quantity": 1,
+      "quantityUnit": {
+        "singular": "",
+        "plural": null
+      },
+      "text": "1 sjalot",
+      "servingsScale": 0.25,
+      "curatedBonus": null
+    },
+    {
+      "id": 399,
+      "name": {
+        "singular": "knoflook",
+        "plural": "knoflook"
+      },
+      "quantity": 2,
+      "quantityUnit": {
+        "singular": "teen",
+        "plural": "tenen"
+      },
+      "text": "2 tenen knoflook",
+      "servingsScale": 0.5,
+      "curatedBonus": null
+    },
+    {
+      "id": 184322,
+      "name": {
+        "singular": "ongezouten roomboter",
+        "plural": null
+      },
+      "quantity": 25,
+      "quantityUnit": {
+        "singular": "g",
+        "plural": "g"
+      },
+      "text": "25 g ongezouten roomboter",
+      "servingsScale": 6.25,
+      "curatedBonus": null
+    },
+    {
+      "id": 2872,
+      "name": {
+        "singular": "kookroom",
+        "plural": null
+      },
+      "quantity": 250,
+      "quantityUnit": {
+        "singular": "ml",
+        "plural": "ml"
+      },
+      "text": "250 ml kookroom",
+      "servingsScale": 62.5,
+      "curatedBonus": null
+    },
+    {
+      "id": 1092218,
+      "name": {
+        "singular": "biologische citroen",
+        "plural": "biologische citroenen"
+      },
+      "quantity": 1,
+      "quantityUnit": {
+        "singular": "",
+        "plural": null
+      },
+      "text": "1 biologische citroen",
+      "servingsScale": 0.25,
+      "curatedBonus": null
+    }
+  ],
+  "preparation": {
+    "steps": [
+      "Maak van de bloem en het zout een berg op je werkblad.",
+      "Maak in het midden een kuiltje en giet daarin het bietensap. Roer los met een vork.",
+      "Gebruik je vingertoppen om de bloem beetje bij beetje door het bietensap te mengen. Werk vanuit het midden van het kuiltje naar buiten.",
+      "Kneed het deeg in 10 min. tot een stevig deeg. Voeg indien nodig nog 1-2 el bloem toe als het deeg te plakkerig is.",
+      "Wikkel in vershoudfolie en laat minimaal 30 min. rusten op kamertemperatuur.",
+      "Snijd de rode biet in blokjes van 0.5 cm en dep droog. Hak de pistachenoten grof en rasp de Parmezaan.",
+      "Meng de ricotta, Parmezaan en ⅔ van de noten en breng op smaak met peper en eventueel zout. Schep om met de rode biet.",
+      "Doe het basilicum met de olijfolie in de hoge beker van de staafmixer en pureer tot een basilicumolie.",
+      "Rol het deeg met de pastamachine uit tot dunne lappen.",
+      "Schep op de helft van de lappen steeds 1 el vulling op 5 cm afstand, leg de andere lappen erover en druk rond de vulling goed aan.",
+      "Snijd er met de uitsteekvorm 12 ravioli van (per 4 personen).",
+      "Kook de ravioli 3-4 min. tot ze bovendrijven en gaar zijn. Schep uit de pan en laat uitlekken.",
+      "Snipper ondertussen de sjalot en snijd de knoflook fijn. Smelt de boter in een steelpan op middelhoog vuur en fruit de sjalot en knoflook.",
+      "Voeg de kookroom toe en laat 2 min. doorkoken. Zeef de saus.",
+      "Boen de citroen schoon, rasp de gele schil en pers de helft van de vrucht uit.",
+      "Giet de saus terug in de pan, roer het citroenrasp en 2 tl -sap (per 4 personen) erdoor tot een gebonden saus.",
+      "Verdeel de saus over de borden, schep hierop de ravioli en druppel de helft van de basilicumolie erover.",
+      "Bestrooi met de rest van de pistachenoten en eventueel met wat basilicumblaadjes."
+    ],
+    "summary": [
+      "Maak van de bloem en het zout een berg op je werkblad. Maak in het midden een kuiltje en giet daarin het bietensap. Roer los met een vork. Gebruik je vingertoppen om de bloem beetje bij beetje door het bietensap te mengen. Werk vanuit het midden van het kuiltje naar buiten. Kneed het deeg in 10 min. tot een stevig deeg. Voeg indien nodig nog 1-2 el bloem toe als het deeg te plakkerig is. Wikkel in vershoudfolie en laat minimaal 30 min. rusten op kamertemperatuur.",
+      "Snijd de rode biet in blokjes van 0.5 cm en dep droog. Hak de pistachenoten grof en rasp de Parmezaan. Meng de ricotta, Parmezaan en ⅔ van de noten en breng op smaak met peper en eventueel zout. Schep om met de rode biet.",
+      "Doe het basilicum met de olijfolie in de hoge beker van de staafmixer en pureer tot een basilicumolie.",
+      "Rol het deeg met de pastamachine uit tot dunne lappen. Schep op de helft van de lappen steeds 1 el vulling op 5 cm afstand, leg de andere lappen erover en druk rond de vulling goed aan. Snijd er met de uitsteekvorm de ravioli van.",
+      "Kook de ravioli 3-4 min. tot ze bovendrijven en gaar zijn. Schep uit de pan en laat uitlekken.",
+      "Snipper ondertussen de sjalot en snijd de knoflook fijn. Smelt de boter in een steelpan op middelhoog vuur en fruit de sjalot en knoflook. Voeg de kookroom toe en laat 2 min. doorkoken. Zeef de saus. Boen de citroen, rasp de gele schil en pers de helft van de vrucht uit. Giet de saus terug in de pan, roer het citroenrasp en 2 tl -sap (per 4 personen) erdoor tot een gebonden saus. Verdeel de saus over de borden, schep hierop de ravioli en druppel de helft van de basilicumolie erover. Bestrooi met de rest van de pistachenoten en eventueel met wat basilicumblaadjes."
+    ]
+  },
+  "nutritions": {
+    "energy": {
+      "name": "energie",
+      "value": 815,
+      "unit": "kcal"
+    },
+    "carbohydrates": {
+      "name": "koolhydraten",
+      "value": 76,
+      "unit": "g"
+    },
+    "sugar": {
+      "name": "waarvan suikers",
+      "value": 11,
+      "unit": "g"
+    },
+    "sodium": {
+      "name": "natrium",
+      "value": 360,
+      "unit": "mg"
+    },
+    "protein": {
+      "name": "eiwit",
+      "value": 22,
+      "unit": "g"
+    },
+    "fat": {
+      "name": "vet",
+      "value": 46,
+      "unit": "g"
+    },
+    "saturatedFat": {
+      "name": "waarvan verzadigd",
+      "value": 20,
+      "unit": "g"
+    },
+    "fibers": {
+      "name": "vezels",
+      "value": 4,
+      "unit": "g"
+    }
+  },
+  "nutriScore": null,
+  "rating": {
+    "count": 1,
+    "average": 5
+  },
+  "courses": [
+    "hoofdgerecht"
+  ],
+  "cuisines": [],
+  "classifications": [
+    "zonder vlees/vis"
+  ],
+  "flags": [],
+  "tags": [
+    {
+      "key": "speciale-wensen",
+      "value": "zonder vlees/vis"
+    },
+    {
+      "key": "soort-gerecht",
+      "value": "pasta"
+    },
+    {
+      "key": "menugang",
+      "value": "hoofdgerecht"
+    },
+    {
+      "key": "momenten",
+      "value": "kerst"
+    },
+    {
+      "key": "seizoen",
+      "value": "winter"
+    },
+    {
+      "key": "kooktechniek",
+      "value": "koken"
+    }
+  ],
+  "images": [
+    {
+      "rendition": "D220X162",
+      "url": "https://static.ah.nl/static/recepten/img_4037158_220x162_JPG.jpg",
+      "width": 220,
+      "height": 162
+    },
+    {
+      "rendition": "D302X220",
+      "url": "https://static.ah.nl/static/recepten/img_4037158_302x220_JPG.jpg",
+      "width": 302,
+      "height": 220
+    },
+    {
+      "rendition": "D440X324",
+      "url": "https://static.ah.nl/static/recepten/img_4037158_440x324_JPG.jpg",
+      "width": 440,
+      "height": 324
+    },
+    {
+      "rendition": "D445X297",
+      "url": "https://static.ah.nl/static/recepten/img_4037158_445x297_JPG.jpg",
+      "width": 445,
+      "height": 297
+    },
+    {
+      "rendition": "D612X450",
+      "url": "https://static.ah.nl/static/recepten/img_4037158_612x450_JPG.jpg",
+      "width": 612,
+      "height": 450
+    },
+    {
+      "rendition": "D680X320",
+      "url": "https://static.ah.nl/static/recepten/img_4037158_680x320_JPG.jpg",
+      "width": 680,
+      "height": 320
+    },
+    {
+      "rendition": "D890X594",
+      "url": "https://static.ah.nl/static/recepten/img_4037158_890x594_JPG.jpg",
+      "width": 890,
+      "height": 594
+    },
+    {
+      "rendition": "D1024X748",
+      "url": "https://static.ah.nl/static/recepten/img_4037158_1024x748_JPG.jpg",
+      "width": 1024,
+      "height": 748
+    },
+    {
+      "rendition": "D1224X900",
+      "url": "https://static.ah.nl/static/recepten/img_4037158_1224x900_JPG.jpg",
+      "width": 1224,
+      "height": 900
+    },
+    {
+      "rendition": "D1600X560",
+      "url": "https://static.ah.nl/static/recepten/img_4037158_1600x560_JPG.jpg",
+      "width": 1600,
+      "height": 560
+    },
+    {
+      "rendition": "D1920X1080",
+      "url": "https://static.ah.nl/static/recepten/img_4037158_1920x1080_JPG.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "rendition": "D2048X1496",
+      "url": "https://static.ah.nl/static/recepten/img_4037158_2048x1496_JPG.jpg",
+      "width": 2048,
+      "height": 1496
+    }
+  ],
+  "author": {
+    "origin": {
+      "type": "ALLERHANDE",
+      "hostName": "Allerhande",
+      "url": null
+    }
+  },
+  "tips": [
+    {
+      "type": "wijntip",
+      "value": "vol & droog: <a href=https://www.ah.nl/producten/product/wi617192>Rodet Grande Selection Chardonnay</a>"
+    },
+    {
+      "type": "resttip",
+      "value": "De rest van de basilicumolie is de volgende dag lekker op een soepje, door een salade of om in te dippen."
+    },
+    {
+      "type": "algemeen",
+      "value": "Meer weten over <a href=https://www.ah.nl/allerhande/artikelen/kooktechnieken>kooktechnieken</a>?\t\t\t\t\t\t\t\t"
+    }
+  ],
+  "kitchenAppliances": [
+    {
+      "name": "vershoudfolie",
+      "quantity": 1,
+      "scalable": false,
+      "text": "vershoudfolie"
+    },
+    {
+      "name": "staafmixer met hoge beker",
+      "quantity": 1,
+      "scalable": false,
+      "text": "staafmixer met hoge beker"
+    },
+    {
+      "name": "pastamachine",
+      "quantity": 1,
+      "scalable": false,
+      "text": "pastamachine"
+    },
+    {
+      "name": "uitsteekvormpje (Ø 7,5 cm)",
+      "quantity": 1,
+      "scalable": false,
+      "text": "uitsteekvormpje (Ø 7,5 cm)"
+    }
+  ],
+  "magazines": [
+    {
+      "title": "Kerst, lekker voor elkaar",
+      "date": "",
+      "number": "2026 nr. 07",
+      "issueSlug": "2026-nr-07-kerst-lekker-voor-elkaar",
+      "type": "Allerhande"
+    }
+  ],
+  "meta": {
+    "title": "Rodebietenravioli met citroen-roomsaus",
+    "description": "Een lekker recept. Het zonder vlees/vis hoofdgerecht bevat de volgende ingrediënten: wi606662/il-molino-bloem-voor-verse-pasta, wi446488/ah-biologisch-mini-rode-gekookte-bieten, gepelde pistachenoten, wi63361/ah-olijfolie-extra-vierge, wi525846/ah-sjalotten, knoflook en wi577892/ah-biologisch-citroenen."
+  },
+  "videos": {
+    "preparation": null
+  }
+}

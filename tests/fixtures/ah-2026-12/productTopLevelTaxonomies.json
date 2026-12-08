@@ -1,0 +1,156 @@
+{
+  "data": {
+    "productTopLevelTaxonomies": [
+      {
+        "id": 3024,
+        "name": "Kerst",
+        "slug": "kerst"
+      },
+      {
+        "id": 6401,
+        "name": "Groente, aardappelen",
+        "slug": "groente-aardappelen"
+      },
+      {
+        "id": 20885,
+        "name": "Fruit, verse sappen",
+        "slug": "fruit-verse-sappen"
+      },
+      {
+        "id": 1301,
+        "name": "Maaltijden, salades",
+        "slug": "maaltijden-salades"
+      },
+      {
+        "id": 9344,
+        "name": "Vlees",
+        "slug": "vlees"
+      },
+      {
+        "id": 1651,
+        "name": "Vis",
+        "slug": "vis"
+      },
+      {
+        "id": 20128,
+        "name": "Vegetarisch, vegan en plantaardig",
+        "slug": "vegetarisch-vegan-en-plantaardig"
+      },
+      {
+        "id": 5481,
+        "name": "Vleeswaren",
+        "slug": "vleeswaren"
+      },
+      {
+        "id": 1192,
+        "name": "Kaas",
+        "slug": "kaas"
+      },
+      {
+        "id": 1730,
+        "name": "Zuivel, eieren",
+        "slug": "zuivel-eieren"
+      },
+      {
+        "id": 1355,
+        "name": "Bakkerij",
+        "slug": "bakkerij"
+      },
+      {
+        "id": 4246,
+        "name": "Glutenvrij",
+        "slug": "glutenvrij"
+      },
+      {
+        "id": 20824,
+        "name": "Borrel, chips, snacks",
+        "slug": "borrel-chips-snacks"
+      },
+      {
+        "id": 1796,
+        "name": "Pasta, rijst, wereldkeuken",
+        "slug": "pasta-rijst-wereldkeuken"
+      },
+      {
+        "id": 6409,
+        "name": "Soepen, sauzen, kruiden, olie",
+        "slug": "soepen-sauzen-kruiden-olie"
+      },
+      {
+        "id": 20129,
+        "name": "Koek, snoep, chocolade",
+        "slug": "koek-snoep-chocolade"
+      },
+      {
+        "id": 6405,
+        "name": "Ontbijtgranen, beleg",
+        "slug": "ontbijtgranen-beleg"
+      },
+      {
+        "id": 2457,
+        "name": "Tussendoortjes",
+        "slug": "tussendoortjes"
+      },
+      {
+        "id": 5881,
+        "name": "Diepvries",
+        "slug": "diepvries"
+      },
+      {
+        "id": 1043,
+        "name": "Koffie, thee",
+        "slug": "koffie-thee"
+      },
+      {
+        "id": 20130,
+        "name": "Frisdrank, sappen, water",
+        "slug": "frisdrank-sappen-water"
+      },
+      {
+        "id": 6406,
+        "name": "Bier, wijn, aperitieven",
+        "slug": "bier-wijn-aperitieven"
+      },
+      {
+        "id": 1045,
+        "name": "Drogisterij",
+        "slug": "drogisterij"
+      },
+      {
+        "id": 11717,
+        "name": "Gezondheid en sport",
+        "slug": "gezondheid-en-sport"
+      },
+      {
+        "id": 1165,
+        "name": "Huishouden",
+        "slug": "huishouden"
+      },
+      {
+        "id": 18521,
+        "name": "Baby en kind",
+        "slug": "baby-en-kind"
+      },
+      {
+        "id": 18519,
+        "name": "Huisdier",
+        "slug": "huisdier"
+      },
+      {
+        "id": 1057,
+        "name": "Koken, tafelen, vrije tijd",
+        "slug": "koken-tafelen-vrije-tijd"
+      },
+      {
+        "id": 44025,
+        "name": "AH Bloemenshop",
+        "slug": "ah-bloemenshop"
+      },
+      {
+        "id": 20603,
+        "name": "AH Voordeelshop",
+        "slug": "ah-voordeelshop"
+      }
+    ]
+  }
+}

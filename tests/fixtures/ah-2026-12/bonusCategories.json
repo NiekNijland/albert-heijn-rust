@@ -1,0 +1,372 @@
+{
+  "data": {
+    "bonusCategories": [
+      {
+        "id": "groente-aardappelen",
+        "title": "Groente, aardappelen",
+        "untranslatedTitle": "Groente, aardappelen",
+        "type": "NATIONAL",
+        "images": [
+          {
+            "url": "https://static.ah.nl/binaries/ah/content/gallery/ahmobile/product-categories/nl/2025/wk44/combiebeelden_categorietegels_600x400px_app_nl_groente-aardappelen.png",
+            "width": 600,
+            "height": 400
+          }
+        ]
+      },
+      {
+        "id": "fruit-verse-sappen",
+        "title": "Fruit, verse sappen",
+        "untranslatedTitle": "Fruit, verse sappen",
+        "type": "NATIONAL",
+        "images": [
+          {
+            "url": "https://static.ah.nl/binaries/ah/content/gallery/ahmobile/product-categories/nl/2026/wk18/categoriebeelden_600x400px_nl_fruit-sappen.png",
+            "width": 600,
+            "height": 400
+          }
+        ]
+      },
+      {
+        "id": "maaltijden-salades",
+        "title": "Maaltijden, salades",
+        "untranslatedTitle": "Maaltijden, salades",
+        "type": "NATIONAL",
+        "images": [
+          {
+            "url": "https://static.ah.nl/binaries/ah/content/gallery/ahmobile/product-categories/nl/2025/wk44/combiebeelden_categorietegels_600x400px_app_nl_maaltijden-salades.png",
+            "width": 600,
+            "height": 400
+          }
+        ]
+      },
+      {
+        "id": "vlees",
+        "title": "Vlees",
+        "untranslatedTitle": "Vlees",
+        "type": "NATIONAL",
+        "images": [
+          {
+            "url": "https://static.ah.nl/binaries/ah/content/gallery/ahmobile/product-categories/nl/2025/wk18/nl_producttegels_vlees.wk18.png",
+            "width": 600,
+            "height": 400
+          }
+        ]
+      },
+      {
+        "id": "vis",
+        "title": "Vis",
+        "untranslatedTitle": "Vis",
+        "type": "NATIONAL",
+        "images": [
+          {
+            "url": "https://static.ah.nl/binaries/ah/content/gallery/ahmobile/product-categories/nl/2026/wk09/categoriebeelden_600x400px_nl_vis.png",
+            "width": 600,
+            "height": 400
+          }
+        ]
+      },
+      {
+        "id": "vegetarisch-vegan-en-plantaardig",
+        "title": "Vegetarisch, vegan en plantaardig",
+        "untranslatedTitle": "Vegetarisch, vegan en plantaardig",
+        "type": "NATIONAL",
+        "images": [
+          {
+            "url": "https://static.ah.nl/binaries/ah/content/gallery/ahmobile/product-categories/nl/2026/wk35/categoriebeelden_300x200px_nl_vega.png",
+            "width": 300,
+            "height": 200
+          }
+        ]
+      },
+      {
+        "id": "vleeswaren",
+        "title": "Vleeswaren",
+        "untranslatedTitle": "Vleeswaren",
+        "type": "NATIONAL",
+        "images": [
+          {
+            "url": "https://static.ah.nl/binaries/ah/content/gallery/ahmobile/product-categories/nl/2025/wk18/nl_producttegels_vleeswaren_wk18.png",
+            "width": 600,
+            "height": 400
+          }
+        ]
+      },
+      {
+        "id": "kaas",
+        "title": "Kaas",
+        "untranslatedTitle": "Kaas",
+        "type": "NATIONAL",
+        "images": [
+          {
+            "url": "https://static.ah.nl/binaries/ah/content/gallery/ahmobile/product-categories/nl/2026/wk44/categoriebeelden_300x200px_nl_kaas.png",
+            "width": 300,
+            "height": 200
+          }
+        ]
+      },
+      {
+        "id": "zuivel-eieren",
+        "title": "Zuivel, eieren",
+        "untranslatedTitle": "Zuivel, eieren",
+        "type": "NATIONAL",
+        "images": [
+          {
+            "url": "https://static.ah.nl/binaries/ah/content/gallery/ahmobile/product-categories/nl/2026/wk44/categoriebeelden_300x200px_nl_zuivel.png",
+            "width": 300,
+            "height": 200
+          }
+        ]
+      },
+      {
+        "id": "bakkerij",
+        "title": "Bakkerij",
+        "untranslatedTitle": "Bakkerij",
+        "type": "NATIONAL",
+        "images": [
+          {
+            "url": "https://static.ah.nl/binaries/ah/content/gallery/ahmobile/product-categories/nl/2026/wk44/categoriebeelden_300x200px_nl_bakkerij_v2.png",
+            "width": 300,
+            "height": 200
+          }
+        ]
+      },
+      {
+        "id": "glutenvrij",
+        "title": "Glutenvrij",
+        "untranslatedTitle": "Glutenvrij",
+        "type": "NATIONAL",
+        "images": [
+          {
+            "url": "https://static.ah.nl/binaries/ah/content/gallery/ahmobile/product-categories/nl/2025/wk09/glutenvrij_app.png",
+            "width": 600,
+            "height": 400
+          }
+        ]
+      },
+      {
+        "id": "borrel-chips-snacks",
+        "title": "Borrel, chips, snacks",
+        "untranslatedTitle": "Borrel, chips, snacks",
+        "type": "NATIONAL",
+        "images": [
+          {
+            "url": "https://static.ah.nl/binaries/ah/content/gallery/ahmobile/product-categories/nl/2026/wk35/categoriebeelden_300x200px_nl_borrel.png",
+            "width": 300,
+            "height": 200
+          }
+        ]
+      },
+      {
+        "id": "pasta-rijst-wereldkeuken",
+        "title": "Pasta, rijst, wereldkeuken",
+        "untranslatedTitle": "Pasta, rijst, wereldkeuken",
+        "type": "NATIONAL",
+        "images": [
+          {
+            "url": "https://static.ah.nl/binaries/ah/content/gallery/ahmobile/product-categories/nl/2026/wk44/categoriebeelden_300x200px_nl_pasta.png",
+            "width": 300,
+            "height": 200
+          }
+        ]
+      },
+      {
+        "id": "soepen-sauzen-kruiden-olie",
+        "title": "Soepen, sauzen, kruiden, olie",
+        "untranslatedTitle": "Soepen, sauzen, kruiden, olie",
+        "type": "NATIONAL",
+        "images": [
+          {
+            "url": "https://static.ah.nl/binaries/ah/content/gallery/ahmobile/product-categories/nl/2026/wk44/categoriebeelden_300x200px_nl_sauzen.png",
+            "width": 300,
+            "height": 200
+          }
+        ]
+      },
+      {
+        "id": "koek-snoep-chocolade",
+        "title": "Koek, snoep, chocolade",
+        "untranslatedTitle": "Koek, snoep, chocolade",
+        "type": "NATIONAL",
+        "images": [
+          {
+            "url": "https://static.ah.nl/binaries/ah/content/gallery/ahmobile/product-categories/nl/2026/wk44/categoriebeelden_300x200px_nl_koek.png",
+            "width": 300,
+            "height": 200
+          }
+        ]
+      },
+      {
+        "id": "ontbijtgranen-beleg",
+        "title": "Ontbijtgranen, beleg",
+        "untranslatedTitle": "Ontbijtgranen, beleg",
+        "type": "NATIONAL",
+        "images": [
+          {
+            "url": "https://static.ah.nl/binaries/ah/content/gallery/ahmobile/product-categories/nl/2026/wk44/categoriebeelden_300x200px_nl_ontbijten.png",
+            "width": 300,
+            "height": 200
+          }
+        ]
+      },
+      {
+        "id": "diepvries",
+        "title": "Diepvries",
+        "untranslatedTitle": "Diepvries",
+        "type": "NATIONAL",
+        "images": [
+          {
+            "url": "https://static.ah.nl/binaries/ah/content/gallery/ahmobile/product-categories/nl/2026/wk44/categoriebeelden_300x200px_nl_diepvries.png",
+            "width": 300,
+            "height": 200
+          }
+        ]
+      },
+      {
+        "id": "koffie-thee",
+        "title": "Koffie, thee",
+        "untranslatedTitle": "Koffie, thee",
+        "type": "NATIONAL",
+        "images": [
+          {
+            "url": "https://static.ah.nl/binaries/ah/content/gallery/ahmobile/product-categories/nl/2026/wk35/categoriebeelden_300x200px_nl_koek-1.png",
+            "width": 300,
+            "height": 200
+          }
+        ]
+      },
+      {
+        "id": "frisdrank-sappen-water",
+        "title": "Frisdrank, sappen, water",
+        "untranslatedTitle": "Frisdrank, sappen, water",
+        "type": "NATIONAL",
+        "images": [
+          {
+            "url": "https://static.ah.nl/binaries/ah/content/gallery/ahmobile/product-categories/nl/2026/wk44/categoriebeelden_300x200px_nl_frisdrank-13112026.png",
+            "width": 300,
+            "height": 200
+          }
+        ]
+      },
+      {
+        "id": "bier-wijn-aperitieven",
+        "title": "Bier, wijn, aperitieven",
+        "untranslatedTitle": "Bier, wijn, aperitieven",
+        "type": "NATIONAL",
+        "images": [
+          {
+            "url": "https://static.ah.nl/binaries/ah/content/gallery/ahmobile/product-categories/nl/2026/wk35/categoriebeelden_300x200px_nl_bier.png",
+            "width": 300,
+            "height": 200
+          }
+        ]
+      },
+      {
+        "id": "drogisterij",
+        "title": "Drogisterij",
+        "untranslatedTitle": "Drogisterij",
+        "type": "NATIONAL",
+        "images": [
+          {
+            "url": "https://static.ah.nl/binaries/ah/content/gallery/ahmobile/product-categories/nl/2026/wk35/categoriebeelden_300x200px_nl_drogist.png",
+            "width": 300,
+            "height": 200
+          }
+        ]
+      },
+      {
+        "id": "gezondheid-en-sport",
+        "title": "Gezondheid en sport",
+        "untranslatedTitle": "Gezondheid en sport",
+        "type": "NATIONAL",
+        "images": [
+          {
+            "url": "https://static.ah.nl/binaries/ah/content/gallery/ahmobile/product-categories/nl/2026/wk44/categoriebeelden_300x200px_nl_sport.png",
+            "width": 300,
+            "height": 200
+          }
+        ]
+      },
+      {
+        "id": "huishouden",
+        "title": "Huishouden",
+        "untranslatedTitle": "Huishouden",
+        "type": "NATIONAL",
+        "images": [
+          {
+            "url": "https://static.ah.nl/binaries/ah/content/gallery/ahmobile/product-categories/nl/2026/wk35/categoriebeelden_300x200px_nl_huishouden.png",
+            "width": 300,
+            "height": 200
+          }
+        ]
+      },
+      {
+        "id": "baby-en-kind",
+        "title": "Baby en kind",
+        "untranslatedTitle": "Baby en kind",
+        "type": "NATIONAL",
+        "images": [
+          {
+            "url": "https://static.ah.nl/binaries/ah/content/gallery/ahmobile/product-categories/nl/2026/wk44/categoriebeelden_300x200px_nl_babykind.png",
+            "width": 300,
+            "height": 200
+          }
+        ]
+      },
+      {
+        "id": "koken-tafelen-vrije-tijd",
+        "title": "Koken, tafelen, vrije tijd",
+        "untranslatedTitle": "Koken, tafelen, vrije tijd",
+        "type": "NATIONAL",
+        "images": [
+          {
+            "url": "https://static.ah.nl/binaries/ah/content/gallery/ahmobile/product-categories/nl/2026/wk44/categoriebeelden_300x200px_nl_vrijetijd.png",
+            "width": 300,
+            "height": 200
+          }
+        ]
+      },
+      {
+        "id": "ah-voordeelshop",
+        "title": "AH Voordeelshop",
+        "untranslatedTitle": "AH Voordeelshop",
+        "type": "NATIONAL",
+        "images": [
+          {
+            "url": "https://static.ah.nl/binaries/ah/content/gallery/ahmobile/product-categories/nl/2025/wk09/voordeelshop_app.png",
+            "width": 600,
+            "height": 400
+          }
+        ]
+      },
+      {
+        "id": "AHONLINE",
+        "title": "Online aanbiedingen",
+        "untranslatedTitle": "Online aanbiedingen",
+        "type": "AHONLINE",
+        "images": []
+      },
+      {
+        "id": "GALL",
+        "title": "Gall & Gall acties",
+        "untranslatedTitle": "Gall & Gall acties",
+        "type": "GALL",
+        "images": []
+      },
+      {
+        "id": "GALLCARD",
+        "title": "Gall & Gall klantenkaart",
+        "untranslatedTitle": "Gall & Gall klantenkaart",
+        "type": "GALLCARD",
+        "images": []
+      },
+      {
+        "id": "ETOS",
+        "title": "Etos acties",
+        "untranslatedTitle": "Etos acties",
+        "type": "ETOS",
+        "images": []
+      }
+    ]
+  }
+}

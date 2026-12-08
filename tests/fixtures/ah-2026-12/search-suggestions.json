@@ -1,0 +1,101 @@
+{
+  "data": {
+    "search": [
+      {
+        "label": "Producten",
+        "value": "Producten",
+        "href": "/zoeken?query=melk",
+        "type": "SECTION",
+        "icon": "icon-search",
+        "suggestions": [
+          {
+            "label": "melk",
+            "value": "melk",
+            "href": "/zoeken?query=melk",
+            "type": "DEFAULT",
+            "icon": "icon-search"
+          },
+          {
+            "label": "melk 0%",
+            "value": "melk 0%",
+            "href": "/zoeken?query=melk%200%25",
+            "type": "DEFAULT",
+            "icon": "icon-search"
+          },
+          {
+            "label": "melk 42%",
+            "value": "melk 42%",
+            "href": "/zoeken?query=melk%2042%25",
+            "type": "DEFAULT",
+            "icon": "icon-search"
+          },
+          {
+            "label": "melk aardbeiensmaak",
+            "value": "melk aardbeiensmaak",
+            "href": "/zoeken?query=melk%20aardbeiensmaak",
+            "type": "DEFAULT",
+            "icon": "icon-search"
+          },
+          {
+            "label": "melk amandel",
+            "value": "melk amandel",
+            "href": "/zoeken?query=melk%20amandel",
+            "type": "DEFAULT",
+            "icon": "icon-search"
+          },
+          {
+            "label": "melk amandelnougat",
+            "value": "melk amandelnougat",
+            "href": "/zoeken?query=melk%20amandelnougat",
+            "type": "DEFAULT",
+            "icon": "icon-search"
+          },
+          {
+            "label": "Producten",
+            "value": "melk",
+            "href": "/zoeken?query=melk",
+            "type": "MORE_LINK",
+            "icon": "redirect"
+          }
+        ]
+      },
+      {
+        "label": "Recepten",
+        "value": "Recepten",
+        "href": "/allerhande/recepten-zoeken?query=melk",
+        "type": "SECTION",
+        "icon": "icon-recepten",
+        "suggestions": [
+          {
+            "label": "Melkchocoladefondue met kokos",
+            "value": "Melkchocoladefondue met kokos",
+            "href": "/allerhande/recepten-zoeken?query=Melkchocoladefondue%20met%20kokos",
+            "type": "DEFAULT",
+            "icon": "icon-recepten"
+          },
+          {
+            "label": "kokosmelk",
+            "value": "kokosmelk",
+            "href": "/allerhande/recepten-zoeken?query=kokosmelk",
+            "type": "DEFAULT",
+            "icon": "icon-recepten"
+          },
+          {
+            "label": "melkchocolade",
+            "value": "melkchocolade",
+            "href": "/allerhande/recepten-zoeken?query=melkchocolade",
+            "type": "DEFAULT",
+            "icon": "icon-recepten"
+          },
+          {
+            "label": "Recepten",
+            "value": "melk",
+            "href": "/allerhande/recepten-zoeken?query=melk",
+            "type": "MORE_LINK",
+            "icon": "redirect"
+          }
+        ]
+      }
+    ]
+  }
+}

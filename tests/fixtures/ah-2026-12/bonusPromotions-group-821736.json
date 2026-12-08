@@ -1,0 +1,2383 @@
+{
+  "data": {
+    "bonusPromotions": [
+      {
+        "id": "821736",
+        "title": "Alle Hak in potten en pakken",
+        "productCount": 73,
+        "promotionLabels": [
+          {
+            "topText": "2+2",
+            "centerText": null,
+            "bottomText": "gratis"
+          }
+        ],
+        "products": [
+          {
+            "id": 189671,
+            "title": "Hak Appelmoes extra kwaliteit",
+            "brand": "Hak",
+            "salesUnitSize": "355 g",
+            "icons": [
+              "NUTRISCORE_A",
+              "VEGETARIAN",
+              "AVAILABLE_IN_STORE"
+            ],
+            "availability": {
+              "isOrderable": true
+            },
+            "priceV2": {
+              "now": {
+                "amount": 2.19
+              },
+              "was": {
+                "amount": 2.19
+              },
+              "discount": {
+                "description": "2 + 2 gratis",
+                "promotionType": "NATIONAL",
+                "segmentType": "AH"
+              },
+              "promotionLabel": {
+                "tiers": [
+                  {
+                    "mechanism": "X_PLUS_Y_FREE",
+                    "description": "2+2 gratis"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 202196,
+            "title": "Hak Witte bonen in tomatensaus",
+            "brand": "Hak",
+            "salesUnitSize": "360 g",
+            "icons": [
+              "NUTRISCORE_A",
+              "AVAILABLE_IN_STORE"
+            ],
+            "availability": {
+              "isOrderable": true
+            },
+            "priceV2": {
+              "now": {
+                "amount": 2.59
+              },
+              "was": {
+                "amount": 2.59
+              },
+              "discount": {
+                "description": "2 + 2 gratis",
+                "promotionType": "NATIONAL",
+                "segmentType": "AH"
+              },
+              "promotionLabel": {
+                "tiers": [
+                  {
+                    "mechanism": "X_PLUS_Y_FREE",
+                    "description": "2+2 gratis"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 207330,
+            "title": "Hak Rode kool met stukjes appel",
+            "brand": "Hak",
+            "salesUnitSize": "355 g",
+            "icons": [
+              "NUTRISCORE_B",
+              "AVAILABLE_IN_STORE"
+            ],
+            "availability": {
+              "isOrderable": true
+            },
+            "priceV2": {
+              "now": {
+                "amount": 2.35
+              },
+              "was": {
+                "amount": 2.35
+              },
+              "discount": {
+                "description": "2 + 2 gratis",
+                "promotionType": "NATIONAL",
+                "segmentType": "AH"
+              },
+              "promotionLabel": {
+                "tiers": [
+                  {
+                    "mechanism": "X_PLUS_Y_FREE",
+                    "description": "2+2 gratis"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 207534,
+            "title": "Hak Rode kool met stukjes appel",
+            "brand": "Hak",
+            "salesUnitSize": "700 g",
+            "icons": [
+              "NUTRISCORE_B",
+              "AVAILABLE_IN_STORE"
+            ],
+            "availability": {
+              "isOrderable": true
+            },
+            "priceV2": {
+              "now": {
+                "amount": 2.99
+              },
+              "was": {
+                "amount": 2.99
+              },
+              "discount": {
+                "description": "2 + 2 gratis",
+                "promotionType": "NATIONAL",
+                "segmentType": "AH"
+              },
+              "promotionLabel": {
+                "tiers": [
+                  {
+                    "mechanism": "X_PLUS_Y_FREE",
+                    "description": "2+2 gratis"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 195106,
+            "title": "Hak Doperwtjes met worteltjes",
+            "brand": "Hak",
+            "salesUnitSize": "680 g",
+            "icons": [
+              "NUTRISCORE_A",
+              "AVAILABLE_IN_STORE"
+            ],
+            "availability": {
+              "isOrderable": true
+            },
+            "priceV2": {
+              "now": {
+                "amount": 2.79
+              },
+              "was": {
+                "amount": 2.79
+              },
+              "discount": {
+                "description": "2 + 2 gratis",
+                "promotionType": "NATIONAL",
+                "segmentType": "AH"
+              },
+              "promotionLabel": {
+                "tiers": [
+                  {
+                    "mechanism": "X_PLUS_Y_FREE",
+                    "description": "2+2 gratis"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 201909,
+            "title": "Hak Sperziebonen",
+            "brand": "Hak",
+            "salesUnitSize": "340 g",
+            "icons": [
+              "NUTRISCORE_A",
+              "AVAILABLE_IN_STORE"
+            ],
+            "availability": {
+              "isOrderable": true
+            },
+            "priceV2": {
+              "now": {
+                "amount": 1.95
+              },
+              "was": {
+                "amount": 1.95
+              },
+              "discount": {
+                "description": "2 + 2 gratis",
+                "promotionType": "NATIONAL",
+                "segmentType": "AH"
+              },
+              "promotionLabel": {
+                "tiers": [
+                  {
+                    "mechanism": "X_PLUS_Y_FREE",
+                    "description": "2+2 gratis"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 233988,
+            "title": "Hak Appelmoes 0%",
+            "brand": "Hak",
+            "salesUnitSize": "350 g",
+            "icons": [
+              "NUTRISCORE_A",
+              "VEGETARIAN",
+              "AVAILABLE_IN_STORE"
+            ],
+            "availability": {
+              "isOrderable": true
+            },
+            "priceV2": {
+              "now": {
+                "amount": 2.49
+              },
+              "was": {
+                "amount": 2.49
+              },
+              "discount": {
+                "description": "2 + 2 gratis",
+                "promotionType": "NATIONAL",
+                "segmentType": "AH"
+              },
+              "promotionLabel": {
+                "tiers": [
+                  {
+                    "mechanism": "X_PLUS_Y_FREE",
+                    "description": "2+2 gratis"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 195105,
+            "title": "Hak Doperwtjes met worteltjes",
+            "brand": "Hak",
+            "salesUnitSize": "350 g",
+            "icons": [
+              "NUTRISCORE_A",
+              "AVAILABLE_IN_STORE"
+            ],
+            "availability": {
+              "isOrderable": true
+            },
+            "priceV2": {
+              "now": {
+                "amount": 2.15
+              },
+              "was": {
+                "amount": 2.15
+              },
+              "discount": {
+                "description": "2 + 2 gratis",
+                "promotionType": "NATIONAL",
+                "segmentType": "AH"
+              },
+              "promotionLabel": {
+                "tiers": [
+                  {
+                    "mechanism": "X_PLUS_Y_FREE",
+                    "description": "2+2 gratis"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 365961,
+            "title": "Hak Bruine bonen",
+            "brand": "Hak",
+            "salesUnitSize": "720 g",
+            "icons": [
+              "NUTRISCORE_A",
+              "AVAILABLE_IN_STORE"
+            ],
+            "availability": {
+              "isOrderable": true
+            },
+            "priceV2": {
+              "now": {
+                "amount": 3.09
+              },
+              "was": {
+                "amount": 3.09
+              },
+              "discount": {
+                "description": "2 + 2 gratis",
+                "promotionType": "NATIONAL",
+                "segmentType": "AH"
+              },
+              "promotionLabel": {
+                "tiers": [
+                  {
+                    "mechanism": "X_PLUS_Y_FREE",
+                    "description": "2+2 gratis"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 195104,
+            "title": "Hak Doperwtjes",
+            "brand": "Hak",
+            "salesUnitSize": "350 g",
+            "icons": [
+              "NUTRISCORE_A",
+              "AVAILABLE_IN_STORE"
+            ],
+            "availability": {
+              "isOrderable": true
+            },
+            "priceV2": {
+              "now": {
+                "amount": 2.49
+              },
+              "was": {
+                "amount": 2.49
+              },
+              "discount": {
+                "description": "2 + 2 gratis",
+                "promotionType": "NATIONAL",
+                "segmentType": "AH"
+              },
+              "promotionLabel": {
+                "tiers": [
+                  {
+                    "mechanism": "X_PLUS_Y_FREE",
+                    "description": "2+2 gratis"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 195102,
+            "title": "Hak Witte bonen in tomatensaus",
+            "brand": "Hak",
+            "salesUnitSize": "720 g",
+            "icons": [
+              "NUTRISCORE_A",
+              "AVAILABLE_IN_STORE"
+            ],
+            "availability": {
+              "isOrderable": true
+            },
+            "priceV2": {
+              "now": {
+                "amount": 3.29
+              },
+              "was": {
+                "amount": 3.29
+              },
+              "discount": {
+                "description": "2 + 2 gratis",
+                "promotionType": "NATIONAL",
+                "segmentType": "AH"
+              },
+              "promotionLabel": {
+                "tiers": [
+                  {
+                    "mechanism": "X_PLUS_Y_FREE",
+                    "description": "2+2 gratis"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 189672,
+            "title": "Hak Appelmoes extra kwaliteit",
+            "brand": "Hak",
+            "salesUnitSize": "700 g",
+            "icons": [
+              "NUTRISCORE_A",
+              "VEGAN",
+              "AVAILABLE_IN_STORE"
+            ],
+            "availability": {
+              "isOrderable": true
+            },
+            "priceV2": {
+              "now": {
+                "amount": 2.99
+              },
+              "was": {
+                "amount": 2.99
+              },
+              "discount": {
+                "description": "2 + 2 gratis",
+                "promotionType": "NATIONAL",
+                "segmentType": "AH"
+              },
+              "promotionLabel": {
+                "tiers": [
+                  {
+                    "mechanism": "X_PLUS_Y_FREE",
+                    "description": "2+2 gratis"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 202208,
+            "title": "Hak Worteltjes",
+            "brand": "Hak",
+            "salesUnitSize": "350 g",
+            "icons": [
+              "NUTRISCORE_A",
+              "AVAILABLE_IN_STORE"
+            ],
+            "availability": {
+              "isOrderable": true
+            },
+            "priceV2": {
+              "now": {
+                "amount": 1.99
+              },
+              "was": {
+                "amount": 1.99
+              },
+              "discount": {
+                "description": "2 + 2 gratis",
+                "promotionType": "NATIONAL",
+                "segmentType": "AH"
+              },
+              "promotionLabel": {
+                "tiers": [
+                  {
+                    "mechanism": "X_PLUS_Y_FREE",
+                    "description": "2+2 gratis"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 207507,
+            "title": "Hak Sperziebonen",
+            "brand": "Hak",
+            "salesUnitSize": "675 g",
+            "icons": [
+              "NUTRISCORE_A",
+              "AVAILABLE_IN_STORE"
+            ],
+            "availability": {
+              "isOrderable": true
+            },
+            "priceV2": {
+              "now": {
+                "amount": 2.79
+              },
+              "was": {
+                "amount": 2.79
+              },
+              "discount": {
+                "description": "2 + 2 gratis",
+                "promotionType": "NATIONAL",
+                "segmentType": "AH"
+              },
+              "promotionLabel": {
+                "tiers": [
+                  {
+                    "mechanism": "X_PLUS_Y_FREE",
+                    "description": "2+2 gratis"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 365960,
+            "title": "Hak Bruine bonen",
+            "brand": "Hak",
+            "salesUnitSize": "370 g",
+            "icons": [
+              "NUTRISCORE_A",
+              "AVAILABLE_IN_STORE"
+            ],
+            "availability": {
+              "isOrderable": true
+            },
+            "priceV2": {
+              "now": {
+                "amount": 1.99
+              },
+              "was": {
+                "amount": 1.99
+              },
+              "discount": {
+                "description": "2 + 2 gratis",
+                "promotionType": "NATIONAL",
+                "segmentType": "AH"
+              },
+              "promotionLabel": {
+                "tiers": [
+                  {
+                    "mechanism": "X_PLUS_Y_FREE",
+                    "description": "2+2 gratis"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 569511,
+            "title": "Hak Kidneybonen",
+            "brand": "Hak",
+            "salesUnitSize": "380 g",
+            "icons": [
+              "NUTRISCORE_A",
+              "AVAILABLE_IN_STORE"
+            ],
+            "availability": {
+              "isOrderable": true
+            },
+            "priceV2": {
+              "now": {
+                "amount": 1.35
+              },
+              "was": {
+                "amount": 1.35
+              },
+              "discount": {
+                "description": "2 + 2 gratis",
+                "promotionType": "NATIONAL",
+                "segmentType": "AH"
+              },
+              "promotionLabel": {
+                "tiers": [
+                  {
+                    "mechanism": "X_PLUS_Y_FREE",
+                    "description": "2+2 gratis"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 207338,
+            "title": "Hak Rode bieten",
+            "brand": "Hak",
+            "salesUnitSize": "355 g",
+            "icons": [
+              "NUTRISCORE_A",
+              "AVAILABLE_IN_STORE"
+            ],
+            "availability": {
+              "isOrderable": true
+            },
+            "priceV2": {
+              "now": {
+                "amount": 2.19
+              },
+              "was": {
+                "amount": 2.19
+              },
+              "discount": {
+                "description": "2 + 2 gratis",
+                "promotionType": "NATIONAL",
+                "segmentType": "AH"
+              },
+              "promotionLabel": {
+                "tiers": [
+                  {
+                    "mechanism": "X_PLUS_Y_FREE",
+                    "description": "2+2 gratis"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 583722,
+            "title": "Pink Lady Appelmoes",
+            "brand": "Pink Lady",
+            "salesUnitSize": "350 g",
+            "icons": [
+              "NUTRISCORE_A",
+              "VEGAN",
+              "AVAILABLE_IN_STORE"
+            ],
+            "availability": {
+              "isOrderable": true
+            },
+            "priceV2": {
+              "now": {
+                "amount": 1.59
+              },
+              "was": {
+                "amount": 1.59
+              },
+              "discount": {
+                "description": "2 + 2 gratis",
+                "promotionType": "NATIONAL",
+                "segmentType": "AH"
+              },
+              "promotionLabel": {
+                "tiers": [
+                  {
+                    "mechanism": "X_PLUS_Y_FREE",
+                    "description": "2+2 gratis"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 161402,
+            "title": "Hak Haricots verts",
+            "brand": "Hak",
+            "salesUnitSize": "680 g",
+            "icons": [
+              "NUTRISCORE_A",
+              "AVAILABLE_IN_STORE"
+            ],
+            "availability": {
+              "isOrderable": true
+            },
+            "priceV2": {
+              "now": {
+                "amount": 4.99
+              },
+              "was": {
+                "amount": 4.99
+              },
+              "discount": {
+                "description": "2 + 2 gratis",
+                "promotionType": "NATIONAL",
+                "segmentType": "AH"
+              },
+              "promotionLabel": {
+                "tiers": [
+                  {
+                    "mechanism": "X_PLUS_Y_FREE",
+                    "description": "2+2 gratis"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 212137,
+            "title": "Hak Bonenschotel Mexicaans",
+            "brand": "Hak",
+            "salesUnitSize": "700 g",
+            "icons": [
+              "NUTRISCORE_A",
+              "AVAILABLE_IN_STORE"
+            ],
+            "availability": {
+              "isOrderable": true
+            },
+            "priceV2": {
+              "now": {
+                "amount": 4.19
+              },
+              "was": {
+                "amount": 4.19
+              },
+              "discount": {
+                "description": "2 + 2 gratis",
+                "promotionType": "NATIONAL",
+                "segmentType": "AH"
+              },
+              "promotionLabel": {
+                "tiers": [
+                  {
+                    "mechanism": "X_PLUS_Y_FREE",
+                    "description": "2+2 gratis"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 569513,
+            "title": "Hak Kikkererwten",
+            "brand": "Hak",
+            "salesUnitSize": "380 g",
+            "icons": [
+              "NUTRISCORE_A",
+              "AVAILABLE_IN_STORE"
+            ],
+            "availability": {
+              "isOrderable": true
+            },
+            "priceV2": {
+              "now": {
+                "amount": 1.49
+              },
+              "was": {
+                "amount": 1.49
+              },
+              "discount": {
+                "description": "2 + 2 gratis",
+                "promotionType": "NATIONAL",
+                "segmentType": "AH"
+              },
+              "promotionLabel": {
+                "tiers": [
+                  {
+                    "mechanism": "X_PLUS_Y_FREE",
+                    "description": "2+2 gratis"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 195103,
+            "title": "Hak Rabarbercompote",
+            "brand": "Hak",
+            "salesUnitSize": "360 g",
+            "icons": [
+              "NUTRISCORE_A",
+              "VEGAN",
+              "AVAILABLE_IN_STORE"
+            ],
+            "availability": {
+              "isOrderable": true
+            },
+            "priceV2": {
+              "now": {
+                "amount": 2.49
+              },
+              "was": {
+                "amount": 2.49
+              },
+              "discount": {
+                "description": "2 + 2 gratis",
+                "promotionType": "NATIONAL",
+                "segmentType": "AH"
+              },
+              "promotionLabel": {
+                "tiers": [
+                  {
+                    "mechanism": "X_PLUS_Y_FREE",
+                    "description": "2+2 gratis"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 207339,
+            "title": "Hak Rode kool",
+            "brand": "Hak",
+            "salesUnitSize": "355 g",
+            "icons": [
+              "NUTRISCORE_A",
+              "AVAILABLE_IN_STORE"
+            ],
+            "availability": {
+              "isOrderable": true
+            },
+            "priceV2": {
+              "now": {
+                "amount": 2.19
+              },
+              "was": {
+                "amount": 2.19
+              },
+              "discount": {
+                "description": "2 + 2 gratis",
+                "promotionType": "NATIONAL",
+                "segmentType": "AH"
+              },
+              "promotionLabel": {
+                "tiers": [
+                  {
+                    "mechanism": "X_PLUS_Y_FREE",
+                    "description": "2+2 gratis"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 202209,
+            "title": "Hak Doperwtjes",
+            "brand": "Hak",
+            "salesUnitSize": "680 g",
+            "icons": [
+              "NUTRISCORE_A",
+              "AVAILABLE_IN_STORE"
+            ],
+            "availability": {
+              "isOrderable": true
+            },
+            "priceV2": {
+              "now": {
+                "amount": 3.79
+              },
+              "was": {
+                "amount": 3.79
+              },
+              "discount": {
+                "description": "2 + 2 gratis",
+                "promotionType": "NATIONAL",
+                "segmentType": "AH"
+              },
+              "promotionLabel": {
+                "tiers": [
+                  {
+                    "mechanism": "X_PLUS_Y_FREE",
+                    "description": "2+2 gratis"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 583840,
+            "title": "Hak Zwarte bonen",
+            "brand": "Hak",
+            "salesUnitSize": "380 g",
+            "icons": [
+              "NUTRISCORE_A",
+              "AVAILABLE_IN_STORE"
+            ],
+            "availability": {
+              "isOrderable": true
+            },
+            "priceV2": {
+              "now": {
+                "amount": 1.49
+              },
+              "was": {
+                "amount": 1.49
+              },
+              "discount": {
+                "description": "2 + 2 gratis",
+                "promotionType": "NATIONAL",
+                "segmentType": "AH"
+              },
+              "promotionLabel": {
+                "tiers": [
+                  {
+                    "mechanism": "X_PLUS_Y_FREE",
+                    "description": "2+2 gratis"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 414036,
+            "title": "Hak Appelmoes 0%",
+            "brand": "Hak",
+            "salesUnitSize": "700 g",
+            "icons": [
+              "NUTRISCORE_A",
+              "VEGETARIAN",
+              "AVAILABLE_IN_STORE"
+            ],
+            "availability": {
+              "isOrderable": true
+            },
+            "priceV2": {
+              "now": {
+                "amount": 3.39
+              },
+              "was": {
+                "amount": 3.39
+              },
+              "discount": {
+                "description": "2 + 2 gratis",
+                "promotionType": "NATIONAL",
+                "segmentType": "AH"
+              },
+              "promotionLabel": {
+                "tiers": [
+                  {
+                    "mechanism": "X_PLUS_Y_FREE",
+                    "description": "2+2 gratis"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 117039,
+            "title": "Hak Haricots verts",
+            "brand": "Hak",
+            "salesUnitSize": "340 g",
+            "icons": [
+              "NUTRISCORE_A",
+              "AVAILABLE_IN_STORE"
+            ],
+            "availability": {
+              "isOrderable": true
+            },
+            "priceV2": {
+              "now": {
+                "amount": 3.59
+              },
+              "was": {
+                "amount": 3.59
+              },
+              "discount": {
+                "description": "2 + 2 gratis",
+                "promotionType": "NATIONAL",
+                "segmentType": "AH"
+              },
+              "promotionLabel": {
+                "tiers": [
+                  {
+                    "mechanism": "X_PLUS_Y_FREE",
+                    "description": "2+2 gratis"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 212136,
+            "title": "Hak Bonenschotel voor chili sin carne",
+            "brand": "Hak",
+            "salesUnitSize": "700 g",
+            "icons": [
+              "NUTRISCORE_A",
+              "AVAILABLE_IN_STORE"
+            ],
+            "availability": {
+              "isOrderable": true
+            },
+            "priceV2": {
+              "now": {
+                "amount": 4.19
+              },
+              "was": {
+                "amount": 4.19
+              },
+              "discount": {
+                "description": "2 + 2 gratis",
+                "promotionType": "NATIONAL",
+                "segmentType": "AH"
+              },
+              "promotionLabel": {
+                "tiers": [
+                  {
+                    "mechanism": "X_PLUS_Y_FREE",
+                    "description": "2+2 gratis"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 213922,
+            "title": "Hak Boerenkool",
+            "brand": "Hak",
+            "salesUnitSize": "680 g",
+            "icons": [
+              "NUTRISCORE_A",
+              "AVAILABLE_IN_STORE"
+            ],
+            "availability": {
+              "isOrderable": true
+            },
+            "priceV2": {
+              "now": {
+                "amount": 3.39
+              },
+              "was": {
+                "amount": 3.39
+              },
+              "discount": {
+                "description": "2 + 2 gratis",
+                "promotionType": "NATIONAL",
+                "segmentType": "AH"
+              },
+              "promotionLabel": {
+                "tiers": [
+                  {
+                    "mechanism": "X_PLUS_Y_FREE",
+                    "description": "2+2 gratis"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 203286,
+            "title": "Hak Witte bonen in tomatensaus",
+            "brand": "Hak",
+            "salesUnitSize": "185 g",
+            "icons": [
+              "NUTRISCORE_A",
+              "AVAILABLE_IN_STORE"
+            ],
+            "availability": {
+              "isOrderable": true
+            },
+            "priceV2": {
+              "now": {
+                "amount": 2.19
+              },
+              "was": {
+                "amount": 2.19
+              },
+              "discount": {
+                "description": "2 + 2 gratis",
+                "promotionType": "NATIONAL",
+                "segmentType": "AH"
+              },
+              "promotionLabel": {
+                "tiers": [
+                  {
+                    "mechanism": "X_PLUS_Y_FREE",
+                    "description": "2+2 gratis"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 201908,
+            "title": "Hak Doperwtjes",
+            "brand": "Hak",
+            "salesUnitSize": "195 g",
+            "icons": [
+              "NUTRISCORE_A",
+              "AVAILABLE_IN_STORE"
+            ],
+            "availability": {
+              "isOrderable": true
+            },
+            "priceV2": {
+              "now": {
+                "amount": 1.99
+              },
+              "was": {
+                "amount": 1.99
+              },
+              "discount": {
+                "description": "2 + 2 gratis",
+                "promotionType": "NATIONAL",
+                "segmentType": "AH"
+              },
+              "promotionLabel": {
+                "tiers": [
+                  {
+                    "mechanism": "X_PLUS_Y_FREE",
+                    "description": "2+2 gratis"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 583841,
+            "title": "Hak Cannellini bonen",
+            "brand": "Hak",
+            "salesUnitSize": "380 g",
+            "icons": [
+              "NUTRISCORE_A",
+              "AVAILABLE_IN_STORE"
+            ],
+            "availability": {
+              "isOrderable": true
+            },
+            "priceV2": {
+              "now": {
+                "amount": 1.49
+              },
+              "was": {
+                "amount": 1.49
+              },
+              "discount": {
+                "description": "2 + 2 gratis",
+                "promotionType": "NATIONAL",
+                "segmentType": "AH"
+              },
+              "promotionLabel": {
+                "tiers": [
+                  {
+                    "mechanism": "X_PLUS_Y_FREE",
+                    "description": "2+2 gratis"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 190832,
+            "title": "Hak Appelcompote",
+            "brand": "Hak",
+            "salesUnitSize": "355 g",
+            "icons": [
+              "NUTRISCORE_A",
+              "VEGETARIAN",
+              "AVAILABLE_IN_STORE"
+            ],
+            "availability": {
+              "isOrderable": true
+            },
+            "priceV2": {
+              "now": {
+                "amount": 2.99
+              },
+              "was": {
+                "amount": 2.99
+              },
+              "discount": {
+                "description": "2 + 2 gratis",
+                "promotionType": "NATIONAL",
+                "segmentType": "AH"
+              },
+              "promotionLabel": {
+                "tiers": [
+                  {
+                    "mechanism": "X_PLUS_Y_FREE",
+                    "description": "2+2 gratis"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 189666,
+            "title": "Hak Appelmoes extra kwaliteit",
+            "brand": "Hak",
+            "salesUnitSize": "197 g",
+            "icons": [
+              "NUTRISCORE_A",
+              "VEGETARIAN",
+              "AVAILABLE_IN_STORE"
+            ],
+            "availability": {
+              "isOrderable": true
+            },
+            "priceV2": {
+              "now": {
+                "amount": 1.89
+              },
+              "was": {
+                "amount": 1.89
+              },
+              "discount": {
+                "description": "2 + 2 gratis",
+                "promotionType": "NATIONAL",
+                "segmentType": "AH"
+              },
+              "promotionLabel": {
+                "tiers": [
+                  {
+                    "mechanism": "X_PLUS_Y_FREE",
+                    "description": "2+2 gratis"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 569515,
+            "title": "Hak Linzen",
+            "brand": "Hak",
+            "salesUnitSize": "380 g",
+            "icons": [
+              "NUTRISCORE_A",
+              "AVAILABLE_IN_STORE"
+            ],
+            "availability": {
+              "isOrderable": true
+            },
+            "priceV2": {
+              "now": {
+                "amount": 1.49
+              },
+              "was": {
+                "amount": 1.49
+              },
+              "discount": {
+                "description": "2 + 2 gratis",
+                "promotionType": "NATIONAL",
+                "segmentType": "AH"
+              },
+              "promotionLabel": {
+                "tiers": [
+                  {
+                    "mechanism": "X_PLUS_Y_FREE",
+                    "description": "2+2 gratis"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 203284,
+            "title": "Hak Malse veldertjes jonge kapucijners",
+            "brand": "Hak",
+            "salesUnitSize": "355 g",
+            "icons": [
+              "NUTRISCORE_A",
+              "AVAILABLE_IN_STORE"
+            ],
+            "availability": {
+              "isOrderable": true
+            },
+            "priceV2": {
+              "now": {
+                "amount": 2.59
+              },
+              "was": {
+                "amount": 2.59
+              },
+              "discount": {
+                "description": "2 + 2 gratis",
+                "promotionType": "NATIONAL",
+                "segmentType": "AH"
+              },
+              "promotionLabel": {
+                "tiers": [
+                  {
+                    "mechanism": "X_PLUS_Y_FREE",
+                    "description": "2+2 gratis"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 207533,
+            "title": "Hak Rode kool",
+            "brand": "Hak",
+            "salesUnitSize": "700 g",
+            "icons": [
+              "NUTRISCORE_A",
+              "AVAILABLE_IN_STORE"
+            ],
+            "availability": {
+              "isOrderable": true
+            },
+            "priceV2": {
+              "now": {
+                "amount": 2.99
+              },
+              "was": {
+                "amount": 2.99
+              },
+              "discount": {
+                "description": "2 + 2 gratis",
+                "promotionType": "NATIONAL",
+                "segmentType": "AH"
+              },
+              "promotionLabel": {
+                "tiers": [
+                  {
+                    "mechanism": "X_PLUS_Y_FREE",
+                    "description": "2+2 gratis"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 189674,
+            "title": "Hak Appelmoes met kaneel",
+            "brand": "Hak",
+            "salesUnitSize": "355 g",
+            "icons": [
+              "NUTRISCORE_A",
+              "VEGETARIAN",
+              "AVAILABLE_IN_STORE"
+            ],
+            "availability": {
+              "isOrderable": true
+            },
+            "priceV2": {
+              "now": {
+                "amount": 2.39
+              },
+              "was": {
+                "amount": 2.39
+              },
+              "discount": {
+                "description": "2 + 2 gratis",
+                "promotionType": "NATIONAL",
+                "segmentType": "AH"
+              },
+              "promotionLabel": {
+                "tiers": [
+                  {
+                    "mechanism": "X_PLUS_Y_FREE",
+                    "description": "2+2 gratis"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 216288,
+            "title": "Hak Spinazie",
+            "brand": "Hak",
+            "salesUnitSize": "630 g",
+            "icons": [
+              "NUTRISCORE_A",
+              "AVAILABLE_IN_STORE"
+            ],
+            "availability": {
+              "isOrderable": true
+            },
+            "priceV2": {
+              "now": {
+                "amount": 3.49
+              },
+              "was": {
+                "amount": 3.49
+              },
+              "discount": {
+                "description": "2 + 2 gratis",
+                "promotionType": "NATIONAL",
+                "segmentType": "AH"
+              },
+              "promotionLabel": {
+                "tiers": [
+                  {
+                    "mechanism": "X_PLUS_Y_FREE",
+                    "description": "2+2 gratis"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 203285,
+            "title": "Hak Veldertjes jonge kapucijners",
+            "brand": "Hak",
+            "salesUnitSize": "685 g",
+            "icons": [
+              "NUTRISCORE_A",
+              "AVAILABLE_IN_STORE"
+            ],
+            "availability": {
+              "isOrderable": true
+            },
+            "priceV2": {
+              "now": {
+                "amount": 3.49
+              },
+              "was": {
+                "amount": 3.49
+              },
+              "discount": {
+                "description": "2 + 2 gratis",
+                "promotionType": "NATIONAL",
+                "segmentType": "AH"
+              },
+              "promotionLabel": {
+                "tiers": [
+                  {
+                    "mechanism": "X_PLUS_Y_FREE",
+                    "description": "2+2 gratis"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 365959,
+            "title": "Hak Bruine bonen",
+            "brand": "Hak",
+            "salesUnitSize": "210 g",
+            "icons": [
+              "NUTRISCORE_A",
+              "AVAILABLE_IN_STORE"
+            ],
+            "availability": {
+              "isOrderable": true
+            },
+            "priceV2": {
+              "now": {
+                "amount": 1.79
+              },
+              "was": {
+                "amount": 1.79
+              },
+              "discount": {
+                "description": "2 + 2 gratis",
+                "promotionType": "NATIONAL",
+                "segmentType": "AH"
+              },
+              "promotionLabel": {
+                "tiers": [
+                  {
+                    "mechanism": "X_PLUS_Y_FREE",
+                    "description": "2+2 gratis"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 203282,
+            "title": "Hak Sperziebonen",
+            "brand": "Hak",
+            "salesUnitSize": "185 g",
+            "icons": [
+              "NUTRISCORE_A",
+              "AVAILABLE_IN_STORE"
+            ],
+            "availability": {
+              "isOrderable": true
+            },
+            "priceV2": {
+              "now": {
+                "amount": 1.65
+              },
+              "was": {
+                "amount": 1.65
+              },
+              "discount": {
+                "description": "2 + 2 gratis",
+                "promotionType": "NATIONAL",
+                "segmentType": "AH"
+              },
+              "promotionLabel": {
+                "tiers": [
+                  {
+                    "mechanism": "X_PLUS_Y_FREE",
+                    "description": "2+2 gratis"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 201910,
+            "title": "Hak Bonenschotel Mexicaans",
+            "brand": "Hak",
+            "salesUnitSize": "360 g",
+            "icons": [
+              "NUTRISCORE_A",
+              "AVAILABLE_IN_STORE"
+            ],
+            "availability": {
+              "isOrderable": true
+            },
+            "priceV2": {
+              "now": {
+                "amount": 2.99
+              },
+              "was": {
+                "amount": 2.99
+              },
+              "discount": {
+                "description": "2 + 2 gratis",
+                "promotionType": "NATIONAL",
+                "segmentType": "AH"
+              },
+              "promotionLabel": {
+                "tiers": [
+                  {
+                    "mechanism": "X_PLUS_Y_FREE",
+                    "description": "2+2 gratis"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 207337,
+            "title": "Hak Rode kool met stukjes appel",
+            "brand": "Hak",
+            "salesUnitSize": "180 g",
+            "icons": [
+              "NUTRISCORE_B",
+              "AVAILABLE_IN_STORE"
+            ],
+            "availability": {
+              "isOrderable": true
+            },
+            "priceV2": {
+              "now": {
+                "amount": 2.09
+              },
+              "was": {
+                "amount": 2.09
+              },
+              "discount": {
+                "description": "2 + 2 gratis",
+                "promotionType": "NATIONAL",
+                "segmentType": "AH"
+              },
+              "promotionLabel": {
+                "tiers": [
+                  {
+                    "mechanism": "X_PLUS_Y_FREE",
+                    "description": "2+2 gratis"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 207532,
+            "title": "Hak Rode bieten",
+            "brand": "Hak",
+            "salesUnitSize": "705 g",
+            "icons": [
+              "NUTRISCORE_A",
+              "AVAILABLE_IN_STORE"
+            ],
+            "availability": {
+              "isOrderable": true
+            },
+            "priceV2": {
+              "now": {
+                "amount": 2.99
+              },
+              "was": {
+                "amount": 2.99
+              },
+              "discount": {
+                "description": "2 + 2 gratis",
+                "promotionType": "NATIONAL",
+                "segmentType": "AH"
+              },
+              "promotionLabel": {
+                "tiers": [
+                  {
+                    "mechanism": "X_PLUS_Y_FREE",
+                    "description": "2+2 gratis"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 213919,
+            "title": "Hak Spinazie",
+            "brand": "Hak",
+            "salesUnitSize": "330 g",
+            "icons": [
+              "NUTRISCORE_A",
+              "AVAILABLE_IN_STORE"
+            ],
+            "availability": {
+              "isOrderable": true
+            },
+            "priceV2": {
+              "now": {
+                "amount": 2.59
+              },
+              "was": {
+                "amount": 2.59
+              },
+              "discount": {
+                "description": "2 + 2 gratis",
+                "promotionType": "NATIONAL",
+                "segmentType": "AH"
+              },
+              "promotionLabel": {
+                "tiers": [
+                  {
+                    "mechanism": "X_PLUS_Y_FREE",
+                    "description": "2+2 gratis"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 202197,
+            "title": "Hak Witte bonen",
+            "brand": "Hak",
+            "salesUnitSize": "365 g",
+            "icons": [
+              "NUTRISCORE_A",
+              "AVAILABLE_IN_STORE"
+            ],
+            "availability": {
+              "isOrderable": true
+            },
+            "priceV2": {
+              "now": {
+                "amount": 2.19
+              },
+              "was": {
+                "amount": 2.19
+              },
+              "discount": {
+                "description": "2 + 2 gratis",
+                "promotionType": "NATIONAL",
+                "segmentType": "AH"
+              },
+              "promotionLabel": {
+                "tiers": [
+                  {
+                    "mechanism": "X_PLUS_Y_FREE",
+                    "description": "2+2 gratis"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 202207,
+            "title": "Hak Tuinboontjes",
+            "brand": "Hak",
+            "salesUnitSize": "355 g",
+            "icons": [
+              "NUTRISCORE_A",
+              "AVAILABLE_IN_STORE"
+            ],
+            "availability": {
+              "isOrderable": true
+            },
+            "priceV2": {
+              "now": {
+                "amount": 2.99
+              },
+              "was": {
+                "amount": 2.99
+              },
+              "discount": {
+                "description": "2 + 2 gratis",
+                "promotionType": "NATIONAL",
+                "segmentType": "AH"
+              },
+              "promotionLabel": {
+                "tiers": [
+                  {
+                    "mechanism": "X_PLUS_Y_FREE",
+                    "description": "2+2 gratis"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 202198,
+            "title": "Hak Kapucijners",
+            "brand": "Hak",
+            "salesUnitSize": "715 g",
+            "icons": [
+              "NUTRISCORE_A",
+              "AVAILABLE_IN_STORE"
+            ],
+            "availability": {
+              "isOrderable": true
+            },
+            "priceV2": {
+              "now": {
+                "amount": 3.15
+              },
+              "was": {
+                "amount": 3.15
+              },
+              "discount": {
+                "description": "2 + 2 gratis",
+                "promotionType": "NATIONAL",
+                "segmentType": "AH"
+              },
+              "promotionLabel": {
+                "tiers": [
+                  {
+                    "mechanism": "X_PLUS_Y_FREE",
+                    "description": "2+2 gratis"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 569516,
+            "title": "Hak Bruine bonen",
+            "brand": "Hak",
+            "salesUnitSize": "380 g",
+            "icons": [
+              "NUTRISCORE_A",
+              "AVAILABLE_IN_STORE"
+            ],
+            "availability": {
+              "isOrderable": true
+            },
+            "priceV2": {
+              "now": {
+                "amount": 1.49
+              },
+              "was": {
+                "amount": 1.49
+              },
+              "discount": {
+                "description": "2 + 2 gratis",
+                "promotionType": "NATIONAL",
+                "segmentType": "AH"
+              },
+              "promotionLabel": {
+                "tiers": [
+                  {
+                    "mechanism": "X_PLUS_Y_FREE",
+                    "description": "2+2 gratis"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 623976,
+            "title": "Hak Knijpfruit mango 0% 4-pack",
+            "brand": "Hak",
+            "salesUnitSize": "360 g",
+            "icons": [
+              "NUTRISCORE_A",
+              "VEGAN",
+              "AVAILABLE_IN_STORE"
+            ],
+            "availability": {
+              "isOrderable": true
+            },
+            "priceV2": {
+              "now": {
+                "amount": 3.69
+              },
+              "was": {
+                "amount": 3.69
+              },
+              "discount": {
+                "description": "2 + 2 gratis",
+                "promotionType": "NATIONAL",
+                "segmentType": "AH"
+              },
+              "promotionLabel": {
+                "tiers": [
+                  {
+                    "mechanism": "X_PLUS_Y_FREE",
+                    "description": "2+2 gratis"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 203283,
+            "title": "Hak Gesneden bonen",
+            "brand": "Hak",
+            "salesUnitSize": "340 g",
+            "icons": [
+              "NUTRISCORE_A",
+              "AVAILABLE_IN_STORE"
+            ],
+            "availability": {
+              "isOrderable": true
+            },
+            "priceV2": {
+              "now": {
+                "amount": 2.39
+              },
+              "was": {
+                "amount": 2.39
+              },
+              "discount": {
+                "description": "2 + 2 gratis",
+                "promotionType": "NATIONAL",
+                "segmentType": "AH"
+              },
+              "promotionLabel": {
+                "tiers": [
+                  {
+                    "mechanism": "X_PLUS_Y_FREE",
+                    "description": "2+2 gratis"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 202195,
+            "title": "Hak Kapucijners",
+            "brand": "Hak",
+            "salesUnitSize": "365 g",
+            "icons": [
+              "NUTRISCORE_A",
+              "AVAILABLE_IN_STORE"
+            ],
+            "availability": {
+              "isOrderable": true
+            },
+            "priceV2": {
+              "now": {
+                "amount": 2.09
+              },
+              "was": {
+                "amount": 2.09
+              },
+              "discount": {
+                "description": "2 + 2 gratis",
+                "promotionType": "NATIONAL",
+                "segmentType": "AH"
+              },
+              "promotionLabel": {
+                "tiers": [
+                  {
+                    "mechanism": "X_PLUS_Y_FREE",
+                    "description": "2+2 gratis"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 207336,
+            "title": "Hak Rode bieten",
+            "brand": "Hak",
+            "salesUnitSize": "195 g",
+            "icons": [
+              "NUTRISCORE_A",
+              "AVAILABLE_IN_STORE"
+            ],
+            "availability": {
+              "isOrderable": true
+            },
+            "priceV2": {
+              "now": {
+                "amount": 2.09
+              },
+              "was": {
+                "amount": 2.09
+              },
+              "discount": {
+                "description": "2 + 2 gratis",
+                "promotionType": "NATIONAL",
+                "segmentType": "AH"
+              },
+              "promotionLabel": {
+                "tiers": [
+                  {
+                    "mechanism": "X_PLUS_Y_FREE",
+                    "description": "2+2 gratis"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 203287,
+            "title": "Hak Bonenschotel voor chili con carne",
+            "brand": "Hak",
+            "salesUnitSize": "360 g",
+            "icons": [
+              "NUTRISCORE_A",
+              "AVAILABLE_IN_STORE"
+            ],
+            "availability": {
+              "isOrderable": true
+            },
+            "priceV2": {
+              "now": {
+                "amount": 2.99
+              },
+              "was": {
+                "amount": 2.99
+              },
+              "discount": {
+                "description": "2 + 2 gratis",
+                "promotionType": "NATIONAL",
+                "segmentType": "AH"
+              },
+              "promotionLabel": {
+                "tiers": [
+                  {
+                    "mechanism": "X_PLUS_Y_FREE",
+                    "description": "2+2 gratis"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 213920,
+            "title": "Hak Spinazie met room",
+            "brand": "Hak",
+            "salesUnitSize": "345 g",
+            "icons": [
+              "NUTRISCORE_A",
+              "AVAILABLE_IN_STORE"
+            ],
+            "availability": {
+              "isOrderable": true
+            },
+            "priceV2": {
+              "now": {
+                "amount": 2.99
+              },
+              "was": {
+                "amount": 2.99
+              },
+              "discount": {
+                "description": "2 + 2 gratis",
+                "promotionType": "NATIONAL",
+                "segmentType": "AH"
+              },
+              "promotionLabel": {
+                "tiers": [
+                  {
+                    "mechanism": "X_PLUS_Y_FREE",
+                    "description": "2+2 gratis"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 202199,
+            "title": "Hak Witte bonen",
+            "brand": "Hak",
+            "salesUnitSize": "720 g",
+            "icons": [
+              "NUTRISCORE_A",
+              "AVAILABLE_IN_STORE"
+            ],
+            "availability": {
+              "isOrderable": true
+            },
+            "priceV2": {
+              "now": {
+                "amount": 3.39
+              },
+              "was": {
+                "amount": 3.39
+              },
+              "discount": {
+                "description": "2 + 2 gratis",
+                "promotionType": "NATIONAL",
+                "segmentType": "AH"
+              },
+              "promotionLabel": {
+                "tiers": [
+                  {
+                    "mechanism": "X_PLUS_Y_FREE",
+                    "description": "2+2 gratis"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 624561,
+            "title": "Hak Knijpfruit aardbei 0% 4-pack",
+            "brand": "Hak",
+            "salesUnitSize": "360 g",
+            "icons": [
+              "NUTRISCORE_A",
+              "VEGAN",
+              "AVAILABLE_IN_STORE"
+            ],
+            "availability": {
+              "isOrderable": true
+            },
+            "priceV2": {
+              "now": {
+                "amount": 3.69
+              },
+              "was": {
+                "amount": 3.69
+              },
+              "discount": {
+                "description": "2 + 2 gratis",
+                "promotionType": "NATIONAL",
+                "segmentType": "AH"
+              },
+              "promotionLabel": {
+                "tiers": [
+                  {
+                    "mechanism": "X_PLUS_Y_FREE",
+                    "description": "2+2 gratis"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 624566,
+            "title": "Hak Appelmoesjes 0% value 8-pack",
+            "brand": "Hak",
+            "salesUnitSize": "800 g",
+            "icons": [
+              "NUTRISCORE_A",
+              "VEGAN",
+              "AVAILABLE_IN_STORE"
+            ],
+            "availability": {
+              "isOrderable": true
+            },
+            "priceV2": {
+              "now": {
+                "amount": 3.79
+              },
+              "was": {
+                "amount": 3.79
+              },
+              "discount": {
+                "description": "2 + 2 gratis",
+                "promotionType": "NATIONAL",
+                "segmentType": "AH"
+              },
+              "promotionLabel": {
+                "tiers": [
+                  {
+                    "mechanism": "X_PLUS_Y_FREE",
+                    "description": "2+2 gratis"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 435897,
+            "title": "Hak Kikkererwten",
+            "brand": "Hak",
+            "salesUnitSize": "360 g",
+            "icons": [
+              "NUTRISCORE_A",
+              "AVAILABLE_IN_STORE"
+            ],
+            "availability": {
+              "isOrderable": true
+            },
+            "priceV2": {
+              "now": {
+                "amount": 1.99
+              },
+              "was": {
+                "amount": 1.99
+              },
+              "discount": {
+                "description": "2 + 2 gratis",
+                "promotionType": "NATIONAL",
+                "segmentType": "AH"
+              },
+              "promotionLabel": {
+                "tiers": [
+                  {
+                    "mechanism": "X_PLUS_Y_FREE",
+                    "description": "2+2 gratis"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 435902,
+            "title": "Hak Appelmoes 0%",
+            "brand": "Hak",
+            "salesUnitSize": "190 g",
+            "icons": [
+              "NUTRISCORE_A",
+              "VEGETARIAN",
+              "AVAILABLE_IN_STORE"
+            ],
+            "availability": {
+              "isOrderable": true
+            },
+            "priceV2": {
+              "now": {
+                "amount": 1.99
+              },
+              "was": {
+                "amount": 1.99
+              },
+              "discount": {
+                "description": "2 + 2 gratis",
+                "promotionType": "NATIONAL",
+                "segmentType": "AH"
+              },
+              "promotionLabel": {
+                "tiers": [
+                  {
+                    "mechanism": "X_PLUS_Y_FREE",
+                    "description": "2+2 gratis"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 212138,
+            "title": "Hak Spruitjes",
+            "brand": "Hak",
+            "salesUnitSize": "680 g",
+            "icons": [
+              "NUTRISCORE_A",
+              "AVAILABLE_IN_STORE"
+            ],
+            "availability": {
+              "isOrderable": true
+            },
+            "priceV2": {
+              "now": {
+                "amount": 3.75
+              },
+              "was": {
+                "amount": 3.75
+              },
+              "discount": {
+                "description": "2 + 2 gratis",
+                "promotionType": "NATIONAL",
+                "segmentType": "AH"
+              },
+              "promotionLabel": {
+                "tiers": [
+                  {
+                    "mechanism": "X_PLUS_Y_FREE",
+                    "description": "2+2 gratis"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 233982,
+            "title": "Hak Rode bieten sticks",
+            "brand": "Hak",
+            "salesUnitSize": "355 g",
+            "icons": [
+              "NUTRISCORE_A",
+              "AVAILABLE_IN_STORE"
+            ],
+            "availability": {
+              "isOrderable": true
+            },
+            "priceV2": {
+              "now": {
+                "amount": 2.59
+              },
+              "was": {
+                "amount": 2.59
+              },
+              "discount": {
+                "description": "2 + 2 gratis",
+                "promotionType": "NATIONAL",
+                "segmentType": "AH"
+              },
+              "promotionLabel": {
+                "tiers": [
+                  {
+                    "mechanism": "X_PLUS_Y_FREE",
+                    "description": "2+2 gratis"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 624560,
+            "title": "Hak Knijpfruit banaan 4-pack",
+            "brand": "Hak",
+            "salesUnitSize": "360 g",
+            "icons": [
+              "NUTRISCORE_A",
+              "VEGAN",
+              "AVAILABLE_IN_STORE"
+            ],
+            "availability": {
+              "isOrderable": true
+            },
+            "priceV2": {
+              "now": {
+                "amount": 3.69
+              },
+              "was": {
+                "amount": 3.69
+              },
+              "discount": {
+                "description": "2 + 2 gratis",
+                "promotionType": "NATIONAL",
+                "segmentType": "AH"
+              },
+              "promotionLabel": {
+                "tiers": [
+                  {
+                    "mechanism": "X_PLUS_Y_FREE",
+                    "description": "2+2 gratis"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 624567,
+            "title": "Hak Appelmoesjes 0% 4-pack",
+            "brand": "Hak",
+            "salesUnitSize": "400 g",
+            "icons": [
+              "NUTRISCORE_A",
+              "VEGAN",
+              "AVAILABLE_IN_STORE"
+            ],
+            "availability": {
+              "isOrderable": true
+            },
+            "priceV2": {
+              "now": {
+                "amount": 2.39
+              },
+              "was": {
+                "amount": 2.39
+              },
+              "discount": {
+                "description": "2 + 2 gratis",
+                "promotionType": "NATIONAL",
+                "segmentType": "AH"
+              },
+              "promotionLabel": {
+                "tiers": [
+                  {
+                    "mechanism": "X_PLUS_Y_FREE",
+                    "description": "2+2 gratis"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 435898,
+            "title": "Hak Kidneybonen",
+            "brand": "Hak",
+            "salesUnitSize": "365 g",
+            "icons": [
+              "NUTRISCORE_A",
+              "AVAILABLE_IN_STORE"
+            ],
+            "availability": {
+              "isOrderable": true
+            },
+            "priceV2": {
+              "now": {
+                "amount": 2.29
+              },
+              "was": {
+                "amount": 2.29
+              },
+              "discount": {
+                "description": "2 + 2 gratis",
+                "promotionType": "NATIONAL",
+                "segmentType": "AH"
+              },
+              "promotionLabel": {
+                "tiers": [
+                  {
+                    "mechanism": "X_PLUS_Y_FREE",
+                    "description": "2+2 gratis"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 628500,
+            "title": "Hak Edamame in pak",
+            "brand": "Hak",
+            "salesUnitSize": "190 g",
+            "icons": [
+              "NUTRISCORE_A",
+              "NEW",
+              "AVAILABLE_IN_STORE"
+            ],
+            "availability": {
+              "isOrderable": true
+            },
+            "priceV2": {
+              "now": {
+                "amount": 1.59
+              },
+              "was": {
+                "amount": 1.59
+              },
+              "discount": {
+                "description": "2 + 2 gratis",
+                "promotionType": "NATIONAL",
+                "segmentType": "AH"
+              },
+              "promotionLabel": {
+                "tiers": [
+                  {
+                    "mechanism": "X_PLUS_Y_FREE",
+                    "description": "2+2 gratis"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 207527,
+            "title": "Hak Rode bieten met ui",
+            "brand": "Hak",
+            "salesUnitSize": "355 g",
+            "icons": [
+              "NUTRISCORE_A",
+              "AVAILABLE_IN_STORE"
+            ],
+            "availability": {
+              "isOrderable": true
+            },
+            "priceV2": {
+              "now": {
+                "amount": 2.59
+              },
+              "was": {
+                "amount": 2.59
+              },
+              "discount": {
+                "description": "2 + 2 gratis",
+                "promotionType": "NATIONAL",
+                "segmentType": "AH"
+              },
+              "promotionLabel": {
+                "tiers": [
+                  {
+                    "mechanism": "X_PLUS_Y_FREE",
+                    "description": "2+2 gratis"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 624568,
+            "title": "Hak Appelmoes vezelrijk",
+            "brand": "Hak",
+            "salesUnitSize": "360 g",
+            "icons": [
+              "NUTRISCORE_A",
+              "VEGAN",
+              "AVAILABLE_IN_STORE"
+            ],
+            "availability": {
+              "isOrderable": true
+            },
+            "priceV2": {
+              "now": {
+                "amount": 2.49
+              },
+              "was": {
+                "amount": 2.49
+              },
+              "discount": {
+                "description": "2 + 2 gratis",
+                "promotionType": "NATIONAL",
+                "segmentType": "AH"
+              },
+              "promotionLabel": {
+                "tiers": [
+                  {
+                    "mechanism": "X_PLUS_Y_FREE",
+                    "description": "2+2 gratis"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "data": {
+    "recipeSummaries": [
+      {
+        "id": 1303275,
+        "title": "Rodebietenravioli met citroen-roomsaus",
+        "time": {
+          "cook": 40,
+          "oven": null,
+          "wait": 30
+        },
+        "rating": {
+          "average": 5
+        }
+      },
+      {
+        "id": 1302917,
+        "title": "Panlasagne met zalm en broccoli",
+        "time": {
+          "cook": 30,
+          "oven": null,
+          "wait": null
+        },
+        "rating": {
+          "average": 3
+        }
+      }
+    ]
+  }
+}

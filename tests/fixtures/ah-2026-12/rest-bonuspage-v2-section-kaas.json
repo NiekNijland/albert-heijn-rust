@@ -1,0 +1,626 @@
+{
+  "sectionType": "AH",
+  "sectionDescription": "Kaas",
+  "bonusGroupOrProducts": [
+    {
+      "product": {
+        "webshopId": 478229,
+        "hqId": 731959,
+        "title": "Eru naturel 200 gram",
+        "brand": "Eru",
+        "isSample": false,
+        "unitPriceDescription": "normale prijs per kg €14.45",
+        "images": [
+          {
+            "width": 800,
+            "height": 800,
+            "url": "https://static.ah.nl/dam/product/AHI_4354523130313830323038?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+          },
+          {
+            "width": 400,
+            "height": 400,
+            "url": "https://static.ah.nl/dam/product/AHI_4354523130313830323038?revLabel=1&rendition=400x400_WEBP&fileType=binary"
+          },
+          {
+            "width": 200,
+            "height": 200,
+            "url": "https://static.ah.nl/dam/product/AHI_4354523130313830323038?revLabel=1&rendition=200x200_WEBP&fileType=binary"
+          },
+          {
+            "width": 48,
+            "height": 48,
+            "url": "https://static.ah.nl/dam/product/AHI_4354523130313830323038?revLabel=1&rendition=48x48_GIF&fileType=binary"
+          },
+          {
+            "width": 80,
+            "height": 80,
+            "url": "https://static.ah.nl/dam/product/AHI_4354523130313830323038?revLabel=1&rendition=80x80_JPG&fileType=binary"
+          }
+        ],
+        "segmentId": "832486",
+        "bonusSegmentId": 832486,
+        "offerId": 213930,
+        "offerStartDate": "2026-12-07",
+        "bonusSegmentDescription": "Eru naturel 200 gram",
+        "extraDescriptions": [],
+        "discountType": "AH",
+        "promotionType": "NATIONAL",
+        "segmentType": "AH",
+        "isInfiniteBonus": false,
+        "bonusMechanism": "VOOR 1.89",
+        "labelType": "SPOTLIGHT",
+        "discountLabels": [
+          {
+            "code": "DISCOUNT_FIXED_PRICE",
+            "defaultDescription": "voor 1.89",
+            "price": 1.89
+          }
+        ],
+        "bonusStartDate": "2026-12-07",
+        "bonusEndDate": "2026-12-13",
+        "bonusPeriodDescription": "",
+        "priceBeforeBonus": 2.89,
+        "hasListPrice": false,
+        "currentPrice": 1.89,
+        "isBonusPrice": true,
+        "isStapelBonus": false,
+        "isBonus": true,
+        "shopType": "AH",
+        "orderAvailabilityStatus": "IN_ASSORTMENT",
+        "availableOnline": true,
+        "isOrderable": true,
+        "mainCategory": "Kaas",
+        "subCategory": "Smeerkaas",
+        "subCategoryId": 1923,
+        "propertyIcons": [],
+        "properties": {
+          "sp_exclude_intolerance_geen_lactose": [
+            "Geen lactose"
+          ],
+          "sp_include_intolerance_geen_kreeftachtigen": [
+            "Geen kreeftachtigen (schaaldieren)"
+          ],
+          "sp_include_intolerance_geen_soja": [
+            "Geen soja"
+          ],
+          "da_sugar_added_or_no_sugar_added": [
+            "Geen toegevoegde suikers"
+          ],
+          "sp_include_intolerance_geen_vis": [
+            "Geen vis"
+          ],
+          "sp_include_dieet_laag_suiker": [
+            "Laag suiker"
+          ],
+          "da_taste": [
+            "Naturel"
+          ],
+          "sp_include_intolerance_geen_lupine": [
+            "Geen lupine"
+          ],
+          "promotionRestriction": [
+            "NORM"
+          ],
+          "da_maturity": [
+            "nvt"
+          ],
+          "sp_include_intolerance_geen_pindas": [
+            "Geen pinda's"
+          ],
+          "sp_exclude_intolerance_geen_melk": [
+            "Geen melk"
+          ],
+          "sp_exclude_dieet_laag_vet": [
+            "Laag vet"
+          ],
+          "sp_include_intolerance_geen_mosterd": [
+            "Geen mosterd"
+          ],
+          "da_available_in_store": [
+            "true"
+          ],
+          "nutriscore": [
+            "D"
+          ],
+          "sp_include_intolerance_geen_sulfiet": [
+            "Geen sulfiet"
+          ],
+          "da_salted_or_not_salted": [
+            "Gezouten"
+          ],
+          "productType": [
+            "NOR"
+          ],
+          "da_excluded_assortment": [
+            "false"
+          ],
+          "sp_include_intolerance_geen_sesam": [
+            "Geen sesam"
+          ],
+          "weightArticle": [
+            "false"
+          ],
+          "da_fat_content": [
+            "48+"
+          ],
+          "sp_exclude_dieet_laag_zout": [
+            "Laag zout"
+          ],
+          "da_free_of_sugar": [
+            "Nee"
+          ],
+          "privateLabel": [
+            "false"
+          ],
+          "da_store_department": [
+            "Houdbaar"
+          ],
+          "da_grape": [],
+          "ageCheck": [
+            "false"
+          ],
+          "sp_exclude_dieet_veganistisch": [
+            "Veganistisch"
+          ],
+          "sp_include_intolerance_geen_schelpdieren": [
+            "Geen schelpdieren (schaaldieren)"
+          ],
+          "pricePer100Grams": [
+            "false"
+          ],
+          "sp_include_intolerance_geen_eieren": [
+            "Geen eieren"
+          ],
+          "sp_include_intolerance_geen_noten": [
+            "Geen noten"
+          ],
+          "multipleImages": [
+            "true"
+          ],
+          "sp_exclude_dieet_vegetarisch": [
+            "Vegetarisch"
+          ],
+          "sp_include_intolerance_geen_selderij": [
+            "Geen selderij"
+          ],
+          "da_cutting_method": [
+            "Smeerbaar"
+          ],
+          "sp_include_intolerance_geen_gluten": [
+            "Geen gluten"
+          ]
+        },
+        "isPreviouslyBought": false,
+        "nix18": false,
+        "descriptionHighlights": "<p>ERU Goudkuipje is een roomzachte smeerkaas, gemaakt van goudse kazen. ERU Goudkuipje is lekker op de boterham, maar ook heerlijk op een cracker met plakjes komkommer.</p><p><ul><li>Roomzachte smeerbare kaas||Gemaakt van goudse kazen||Lekker op boterham, cracker of op een toastje</li></ul></p>",
+        "descriptionFull": "<p>  Generaties zijn ermee opgegroeid en ERU Goudkuipje is nog steeds een van de populairste soorten smeerbaar broodbeleg voor jong en oud. </p>"
+      }
+    },
+    {
+      "bonusGroup": {
+        "id": "821755",
+        "offerId": 205561,
+        "offerStartDate": "2026-12-07",
+        "segmentId": 821755,
+        "segmentDescription": "Alle Philadelphia 145-200 gram",
+        "bonusStartDate": "2026-12-07",
+        "bonusEndDate": "2026-12-13",
+        "validityPeriod": {
+          "start": "2026-12-07",
+          "end": "2026-12-13",
+          "description": "",
+          "code": "NO_LABEL"
+        },
+        "bonusType": "AH",
+        "promotionType": "NATIONAL",
+        "segmentType": "AH",
+        "discountDescription": "2 VOOR 3.79",
+        "images": [
+          {
+            "width": 800,
+            "height": 800,
+            "url": "https://static.ah.nl/dam/product/AHI_59565443356b4d62547a43506a7732654b67766c5551?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+          },
+          {
+            "width": 400,
+            "height": 400,
+            "url": "https://static.ah.nl/dam/product/AHI_59565443356b4d62547a43506a7732654b67766c5551?revLabel=1&rendition=400x400_WEBP&fileType=binary"
+          },
+          {
+            "width": 200,
+            "height": 200,
+            "url": "https://static.ah.nl/dam/product/AHI_59565443356b4d62547a43506a7732654b67766c5551?revLabel=1&rendition=200x200_WEBP&fileType=binary"
+          },
+          {
+            "width": 48,
+            "height": 48,
+            "url": "https://static.ah.nl/dam/product/AHI_59565443356b4d62547a43506a7732654b67766c5551?revLabel=1&rendition=48x48_GIF&fileType=binary"
+          },
+          {
+            "width": 80,
+            "height": 80,
+            "url": "https://static.ah.nl/dam/product/AHI_59565443356b4d62547a43506a7732654b67766c5551?revLabel=1&rendition=80x80_JPG&fileType=binary"
+          }
+        ],
+        "category": "Kaas",
+        "future": false,
+        "products": [],
+        "shopType": "AH",
+        "bonusPeriodDescription": "",
+        "exampleHasListPrice": false,
+        "isStapelBonus": false,
+        "extraDescriptions": [],
+        "discountLabels": [
+          {
+            "code": "DISCOUNT_X_FOR_Y",
+            "defaultDescription": "2 voor 3.79",
+            "count": 2,
+            "price": 3.79
+          }
+        ],
+        "storeOnlyPromotion": false
+      }
+    },
+    {
+      "bonusGroup": {
+        "id": "821187",
+        "offerId": 205048,
+        "offerStartDate": "2026-12-07",
+        "segmentId": 821187,
+        "segmentDescription": "Alle Milner 150 gram",
+        "bonusStartDate": "2026-12-07",
+        "bonusEndDate": "2026-12-13",
+        "validityPeriod": {
+          "start": "2026-12-07",
+          "end": "2026-12-13",
+          "description": "",
+          "code": "NO_LABEL"
+        },
+        "bonusType": "AH",
+        "promotionType": "NATIONAL",
+        "segmentType": "AH",
+        "discountDescription": "2 VOOR 3.99",
+        "images": [
+          {
+            "width": 800,
+            "height": 800,
+            "url": "https://static.ah.nl/dam/product/AHI_625462326f7945485175474e5738745f6e745a6d7051?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+          },
+          {
+            "width": 400,
+            "height": 400,
+            "url": "https://static.ah.nl/dam/product/AHI_625462326f7945485175474e5738745f6e745a6d7051?revLabel=1&rendition=400x400_WEBP&fileType=binary"
+          },
+          {
+            "width": 200,
+            "height": 200,
+            "url": "https://static.ah.nl/dam/product/AHI_625462326f7945485175474e5738745f6e745a6d7051?revLabel=1&rendition=200x200_WEBP&fileType=binary"
+          },
+          {
+            "width": 48,
+            "height": 48,
+            "url": "https://static.ah.nl/dam/product/AHI_625462326f7945485175474e5738745f6e745a6d7051?revLabel=1&rendition=48x48_GIF&fileType=binary"
+          },
+          {
+            "width": 80,
+            "height": 80,
+            "url": "https://static.ah.nl/dam/product/AHI_625462326f7945485175474e5738745f6e745a6d7051?revLabel=1&rendition=80x80_JPG&fileType=binary"
+          }
+        ],
+        "category": "Kaas",
+        "future": false,
+        "products": [],
+        "shopType": "AH",
+        "bonusPeriodDescription": "",
+        "exampleHasListPrice": false,
+        "isStapelBonus": false,
+        "extraDescriptions": [],
+        "discountLabels": [
+          {
+            "code": "DISCOUNT_X_FOR_Y",
+            "defaultDescription": "2 voor 3.99",
+            "count": 2,
+            "price": 3.99
+          }
+        ],
+        "storeOnlyPromotion": false
+      }
+    },
+    {
+      "bonusGroup": {
+        "id": "821223",
+        "offerId": 205084,
+        "offerStartDate": "2026-12-07",
+        "segmentId": 821223,
+        "segmentDescription": "Alle Beemster in plakken van de versafdeling",
+        "bonusStartDate": "2026-12-07",
+        "bonusEndDate": "2026-12-13",
+        "validityPeriod": {
+          "start": "2026-12-07",
+          "end": "2026-12-13",
+          "description": "",
+          "code": "NO_LABEL"
+        },
+        "bonusType": "AH",
+        "promotionType": "NATIONAL",
+        "segmentType": "AH",
+        "discountDescription": "25% KORTING",
+        "images": [
+          {
+            "width": 800,
+            "height": 800,
+            "url": "https://static.ah.nl/dam/product/AHI_4354523130313838363131?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+          },
+          {
+            "width": 400,
+            "height": 400,
+            "url": "https://static.ah.nl/dam/product/AHI_4354523130313838363131?revLabel=1&rendition=400x400_WEBP&fileType=binary"
+          },
+          {
+            "width": 200,
+            "height": 200,
+            "url": "https://static.ah.nl/dam/product/AHI_4354523130313838363131?revLabel=1&rendition=200x200_WEBP&fileType=binary"
+          },
+          {
+            "width": 48,
+            "height": 48,
+            "url": "https://static.ah.nl/dam/product/AHI_4354523130313838363131?revLabel=1&rendition=48x48_GIF&fileType=binary"
+          },
+          {
+            "width": 80,
+            "height": 80,
+            "url": "https://static.ah.nl/dam/product/AHI_4354523130313838363131?revLabel=1&rendition=80x80_JPG&fileType=binary"
+          }
+        ],
+        "category": "Kaas",
+        "future": false,
+        "products": [],
+        "shopType": "AH",
+        "bonusPeriodDescription": "",
+        "exampleHasListPrice": false,
+        "isStapelBonus": false,
+        "extraDescriptions": [],
+        "discountLabels": [
+          {
+            "code": "DISCOUNT_PERCENTAGE",
+            "defaultDescription": "25% korting",
+            "percentage": 25,
+            "precisePercentage": 25
+          }
+        ],
+        "storeOnlyPromotion": false
+      }
+    },
+    {
+      "bonusGroup": {
+        "id": "821176",
+        "offerId": 205037,
+        "offerStartDate": "2026-12-07",
+        "segmentId": 821176,
+        "segmentDescription": "Alle AH Kaas van de boerderij",
+        "bonusStartDate": "2026-12-07",
+        "bonusEndDate": "2026-12-13",
+        "validityPeriod": {
+          "start": "2026-12-07",
+          "end": "2026-12-13",
+          "description": "",
+          "code": "NO_LABEL"
+        },
+        "bonusType": "AH",
+        "promotionType": "NATIONAL",
+        "segmentType": "AH",
+        "discountDescription": "25% KORTING",
+        "images": [
+          {
+            "width": 800,
+            "height": 800,
+            "url": "https://static.ah.nl/dam/product/AHI_43545239383237313435?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+          },
+          {
+            "width": 400,
+            "height": 400,
+            "url": "https://static.ah.nl/dam/product/AHI_43545239383237313435?revLabel=1&rendition=400x400_WEBP&fileType=binary"
+          },
+          {
+            "width": 200,
+            "height": 200,
+            "url": "https://static.ah.nl/dam/product/AHI_43545239383237313435?revLabel=1&rendition=200x200_WEBP&fileType=binary"
+          },
+          {
+            "width": 48,
+            "height": 48,
+            "url": "https://static.ah.nl/dam/product/AHI_43545239383237313435?revLabel=1&rendition=48x48_GIF&fileType=binary"
+          },
+          {
+            "width": 80,
+            "height": 80,
+            "url": "https://static.ah.nl/dam/product/AHI_43545239383237313435?revLabel=1&rendition=80x80_JPG&fileType=binary"
+          }
+        ],
+        "category": "Kaas",
+        "future": false,
+        "products": [],
+        "shopType": "AH",
+        "bonusPeriodDescription": "",
+        "exampleHasListPrice": false,
+        "isStapelBonus": false,
+        "extraDescriptions": [],
+        "discountLabels": [
+          {
+            "code": "DISCOUNT_PERCENTAGE",
+            "defaultDescription": "25% korting",
+            "percentage": 25,
+            "precisePercentage": 25
+          }
+        ],
+        "storeOnlyPromotion": false
+      }
+    },
+    {
+      "bonusGroup": {
+        "id": "821140",
+        "offerId": 205001,
+        "offerStartDate": "2026-12-07",
+        "segmentId": 821140,
+        "segmentDescription": "AH Specialiteitenrasp",
+        "bonusStartDate": "2026-12-07",
+        "bonusEndDate": "2026-12-13",
+        "validityPeriod": {
+          "start": "2026-12-07",
+          "end": "2026-12-13",
+          "description": "",
+          "code": "NO_LABEL"
+        },
+        "bonusType": "AH",
+        "promotionType": "NATIONAL",
+        "segmentType": "AH",
+        "discountDescription": "2 VOOR 5.00",
+        "images": [
+          {
+            "width": 200,
+            "height": 200,
+            "url": "https://static.ah.nl/mam/bonus/COMBIBEELD_205001_AH_NL_WK50_AH_SPECIALITEITENRASP?rendition=200px&fileType=binary&version=g0rUJT07BxCWgbmSCiX9lFHSKDSOGkrK384OR8oP1Uc"
+          },
+          {
+            "width": 708,
+            "height": 708,
+            "url": "https://static.ah.nl/mam/bonus/COMBIBEELD_205001_AH_NL_WK50_AH_SPECIALITEITENRASP?rendition=708px&fileType=binary&version=g0rUJT07BxCWgbmSCiX9lFHSKDSOGkrK384OR8oP1Uc"
+          }
+        ],
+        "category": "Kaas",
+        "future": false,
+        "products": [],
+        "shopType": "AH",
+        "bonusPeriodDescription": "",
+        "exampleHasListPrice": false,
+        "isStapelBonus": false,
+        "extraDescriptions": [],
+        "discountLabels": [
+          {
+            "code": "DISCOUNT_X_FOR_Y",
+            "defaultDescription": "2 voor 5.00",
+            "count": 2,
+            "price": 5.0
+          }
+        ],
+        "storeOnlyPromotion": false
+      }
+    },
+    {
+      "bonusGroup": {
+        "id": "821199",
+        "offerId": 205060,
+        "offerStartDate": "2026-12-07",
+        "segmentId": 821199,
+        "segmentDescription": "Alle AH Borrelkaasjes van de versafdeling",
+        "bonusStartDate": "2026-12-07",
+        "bonusEndDate": "2026-12-13",
+        "validityPeriod": {
+          "start": "2026-12-07",
+          "end": "2026-12-13",
+          "description": "",
+          "code": "NO_LABEL"
+        },
+        "bonusType": "AH",
+        "promotionType": "NATIONAL",
+        "segmentType": "AH",
+        "discountDescription": "3 VOOR 6.00",
+        "images": [
+          {
+            "width": 200,
+            "height": 200,
+            "url": "https://static.ah.nl/mam/bonus/COMBIBEELD_205060_AH_NL_WK50_ALLE_AH_BORRELKAASJES_VAN_DE_VERSAFDELING?rendition=200px&fileType=binary&version=f29Yk7oXHVeYjsUJsW7UaF5FSofvhOFIksoF2JxnY2M"
+          },
+          {
+            "width": 708,
+            "height": 708,
+            "url": "https://static.ah.nl/mam/bonus/COMBIBEELD_205060_AH_NL_WK50_ALLE_AH_BORRELKAASJES_VAN_DE_VERSAFDELING?rendition=708px&fileType=binary&version=f29Yk7oXHVeYjsUJsW7UaF5FSofvhOFIksoF2JxnY2M"
+          }
+        ],
+        "category": "Kaas",
+        "future": false,
+        "products": [],
+        "shopType": "AH",
+        "bonusPeriodDescription": "",
+        "exampleHasListPrice": false,
+        "isStapelBonus": false,
+        "extraDescriptions": [],
+        "discountLabels": [
+          {
+            "code": "DISCOUNT_X_FOR_Y",
+            "defaultDescription": "3 voor 6.00",
+            "count": 3,
+            "price": 6.0
+          }
+        ],
+        "storeOnlyPromotion": false
+      }
+    },
+    {
+      "bonusGroup": {
+        "id": "821205",
+        "offerId": 205066,
+        "offerStartDate": "2026-12-07",
+        "segmentId": 821205,
+        "segmentDescription": "AH Goudse plakken",
+        "bonusStartDate": "2026-12-07",
+        "bonusEndDate": "2026-12-13",
+        "validityPeriod": {
+          "start": "2026-12-07",
+          "end": "2026-12-13",
+          "description": "",
+          "code": "NO_LABEL"
+        },
+        "bonusType": "AH",
+        "promotionType": "NATIONAL",
+        "segmentType": "AH",
+        "discountDescription": "2 VOOR 5.50",
+        "images": [
+          {
+            "width": 800,
+            "height": 800,
+            "url": "https://static.ah.nl/dam/product/AHI_4e67324f6774535a544e3251364e514a7a6c76767551?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+          },
+          {
+            "width": 400,
+            "height": 400,
+            "url": "https://static.ah.nl/dam/product/AHI_4e67324f6774535a544e3251364e514a7a6c76767551?revLabel=1&rendition=400x400_WEBP&fileType=binary"
+          },
+          {
+            "width": 200,
+            "height": 200,
+            "url": "https://static.ah.nl/dam/product/AHI_4e67324f6774535a544e3251364e514a7a6c76767551?revLabel=1&rendition=200x200_WEBP&fileType=binary"
+          },
+          {
+            "width": 48,
+            "height": 48,
+            "url": "https://static.ah.nl/dam/product/AHI_4e67324f6774535a544e3251364e514a7a6c76767551?revLabel=1&rendition=48x48_GIF&fileType=binary"
+          },
+          {
+            "width": 80,
+            "height": 80,
+            "url": "https://static.ah.nl/dam/product/AHI_4e67324f6774535a544e3251364e514a7a6c76767551?revLabel=1&rendition=80x80_JPG&fileType=binary"
+          }
+        ],
+        "category": "Kaas",
+        "future": false,
+        "products": [],
+        "shopType": "AH",
+        "bonusPeriodDescription": "",
+        "exampleHasListPrice": false,
+        "isStapelBonus": false,
+        "extraDescriptions": [],
+        "discountLabels": [
+          {
+            "code": "DISCOUNT_X_FOR_Y",
+            "defaultDescription": "2 voor 5.50",
+            "count": 2,
+            "price": 5.5
+          }
+        ],
+        "storeOnlyPromotion": false
+      }
+    }
+  ],
+  "sectionImage": []
+}

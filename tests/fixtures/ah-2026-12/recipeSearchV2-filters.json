@@ -1,0 +1,2649 @@
+{
+  "data": {
+    "recipeSearchV2": {
+      "page": {
+        "total": 2399,
+        "hasNextPage": true
+      },
+      "correctedSearchTerm": null,
+      "filters": [
+        {
+          "label": "veel gebruikt",
+          "name": "veel-gebruikt",
+          "filters": [
+            {
+              "name": "makkelijk",
+              "label": "makkelijk",
+              "group": "veel-gebruikt",
+              "count": 2225,
+              "selected": false
+            },
+            {
+              "name": "hoofdgerecht",
+              "label": "hoofdgerecht",
+              "group": "veel-gebruikt",
+              "count": 2217,
+              "selected": false
+            },
+            {
+              "name": "snel",
+              "label": "snel",
+              "group": "veel-gebruikt",
+              "count": 473,
+              "selected": false
+            },
+            {
+              "name": "vegetarisch",
+              "label": "vegetarisch",
+              "group": "veel-gebruikt",
+              "count": 464,
+              "selected": false
+            },
+            {
+              "name": "budget",
+              "label": "budget",
+              "group": "veel-gebruikt",
+              "count": 208,
+              "selected": false
+            },
+            {
+              "name": "gezond",
+              "label": "gezond",
+              "group": "veel-gebruikt",
+              "count": 105,
+              "selected": false
+            },
+            {
+              "name": "slank",
+              "label": "slank",
+              "group": "veel-gebruikt",
+              "count": 43,
+              "selected": false
+            },
+            {
+              "name": "nu-in-het-magazine",
+              "label": "nu in het magazine",
+              "group": "veel-gebruikt",
+              "count": 1,
+              "selected": false
+            }
+          ]
+        },
+        {
+          "label": "menugang",
+          "name": "menugang",
+          "filters": [
+            {
+              "name": "hoofdgerecht",
+              "label": "hoofdgerecht",
+              "group": "menugang",
+              "count": 2217,
+              "selected": false
+            },
+            {
+              "name": "voorgerecht",
+              "label": "voorgerecht",
+              "group": "menugang",
+              "count": 66,
+              "selected": false
+            },
+            {
+              "name": "bijgerecht",
+              "label": "bijgerecht",
+              "group": "menugang",
+              "count": 55,
+              "selected": false
+            },
+            {
+              "name": "lunch",
+              "label": "lunch",
+              "group": "menugang",
+              "count": 17,
+              "selected": false
+            },
+            {
+              "name": "borrelhapje",
+              "label": "borrelhapje",
+              "group": "menugang",
+              "count": 9,
+              "selected": false
+            },
+            {
+              "name": "kindergerecht",
+              "label": "kindergerecht",
+              "group": "menugang",
+              "count": 7,
+              "selected": false
+            },
+            {
+              "name": "brunch",
+              "label": "brunch",
+              "group": "menugang",
+              "count": 2,
+              "selected": false
+            },
+            {
+              "name": "nagerecht",
+              "label": "nagerecht",
+              "group": "menugang",
+              "count": 1,
+              "selected": false
+            },
+            {
+              "name": "ontbijt",
+              "label": "ontbijt",
+              "group": "menugang",
+              "count": 1,
+              "selected": false
+            },
+            {
+              "name": "tussendoortje",
+              "label": "tussendoortje",
+              "group": "menugang",
+              "count": 1,
+              "selected": false
+            }
+          ]
+        },
+        {
+          "label": "soort gerecht",
+          "name": "soort-gerecht",
+          "filters": [
+            {
+              "name": "pasta",
+              "label": "pasta",
+              "group": "soort-gerecht",
+              "count": 2104,
+              "selected": false
+            },
+            {
+              "name": "salade",
+              "label": "salade",
+              "group": "soort-gerecht",
+              "count": 86,
+              "selected": false
+            },
+            {
+              "name": "soep",
+              "label": "soep",
+              "group": "soort-gerecht",
+              "count": 30,
+              "selected": false
+            },
+            {
+              "name": "rijst",
+              "label": "rijst",
+              "group": "soort-gerecht",
+              "count": 14,
+              "selected": false
+            },
+            {
+              "name": "quiche",
+              "label": "quiche",
+              "group": "soort-gerecht",
+              "count": 10,
+              "selected": false
+            },
+            {
+              "name": "brood-sandwiches",
+              "label": "brood/sandwiches",
+              "group": "soort-gerecht",
+              "count": 6,
+              "selected": false
+            },
+            {
+              "name": "curry",
+              "label": "curry",
+              "group": "soort-gerecht",
+              "count": 5,
+              "selected": false
+            },
+            {
+              "name": "saus-dressing",
+              "label": "saus/dressing",
+              "group": "soort-gerecht",
+              "count": 3,
+              "selected": false
+            },
+            {
+              "name": "stamppot",
+              "label": "stamppot",
+              "group": "soort-gerecht",
+              "count": 3,
+              "selected": false
+            },
+            {
+              "name": "couscous",
+              "label": "couscous",
+              "group": "soort-gerecht",
+              "count": 2,
+              "selected": false
+            }
+          ]
+        },
+        {
+          "label": "recepten met",
+          "name": "recepten-met",
+          "filters": [
+            {
+              "name": "vlees",
+              "label": "vlees",
+              "group": "recepten-met",
+              "count": 700,
+              "selected": false
+            },
+            {
+              "name": "vis",
+              "label": "vis",
+              "group": "recepten-met",
+              "count": 475,
+              "selected": false
+            },
+            {
+              "name": "gevogelte",
+              "label": "gevogelte",
+              "group": "recepten-met",
+              "count": 229,
+              "selected": false
+            },
+            {
+              "name": "vleesvervanger",
+              "label": "vleesvervanger",
+              "group": "recepten-met",
+              "count": 58,
+              "selected": false
+            },
+            {
+              "name": "schaal-schelpdieren",
+              "label": "schaal-/schelpdieren",
+              "group": "recepten-met",
+              "count": 47,
+              "selected": false
+            }
+          ]
+        },
+        {
+          "label": "speciale wensen",
+          "name": "speciale-wensen",
+          "filters": [
+            {
+              "name": "zonder-vlees-vis",
+              "label": "zonder vlees/vis",
+              "group": "speciale-wensen",
+              "count": 788,
+              "selected": false
+            },
+            {
+              "name": "vegetarisch",
+              "label": "vegetarisch",
+              "group": "speciale-wensen",
+              "count": 464,
+              "selected": false
+            },
+            {
+              "name": "lactosevrij",
+              "label": "lactosevrij",
+              "group": "speciale-wensen",
+              "count": 212,
+              "selected": false
+            },
+            {
+              "name": "gezond",
+              "label": "gezond",
+              "group": "speciale-wensen",
+              "count": 105,
+              "selected": false
+            },
+            {
+              "name": "zonder-vlees",
+              "label": "zonder vlees",
+              "group": "speciale-wensen",
+              "count": 87,
+              "selected": false
+            },
+            {
+              "name": "veganistisch",
+              "label": "veganistisch",
+              "group": "speciale-wensen",
+              "count": 59,
+              "selected": false
+            },
+            {
+              "name": "glutenvrij",
+              "label": "glutenvrij",
+              "group": "speciale-wensen",
+              "count": 50,
+              "selected": false
+            },
+            {
+              "name": "eiwitrijk",
+              "label": "eiwitrijk",
+              "group": "speciale-wensen",
+              "count": 10,
+              "selected": false
+            },
+            {
+              "name": "keto",
+              "label": "keto",
+              "group": "speciale-wensen",
+              "count": 1,
+              "selected": false
+            }
+          ]
+        },
+        {
+          "label": "momenten",
+          "name": "momenten",
+          "filters": [
+            {
+              "name": "wat-eten-we-vandaag",
+              "label": "wat eten we vandaag",
+              "group": "momenten",
+              "count": 1045,
+              "selected": false
+            },
+            {
+              "name": "camping",
+              "label": "camping",
+              "group": "momenten",
+              "count": 59,
+              "selected": false
+            },
+            {
+              "name": "kerst",
+              "label": "kerst",
+              "group": "momenten",
+              "count": 58,
+              "selected": false
+            },
+            {
+              "name": "barbecue",
+              "label": "barbecue",
+              "group": "momenten",
+              "count": 31,
+              "selected": false
+            },
+            {
+              "name": "picknick",
+              "label": "picknick",
+              "group": "momenten",
+              "count": 31,
+              "selected": false
+            },
+            {
+              "name": "borrel",
+              "label": "borrel",
+              "group": "momenten",
+              "count": 11,
+              "selected": false
+            },
+            {
+              "name": "pasen",
+              "label": "pasen",
+              "group": "momenten",
+              "count": 9,
+              "selected": false
+            },
+            {
+              "name": "valentijn",
+              "label": "valentijn",
+              "group": "momenten",
+              "count": 5,
+              "selected": false
+            },
+            {
+              "name": "verjaardag",
+              "label": "verjaardag",
+              "group": "momenten",
+              "count": 5,
+              "selected": false
+            },
+            {
+              "name": "gourmet",
+              "label": "gourmet",
+              "group": "momenten",
+              "count": 3,
+              "selected": false
+            }
+          ]
+        },
+        {
+          "label": "seizoen",
+          "name": "seizoen",
+          "filters": [
+            {
+              "name": "zomer",
+              "label": "zomer",
+              "group": "seizoen",
+              "count": 489,
+              "selected": false
+            },
+            {
+              "name": "winter",
+              "label": "winter",
+              "group": "seizoen",
+              "count": 445,
+              "selected": false
+            },
+            {
+              "name": "herfst",
+              "label": "herfst",
+              "group": "seizoen",
+              "count": 401,
+              "selected": false
+            },
+            {
+              "name": "lente",
+              "label": "lente",
+              "group": "seizoen",
+              "count": 140,
+              "selected": false
+            }
+          ]
+        },
+        {
+          "label": "kooktechniek",
+          "name": "kooktechniek",
+          "filters": [
+            {
+              "name": "bakken",
+              "label": "bakken",
+              "group": "kooktechniek",
+              "count": 752,
+              "selected": false
+            },
+            {
+              "name": "koken",
+              "label": "koken",
+              "group": "kooktechniek",
+              "count": 725,
+              "selected": false
+            },
+            {
+              "name": "oven",
+              "label": "oven",
+              "group": "kooktechniek",
+              "count": 525,
+              "selected": false
+            },
+            {
+              "name": "grillen",
+              "label": "grillen",
+              "group": "kooktechniek",
+              "count": 94,
+              "selected": false
+            },
+            {
+              "name": "roerbakken-wokken",
+              "label": "roerbakken/wokken",
+              "group": "kooktechniek",
+              "count": 93,
+              "selected": false
+            },
+            {
+              "name": "stoven",
+              "label": "stoven",
+              "group": "kooktechniek",
+              "count": 78,
+              "selected": false
+            },
+            {
+              "name": "airfryer",
+              "label": "airfryer",
+              "group": "kooktechniek",
+              "count": 11,
+              "selected": false
+            },
+            {
+              "name": "frituren",
+              "label": "frituren",
+              "group": "kooktechniek",
+              "count": 8,
+              "selected": false
+            },
+            {
+              "name": "pocheren",
+              "label": "pocheren",
+              "group": "kooktechniek",
+              "count": 2,
+              "selected": false
+            },
+            {
+              "name": "stomen",
+              "label": "stomen",
+              "group": "kooktechniek",
+              "count": 2,
+              "selected": false
+            }
+          ]
+        },
+        {
+          "label": "keuken",
+          "name": "keuken",
+          "filters": [
+            {
+              "name": "italiaans",
+              "label": "italiaans",
+              "group": "keuken",
+              "count": 1304,
+              "selected": false
+            },
+            {
+              "name": "mediterraan",
+              "label": "mediterraan",
+              "group": "keuken",
+              "count": 83,
+              "selected": false
+            },
+            {
+              "name": "nederlands",
+              "label": "nederlands",
+              "group": "keuken",
+              "count": 23,
+              "selected": false
+            },
+            {
+              "name": "amerikaans",
+              "label": "amerikaans",
+              "group": "keuken",
+              "count": 16,
+              "selected": false
+            },
+            {
+              "name": "aziatisch",
+              "label": "aziatisch",
+              "group": "keuken",
+              "count": 16,
+              "selected": false
+            },
+            {
+              "name": "frans",
+              "label": "frans",
+              "group": "keuken",
+              "count": 13,
+              "selected": false
+            },
+            {
+              "name": "mexicaans",
+              "label": "mexicaans",
+              "group": "keuken",
+              "count": 6,
+              "selected": false
+            },
+            {
+              "name": "grieks",
+              "label": "grieks",
+              "group": "keuken",
+              "count": 4,
+              "selected": false
+            },
+            {
+              "name": "japans",
+              "label": "japans",
+              "group": "keuken",
+              "count": 3,
+              "selected": false
+            },
+            {
+              "name": "indiaas",
+              "label": "indiaas",
+              "group": "keuken",
+              "count": 2,
+              "selected": false
+            },
+            {
+              "name": "spaans",
+              "label": "spaans",
+              "group": "keuken",
+              "count": 2,
+              "selected": false
+            },
+            {
+              "name": "thais",
+              "label": "thais",
+              "group": "keuken",
+              "count": 2,
+              "selected": false
+            },
+            {
+              "name": "caribisch",
+              "label": "caribisch",
+              "group": "keuken",
+              "count": 1,
+              "selected": false
+            },
+            {
+              "name": "midden-oosters",
+              "label": "midden-oosters",
+              "group": "keuken",
+              "count": 1,
+              "selected": false
+            },
+            {
+              "name": "scandinavisch",
+              "label": "scandinavisch",
+              "group": "keuken",
+              "count": 1,
+              "selected": false
+            },
+            {
+              "name": "turks",
+              "label": "turks",
+              "group": "keuken",
+              "count": 1,
+              "selected": false
+            }
+          ]
+        },
+        {
+          "label": "allerhande magazine",
+          "name": "allerhande-magazine",
+          "filters": [
+            {
+              "name": "2026-nr-07-kerst-lekker-voor-elkaar",
+              "label": "2026 nr. 07 - kerst, lekker voor elkaar",
+              "group": "allerhande-magazine",
+              "count": 1,
+              "selected": false
+            },
+            {
+              "name": "2026-nr-06-herfst-het-lekkerste-seizoen",
+              "label": "2026 nr. 06 - herfst, het lekkerste seizoen",
+              "group": "allerhande-magazine",
+              "count": 6,
+              "selected": false
+            },
+            {
+              "name": "2026-nr-05-zo-gezond-zo-gedaan",
+              "label": "2026 nr. 05 - zo gezond, zo gedaan",
+              "group": "allerhande-magazine",
+              "count": 7,
+              "selected": false
+            },
+            {
+              "name": "2026-nr-04-italiaanse-zomer",
+              "label": "2026 nr. 04 - italiaanse zomer",
+              "group": "allerhande-magazine",
+              "count": 10,
+              "selected": false
+            },
+            {
+              "name": "2026-nr-03-lekker-buiten",
+              "label": "2026 nr. 03 - lekker buiten",
+              "group": "allerhande-magazine",
+              "count": 3,
+              "selected": false
+            },
+            {
+              "name": "2026-nr-01-gezond-en-airfryerproof",
+              "label": "2026 nr. 01 - gezond én airfryerproof",
+              "group": "allerhande-magazine",
+              "count": 7,
+              "selected": false
+            },
+            {
+              "name": "2025-nr-07-maak-het-nog-meer-kerst",
+              "label": "2025 nr. 07 - maak het nóg meer kerst",
+              "group": "allerhande-magazine",
+              "count": 1,
+              "selected": false
+            },
+            {
+              "name": "2025-nr-06-lekker-herfst-comfortfood",
+              "label": "2025 nr. 06 - lekker herfst! comfortfood",
+              "group": "allerhande-magazine",
+              "count": 6,
+              "selected": false
+            },
+            {
+              "name": "2025-nr-05-on-a-roll",
+              "label": "2025 nr. 05 - on a roll!",
+              "group": "allerhande-magazine",
+              "count": 5,
+              "selected": false
+            },
+            {
+              "name": "2025-nr-04-bella-italia",
+              "label": "2025 nr. 04 - bella italia",
+              "group": "allerhande-magazine",
+              "count": 11,
+              "selected": false
+            },
+            {
+              "name": "2025-nr-03-saladeparade",
+              "label": "2025 nr. 03 - saladeparade",
+              "group": "allerhande-magazine",
+              "count": 5,
+              "selected": false
+            },
+            {
+              "name": "2025-nr-02-laat-azie-je-smaken",
+              "label": "2025 nr. 02 - laat azië je smaken",
+              "group": "allerhande-magazine",
+              "count": 1,
+              "selected": false
+            },
+            {
+              "name": "2025-nr-01-50x-lekker-en-gezond-onder-2-50-p-p",
+              "label": "2025 nr. 01 - 50x lekker én gezond onder €2,50 p.p.",
+              "group": "allerhande-magazine",
+              "count": 11,
+              "selected": false
+            },
+            {
+              "name": "2024-nr-07-zin-in-kerst",
+              "label": "2024 nr. 07 - zin in kerst!",
+              "group": "allerhande-magazine",
+              "count": 4,
+              "selected": false
+            },
+            {
+              "name": "2024-nr-06-groente-erin-makkie",
+              "label": "2024 nr. 06 - groente erin? makkie!",
+              "group": "allerhande-magazine",
+              "count": 6,
+              "selected": false
+            },
+            {
+              "name": "2024-nr-05-mediterrane-zomer",
+              "label": "2024 nr. 05 - mediterrane zomer!",
+              "group": "allerhande-magazine",
+              "count": 6,
+              "selected": false
+            },
+            {
+              "name": "2024-nr-04-onze-helden",
+              "label": "2024 nr. 04 - onze helden",
+              "group": "allerhande-magazine",
+              "count": 5,
+              "selected": false
+            },
+            {
+              "name": "2024-nr-03-de-smaak-te-pakken",
+              "label": "2024 nr. 03 - de smaak te pakken",
+              "group": "allerhande-magazine",
+              "count": 7,
+              "selected": false
+            },
+            {
+              "name": "2024-nr-02-vier-het-voorjaar",
+              "label": "2024 nr. 02 - vier het voorjaar",
+              "group": "allerhande-magazine",
+              "count": 4,
+              "selected": false
+            },
+            {
+              "name": "2024-nr-01-geef-jezelf-een-boost",
+              "label": "2024 nr. 01 - geef jezelf een boost!",
+              "group": "allerhande-magazine",
+              "count": 8,
+              "selected": false
+            },
+            {
+              "name": "2023-nr-07-kerstspektakel-op-tafel",
+              "label": "2023 nr. 07 - kerstspektakel op tafel",
+              "group": "allerhande-magazine",
+              "count": 3,
+              "selected": false
+            },
+            {
+              "name": "2023-nr-06-wereldse-avonden",
+              "label": "2023 nr. 06 - wereldse avonden",
+              "group": "allerhande-magazine",
+              "count": 9,
+              "selected": false
+            },
+            {
+              "name": "2023-nr-05-hoera-allerhande-40-jaar",
+              "label": "2023 nr. 05 - hoera, allerhande 40 jaar!",
+              "group": "allerhande-magazine",
+              "count": 10,
+              "selected": false
+            },
+            {
+              "name": "2023-nr-04-het-is-zomer",
+              "label": "2023 nr. 04 - het is zomer!",
+              "group": "allerhande-magazine",
+              "count": 7,
+              "selected": false
+            },
+            {
+              "name": "2023-nr-03-stapel-op-kleur",
+              "label": "2023 nr. 03 - stapel op kleur",
+              "group": "allerhande-magazine",
+              "count": 9,
+              "selected": false
+            },
+            {
+              "name": "2023-nr-02-gek-op-groente",
+              "label": "2023 nr. 02 - gek op groente",
+              "group": "allerhande-magazine",
+              "count": 8,
+              "selected": false
+            },
+            {
+              "name": "2023-nr-01-lekker-bezig",
+              "label": "2023 nr. 01 - lekker bezig!",
+              "group": "allerhande-magazine",
+              "count": 8,
+              "selected": false
+            },
+            {
+              "name": "2022-nr-08-met-elkaar-maken-we-kerst-magisch",
+              "label": "2022 nr. 08 - met elkaar maken we kerst magisch",
+              "group": "allerhande-magazine",
+              "count": 2,
+              "selected": false
+            },
+            {
+              "name": "2022-nr-07-haal-alles-uit-je-oven",
+              "label": "2022 nr. 07 - haal alles uit je oven!",
+              "group": "allerhande-magazine",
+              "count": 5,
+              "selected": false
+            },
+            {
+              "name": "2022-nr-06-slim-koken",
+              "label": "2022 nr. 06 - slim koken",
+              "group": "allerhande-magazine",
+              "count": 5,
+              "selected": false
+            },
+            {
+              "name": "2022-nr-05-zin-in-de-zomer",
+              "label": "2022 nr. 05 - zin in de zomer!",
+              "group": "allerhande-magazine",
+              "count": 6,
+              "selected": false
+            },
+            {
+              "name": "2022-nr-04-op-reis-in-eigen-keuken",
+              "label": "2022 nr. 04 - op reis in eigen keuken",
+              "group": "allerhande-magazine",
+              "count": 3,
+              "selected": false
+            },
+            {
+              "name": "2022-nr-03-geef-kleur-aan-de-lente",
+              "label": "2022 nr. 03 - geef kleur aan de lente",
+              "group": "allerhande-magazine",
+              "count": 2,
+              "selected": false
+            },
+            {
+              "name": "2022-nr-02-lekker-plantaardig",
+              "label": "2022 nr. 02 - lekker plantaardig",
+              "group": "allerhande-magazine",
+              "count": 6,
+              "selected": false
+            },
+            {
+              "name": "2022-nr-01-een-stapje-gezonder",
+              "label": "2022 nr. 01 - een stapje gezonder",
+              "group": "allerhande-magazine",
+              "count": 5,
+              "selected": false
+            },
+            {
+              "name": "2021-nr-10-kerst-uitpakken-met-de-favoriete-kerstgerechten-van-nederland",
+              "label": "2021 nr. 10 - kerst, uitpakken met de favoriete kerstgerechten van nederland",
+              "group": "allerhande-magazine",
+              "count": 3,
+              "selected": false
+            },
+            {
+              "name": "2021-nr-09-lekkers-voor-iedereen",
+              "label": "2021 nr. 09 - lekkers voor iedereen",
+              "group": "allerhande-magazine",
+              "count": 2,
+              "selected": false
+            },
+            {
+              "name": "2021-nr-08-dat-smaakt-naar-herfst",
+              "label": "2021 nr. 08 - dat smaakt naar herfst",
+              "group": "allerhande-magazine",
+              "count": 8,
+              "selected": false
+            },
+            {
+              "name": "2021-nr-07-vliegende-start",
+              "label": "2021 nr. 07 - vliegende start",
+              "group": "allerhande-magazine",
+              "count": 7,
+              "selected": false
+            },
+            {
+              "name": "2021-nr-06-stapel-op-de-zomer",
+              "label": "2021 nr. 06 - stapel op de zomer",
+              "group": "allerhande-magazine",
+              "count": 5,
+              "selected": false
+            },
+            {
+              "name": "2021-nr-05-aanvallen",
+              "label": "2021 nr. 05 - aanvallen!",
+              "group": "allerhande-magazine",
+              "count": 5,
+              "selected": false
+            },
+            {
+              "name": "2021-nr-04-wereldsmaken",
+              "label": "2021 nr. 04 - wereldsmaken",
+              "group": "allerhande-magazine",
+              "count": 1,
+              "selected": false
+            },
+            {
+              "name": "2021-nr-03-leve-de-lente",
+              "label": "2021 nr. 03 - leve de lente",
+              "group": "allerhande-magazine",
+              "count": 3,
+              "selected": false
+            },
+            {
+              "name": "2021-nr-02-lekker-flex",
+              "label": "2021 nr. 02 - lekker flex",
+              "group": "allerhande-magazine",
+              "count": 4,
+              "selected": false
+            },
+            {
+              "name": "2021-nr-01-een-goed-begin",
+              "label": "2021 nr. 01 - een goed begin!",
+              "group": "allerhande-magazine",
+              "count": 5,
+              "selected": false
+            },
+            {
+              "name": "2020-nr-10-bijzondere-kerst",
+              "label": "2020 nr. 10 - bijzondere kerst",
+              "group": "allerhande-magazine",
+              "count": 3,
+              "selected": false
+            },
+            {
+              "name": "2020-nr-09-sintlekkers",
+              "label": "2020 nr. 09 - sintlekkers",
+              "group": "allerhande-magazine",
+              "count": 4,
+              "selected": false
+            },
+            {
+              "name": "2020-nr-08-pruttelende-pannen",
+              "label": "2020 nr. 08 - pruttelende pannen",
+              "group": "allerhande-magazine",
+              "count": 9,
+              "selected": false
+            },
+            {
+              "name": "2020-nr-07-snel-slim-simpel",
+              "label": "2020 nr. 07 - snel, slim, simpel",
+              "group": "allerhande-magazine",
+              "count": 6,
+              "selected": false
+            },
+            {
+              "name": "2020-nr-06-vakantie",
+              "label": "2020 nr. 06 - vakantie!",
+              "group": "allerhande-magazine",
+              "count": 5,
+              "selected": false
+            },
+            {
+              "name": "2020-nr-05-zomer-in-zicht",
+              "label": "2020 nr. 05 - zomer in zicht",
+              "group": "allerhande-magazine",
+              "count": 10,
+              "selected": false
+            },
+            {
+              "name": "2020-nr-04-een-beetje-groener",
+              "label": "2020 nr. 04 - een beetje groener",
+              "group": "allerhande-magazine",
+              "count": 6,
+              "selected": false
+            },
+            {
+              "name": "2020-nr-03-2020-03-vier-de-lente",
+              "label": "2020 nr. 03 - 2020 03 (vier de lente)",
+              "group": "allerhande-magazine",
+              "count": 4,
+              "selected": false
+            },
+            {
+              "name": "2020-nr-02-2020-02-bewaren-en-besparen",
+              "label": "2020 nr. 02 - 2020 02 (bewaren & besparen)",
+              "group": "allerhande-magazine",
+              "count": 4,
+              "selected": false
+            },
+            {
+              "name": "2020-nr-01-2020-01-dubbel-lekker",
+              "label": "2020 nr. 01 - 2020 01 (dubbel lekker)",
+              "group": "allerhande-magazine",
+              "count": 5,
+              "selected": false
+            },
+            {
+              "name": "2019-nr-10-de-favoriete-kerstgerechten-van-nederland",
+              "label": "2019 nr. 10 - de favoriete kerstgerechten van nederland",
+              "group": "allerhande-magazine",
+              "count": 2,
+              "selected": false
+            },
+            {
+              "name": "2019-nr-09-heerlijke-avondjes",
+              "label": "2019 nr. 09 - heerlijke avondjes",
+              "group": "allerhande-magazine",
+              "count": 1,
+              "selected": false
+            },
+            {
+              "name": "2019-nr-08-comfort-food",
+              "label": "2019 nr. 08 - comfort food",
+              "group": "allerhande-magazine",
+              "count": 5,
+              "selected": false
+            },
+            {
+              "name": "2019-nr-07-maak-het-simpel",
+              "label": "2019 nr. 07 - maak het simpel",
+              "group": "allerhande-magazine",
+              "count": 4,
+              "selected": false
+            },
+            {
+              "name": "2019-nr-06-pasta-en-pizza",
+              "label": "2019 nr. 06 - pasta en pizza",
+              "group": "allerhande-magazine",
+              "count": 20,
+              "selected": false
+            },
+            {
+              "name": "2019-nr-05-hollandse-helden",
+              "label": "2019 nr. 05 - hollandse helden",
+              "group": "allerhande-magazine",
+              "count": 4,
+              "selected": false
+            },
+            {
+              "name": "2019-nr-04-zon-op-je-bord",
+              "label": "2019 nr. 04 - zon op je bord",
+              "group": "allerhande-magazine",
+              "count": 4,
+              "selected": false
+            },
+            {
+              "name": "2019-nr-03-lentegroen",
+              "label": "2019 nr. 03 - lentegroen",
+              "group": "allerhande-magazine",
+              "count": 5,
+              "selected": false
+            },
+            {
+              "name": "2019-nr-02-soep-winterkost-om-warm-van-te-worden",
+              "label": "2019 nr. 02 - soep, winterkost om warm van te worden",
+              "group": "allerhande-magazine",
+              "count": 5,
+              "selected": false
+            },
+            {
+              "name": "2019-nr-01-een-goede-start-het-kan",
+              "label": "2019 nr. 01 - een goede start, het kan!",
+              "group": "allerhande-magazine",
+              "count": 2,
+              "selected": false
+            },
+            {
+              "name": "2018-nr-12-feest",
+              "label": "2018 nr. 12 - feest",
+              "group": "allerhande-magazine",
+              "count": 2,
+              "selected": false
+            },
+            {
+              "name": "2018-nr-10-uit-eigen-keuken",
+              "label": "2018 nr. 10 - uit eigen keuken",
+              "group": "allerhande-magazine",
+              "count": 4,
+              "selected": false
+            },
+            {
+              "name": "2018-nr-09-slim-septemberen",
+              "label": "2018 nr. 09 - slim septemberen",
+              "group": "allerhande-magazine",
+              "count": 5,
+              "selected": false
+            },
+            {
+              "name": "2018-nr-08-festival-food",
+              "label": "2018 nr. 08 - festival food",
+              "group": "allerhande-magazine",
+              "count": 4,
+              "selected": false
+            },
+            {
+              "name": "2018-nr-07-zomer-to-go-or-to-stay",
+              "label": "2018 nr. 07 - zomer to go or to stay",
+              "group": "allerhande-magazine",
+              "count": 1,
+              "selected": false
+            },
+            {
+              "name": "2018-nr-06-bbq",
+              "label": "2018 nr. 06 - bbq",
+              "group": "allerhande-magazine",
+              "count": 4,
+              "selected": false
+            },
+            {
+              "name": "2018-nr-05-saladebar",
+              "label": "2018 nr. 05 - saladebar",
+              "group": "allerhande-magazine",
+              "count": 7,
+              "selected": false
+            },
+            {
+              "name": "2018-nr-04-lang-leve-de-keukenkoning-in",
+              "label": "2018 nr. 04 - lang leve de keukenkoning(in)",
+              "group": "allerhande-magazine",
+              "count": 5,
+              "selected": false
+            },
+            {
+              "name": "2018-nr-03-altijd-weekend",
+              "label": "2018 nr. 03 - altijd weekend",
+              "group": "allerhande-magazine",
+              "count": 2,
+              "selected": false
+            },
+            {
+              "name": "2018-nr-02-pieper-en-co",
+              "label": "2018 nr. 02 - pieper & co.",
+              "group": "allerhande-magazine",
+              "count": 3,
+              "selected": false
+            },
+            {
+              "name": "2017-nr-10-herfsthelden",
+              "label": "2017 nr. 10 - herfsthelden",
+              "group": "allerhande-magazine",
+              "count": 3,
+              "selected": false
+            },
+            {
+              "name": "2017-nr-09-slim-koken",
+              "label": "2017 nr. 09 - slim koken",
+              "group": "allerhande-magazine",
+              "count": 6,
+              "selected": false
+            },
+            {
+              "name": "2017-nr-08-elke-dag-italiaans",
+              "label": "2017 nr. 08 - elke dag italiaans",
+              "group": "allerhande-magazine",
+              "count": 17,
+              "selected": false
+            },
+            {
+              "name": "2017-nr-07-yes-het-is-zomer",
+              "label": "2017 nr. 07 - yes! het is zomer",
+              "group": "allerhande-magazine",
+              "count": 2,
+              "selected": false
+            },
+            {
+              "name": "2017-nr-06-op-hete-kolen",
+              "label": "2017 nr. 06 - op hete kolen",
+              "group": "allerhande-magazine",
+              "count": 3,
+              "selected": false
+            },
+            {
+              "name": "2017-nr-05-groenterevolutie",
+              "label": "2017 nr. 05 - groenterevolutie",
+              "group": "allerhande-magazine",
+              "count": 7,
+              "selected": false
+            },
+            {
+              "name": "2017-nr-04-over-de-vloer-bij-de-boer",
+              "label": "2017 nr. 04 - over de vloer bij de boer",
+              "group": "allerhande-magazine",
+              "count": 1,
+              "selected": false
+            },
+            {
+              "name": "2017-nr-03-alles-in-een-kom",
+              "label": "2017 nr. 03 - alles in een kom",
+              "group": "allerhande-magazine",
+              "count": 4,
+              "selected": false
+            },
+            {
+              "name": "2017-nr-02-hollandse-winterkeuken",
+              "label": "2017 nr. 02 - hollandse winterkeuken",
+              "group": "allerhande-magazine",
+              "count": 1,
+              "selected": false
+            },
+            {
+              "name": "2017-nr-01-goede-start-in-7-makkelijke-stappen",
+              "label": "2017 nr. 01 - goede start in 7 makkelijke stappen",
+              "group": "allerhande-magazine",
+              "count": 3,
+              "selected": false
+            },
+            {
+              "name": "2016-nr-12-kerst",
+              "label": "2016 nr. 12 - kerst",
+              "group": "allerhande-magazine",
+              "count": 1,
+              "selected": false
+            },
+            {
+              "name": "2016-nr-11-heerlijk-avondje-samen",
+              "label": "2016 nr. 11 - heerlijk avondje samen",
+              "group": "allerhande-magazine",
+              "count": 2,
+              "selected": false
+            },
+            {
+              "name": "2016-nr-10-verse-oogst",
+              "label": "2016 nr. 10 - verse oogst",
+              "group": "allerhande-magazine",
+              "count": 4,
+              "selected": false
+            },
+            {
+              "name": "2016-nr-09-koken-voor-kids",
+              "label": "2016 nr. 09 - koken voor kids",
+              "group": "allerhande-magazine",
+              "count": 4,
+              "selected": false
+            },
+            {
+              "name": "2016-nr-08-nieuw-italiaans",
+              "label": "2016 nr. 08 - nieuw italiaans",
+              "group": "allerhande-magazine",
+              "count": 14,
+              "selected": false
+            },
+            {
+              "name": "2016-nr-07-zomerhits",
+              "label": "2016 nr. 07 - zomerhits",
+              "group": "allerhande-magazine",
+              "count": 5,
+              "selected": false
+            },
+            {
+              "name": "2016-nr-06-word-een-echte-grillmaster",
+              "label": "2016 nr. 06 - word een échte grillmaster",
+              "group": "allerhande-magazine",
+              "count": 5,
+              "selected": false
+            },
+            {
+              "name": "2016-nr-05-eet-de-lente",
+              "label": "2016 nr. 05 - eet de lente",
+              "group": "allerhande-magazine",
+              "count": 6,
+              "selected": false
+            },
+            {
+              "name": "2016-nr-04-nieuwe-smaken",
+              "label": "2016 nr. 04 - nieuwe smaken",
+              "group": "allerhande-magazine",
+              "count": 6,
+              "selected": false
+            },
+            {
+              "name": "2016-nr-03-powerontbijt",
+              "label": "2016 nr. 03 - powerontbijt",
+              "group": "allerhande-magazine",
+              "count": 2,
+              "selected": false
+            },
+            {
+              "name": "2016-nr-02-winterse-helden",
+              "label": "2016 nr. 02 - winterse helden",
+              "group": "allerhande-magazine",
+              "count": 7,
+              "selected": false
+            },
+            {
+              "name": "2016-nr-01-goed-voor-je",
+              "label": "2016 nr. 01 - goed voor je",
+              "group": "allerhande-magazine",
+              "count": 5,
+              "selected": false
+            },
+            {
+              "name": "2015-nr-12-homemade-kerst",
+              "label": "2015 nr. 12 - homemade kerst",
+              "group": "allerhande-magazine",
+              "count": 3,
+              "selected": false
+            },
+            {
+              "name": "2015-nr-11-kook-als-een-pro",
+              "label": "2015 nr. 11 - kook als een pro",
+              "group": "allerhande-magazine",
+              "count": 4,
+              "selected": false
+            },
+            {
+              "name": "2015-nr-10-trek-in-herfst",
+              "label": "2015 nr. 10 - trek in herfst",
+              "group": "allerhande-magazine",
+              "count": 4,
+              "selected": false
+            },
+            {
+              "name": "2015-nr-09-het-nieuwe-eten",
+              "label": "2015 nr. 09 - het nieuwe eten",
+              "group": "allerhande-magazine",
+              "count": 6,
+              "selected": false
+            },
+            {
+              "name": "2015-nr-08-pasta",
+              "label": "2015 nr. 08 - pasta!",
+              "group": "allerhande-magazine",
+              "count": 32,
+              "selected": false
+            },
+            {
+              "name": "2015-nr-07-fiesta",
+              "label": "2015 nr. 07 - fiësta!",
+              "group": "allerhande-magazine",
+              "count": 3,
+              "selected": false
+            },
+            {
+              "name": "2015-nr-06-burgers-en-salades",
+              "label": "2015 nr. 06 - burgers & salades",
+              "group": "allerhande-magazine",
+              "count": 7,
+              "selected": false
+            },
+            {
+              "name": "2015-nr-05-vers-van-het-land",
+              "label": "2015 nr. 05 - vers van het land",
+              "group": "allerhande-magazine",
+              "count": 8,
+              "selected": false
+            },
+            {
+              "name": "2015-nr-04-happy-food",
+              "label": "2015 nr. 04 - happy food",
+              "group": "allerhande-magazine",
+              "count": 6,
+              "selected": false
+            },
+            {
+              "name": "2015-nr-03-op-wereldreis",
+              "label": "2015 nr. 03 - op wereldreis",
+              "group": "allerhande-magazine",
+              "count": 3,
+              "selected": false
+            },
+            {
+              "name": "2015-nr-02-ontdek-van-a-tot-z",
+              "label": "2015 nr. 02 - ontdek van a tot z",
+              "group": "allerhande-magazine",
+              "count": 7,
+              "selected": false
+            },
+            {
+              "name": "2015-nr-01-lekker-besparen",
+              "label": "2015 nr. 01 - lekker besparen",
+              "group": "allerhande-magazine",
+              "count": 7,
+              "selected": false
+            },
+            {
+              "name": "2014-nr-12-kerst",
+              "label": "2014 nr. 12 - kerst",
+              "group": "allerhande-magazine",
+              "count": 2,
+              "selected": false
+            },
+            {
+              "name": "2014-nr-11-homemade",
+              "label": "2014 nr. 11 - homemade",
+              "group": "allerhande-magazine",
+              "count": 9,
+              "selected": false
+            },
+            {
+              "name": "2014-nr-10-allerhande-kookschool",
+              "label": "2014 nr. 10 - allerhande kookschool",
+              "group": "allerhande-magazine",
+              "count": 5,
+              "selected": false
+            },
+            {
+              "name": "2014-nr-09-verrassend-hollands",
+              "label": "2014 nr. 09 - verrassend hollands",
+              "group": "allerhande-magazine",
+              "count": 4,
+              "selected": false
+            },
+            {
+              "name": "2014-nr-08-de-franse-keuken-thuis",
+              "label": "2014 nr. 08 - de franse keuken thuis",
+              "group": "allerhande-magazine",
+              "count": 7,
+              "selected": false
+            },
+            {
+              "name": "2014-nr-07-buiten-eten",
+              "label": "2014 nr. 07 - buiten eten",
+              "group": "allerhande-magazine",
+              "count": 7,
+              "selected": false
+            },
+            {
+              "name": "2014-nr-06-t-lekkerste-van-de-wereld",
+              "label": "2014 nr. 06 - 't lekkerste van de wereld",
+              "group": "allerhande-magazine",
+              "count": 11,
+              "selected": false
+            },
+            {
+              "name": "2014-nr-05-dagje-bewust",
+              "label": "2014 nr. 05 - dagje bewust",
+              "group": "allerhande-magazine",
+              "count": 6,
+              "selected": false
+            },
+            {
+              "name": "2014-nr-04-we-love-lente",
+              "label": "2014 nr. 04 - we love lente",
+              "group": "allerhande-magazine",
+              "count": 5,
+              "selected": false
+            },
+            {
+              "name": "2014-nr-03-azie-easy",
+              "label": "2014 nr. 03 - azië easy",
+              "group": "allerhande-magazine",
+              "count": 4,
+              "selected": false
+            },
+            {
+              "name": "2014-nr-02-winter-in-italie",
+              "label": "2014 nr. 02 - winter in italië",
+              "group": "allerhande-magazine",
+              "count": 20,
+              "selected": false
+            },
+            {
+              "name": "2014-nr-01-nieuwe-winterkost",
+              "label": "2014 nr. 01 - nieuwe winterkost",
+              "group": "allerhande-magazine",
+              "count": 4,
+              "selected": false
+            },
+            {
+              "name": "2013-nr-12-kerst-lukt",
+              "label": "2013 nr. 12 - kerst lukt!",
+              "group": "allerhande-magazine",
+              "count": 5,
+              "selected": false
+            },
+            {
+              "name": "2013-nr-11-oven-aan",
+              "label": "2013 nr. 11 - oven aan!",
+              "group": "allerhande-magazine",
+              "count": 6,
+              "selected": false
+            },
+            {
+              "name": "2013-nr-10-stampen-en-stoven",
+              "label": "2013 nr. 10 - stampen & stoven",
+              "group": "allerhande-magazine",
+              "count": 6,
+              "selected": false
+            },
+            {
+              "name": "2013-nr-09-taart",
+              "label": "2013 nr. 09 - taart!",
+              "group": "allerhande-magazine",
+              "count": 2,
+              "selected": false
+            },
+            {
+              "name": "2013-nr-08-reis-door-italie",
+              "label": "2013 nr. 08 - reis door italië",
+              "group": "allerhande-magazine",
+              "count": 8,
+              "selected": false
+            },
+            {
+              "name": "2013-nr-07-zin-in-zomer",
+              "label": "2013 nr. 07 - zin in zomer",
+              "group": "allerhande-magazine",
+              "count": 7,
+              "selected": false
+            },
+            {
+              "name": "2013-nr-06-man-in-de-keuken",
+              "label": "2013 nr. 06 - man in de keuken",
+              "group": "allerhande-magazine",
+              "count": 12,
+              "selected": false
+            },
+            {
+              "name": "2013-nr-05-100-groente",
+              "label": "2013 nr. 05 - 100% groente",
+              "group": "allerhande-magazine",
+              "count": 9,
+              "selected": false
+            },
+            {
+              "name": "2013-nr-04-vers-uit-azie",
+              "label": "2013 nr. 04 - vers uit azië",
+              "group": "allerhande-magazine",
+              "count": 2,
+              "selected": false
+            },
+            {
+              "name": "2013-nr-03-happy-van-bakken",
+              "label": "2013 nr. 03 - happy van bakken",
+              "group": "allerhande-magazine",
+              "count": 3,
+              "selected": false
+            },
+            {
+              "name": "2013-nr-02-ontdek-amerika",
+              "label": "2013 nr. 02 - ontdek amerika",
+              "group": "allerhande-magazine",
+              "count": 7,
+              "selected": false
+            },
+            {
+              "name": "2013-nr-01-goed-begin",
+              "label": "2013 nr. 01 - goed begin",
+              "group": "allerhande-magazine",
+              "count": 5,
+              "selected": false
+            },
+            {
+              "name": "2012-nr-12-kerst-classics",
+              "label": "2012 nr. 12 - kerst classics",
+              "group": "allerhande-magazine",
+              "count": 2,
+              "selected": false
+            },
+            {
+              "name": "2012-nr-11-alles-uit-de-oven",
+              "label": "2012 nr. 11 - alles uit de oven",
+              "group": "allerhande-magazine",
+              "count": 3,
+              "selected": false
+            },
+            {
+              "name": "2012-nr-10-van-hollandse-bodem",
+              "label": "2012 nr. 10 - van hollandse bodem",
+              "group": "allerhande-magazine",
+              "count": 5,
+              "selected": false
+            },
+            {
+              "name": "2012-nr-09-verse-weekfavorieten",
+              "label": "2012 nr. 09 - verse weekfavorieten",
+              "group": "allerhande-magazine",
+              "count": 7,
+              "selected": false
+            },
+            {
+              "name": "2012-nr-08-italie",
+              "label": "2012 nr. 08 - italië",
+              "group": "allerhande-magazine",
+              "count": 19,
+              "selected": false
+            },
+            {
+              "name": "2012-nr-07-zomerhits-2012",
+              "label": "2012 nr. 07 - zomerhits 2012",
+              "group": "allerhande-magazine",
+              "count": 10,
+              "selected": false
+            },
+            {
+              "name": "2012-nr-06-het-beste-uit-europa",
+              "label": "2012 nr. 06 - het beste uit europa",
+              "group": "allerhande-magazine",
+              "count": 9,
+              "selected": false
+            },
+            {
+              "name": "2012-nr-05-vers-van-het-land",
+              "label": "2012 nr. 05 - vers van het land",
+              "group": "allerhande-magazine",
+              "count": 6,
+              "selected": false
+            },
+            {
+              "name": "2012-nr-04-125-jaar-albert-heijn",
+              "label": "2012 nr. 04 - 125 jaar albert heijn",
+              "group": "allerhande-magazine",
+              "count": 4,
+              "selected": false
+            },
+            {
+              "name": "2012-nr-03-paasfeest",
+              "label": "2012 nr. 03 - paasfeest",
+              "group": "allerhande-magazine",
+              "count": 7,
+              "selected": false
+            },
+            {
+              "name": "2012-nr-02-rijst-en-noedels",
+              "label": "2012 nr. 02 - rijst & noedels",
+              "group": "allerhande-magazine",
+              "count": 6,
+              "selected": false
+            },
+            {
+              "name": "2012-nr-01-de-nieuwe-winterkeuken",
+              "label": "2012 nr. 01 - de nieuwe winterkeuken",
+              "group": "allerhande-magazine",
+              "count": 8,
+              "selected": false
+            },
+            {
+              "name": "2011-nr-12-kerstfeest",
+              "label": "2011 nr. 12 - kerstféést!",
+              "group": "allerhande-magazine",
+              "count": 1,
+              "selected": false
+            },
+            {
+              "name": "2011-nr-11-zelf-gemaakt-met-liefde",
+              "label": "2011 nr. 11 - zelf gemaakt met liefde",
+              "group": "allerhande-magazine",
+              "count": 6,
+              "selected": false
+            },
+            {
+              "name": "2011-nr-10-zo-uit-de-oven",
+              "label": "2011 nr. 10 - zo uit de oven",
+              "group": "allerhande-magazine",
+              "count": 8,
+              "selected": false
+            },
+            {
+              "name": "2011-nr-09-smakelijk-seizoen",
+              "label": "2011 nr. 09 - smakelijk seizoen",
+              "group": "allerhande-magazine",
+              "count": 9,
+              "selected": false
+            },
+            {
+              "name": "2011-nr-08-puur-italie",
+              "label": "2011 nr. 08 - puur italië",
+              "group": "allerhande-magazine",
+              "count": 22,
+              "selected": false
+            },
+            {
+              "name": "2011-nr-07-lekkerste-recepten-2011-top-100",
+              "label": "2011 nr. 07 - lekkerste recepten 2011 top 100",
+              "group": "allerhande-magazine",
+              "count": 10,
+              "selected": false
+            },
+            {
+              "name": "2011-nr-06-bbq-voor-iedereen",
+              "label": "2011 nr. 06 - bbq voor iedereen",
+              "group": "allerhande-magazine",
+              "count": 5,
+              "selected": false
+            },
+            {
+              "name": "2011-nr-05-groente-elke-dag-variatie",
+              "label": "2011 nr. 05 - groente, elke dag variatie",
+              "group": "allerhande-magazine",
+              "count": 8,
+              "selected": false
+            },
+            {
+              "name": "2011-nr-04-vier-het-voorjaar",
+              "label": "2011 nr. 04 - vier het voorjaar",
+              "group": "allerhande-magazine",
+              "count": 7,
+              "selected": false
+            },
+            {
+              "name": "2011-nr-03-het-lekkerste-van-de-wereld",
+              "label": "2011 nr. 03 - het lekkerste van de wereld",
+              "group": "allerhande-magazine",
+              "count": 2,
+              "selected": false
+            },
+            {
+              "name": "2011-nr-02-ma-di-wo-do-favorieten",
+              "label": "2011 nr. 02 - ma di wo do favorieten",
+              "group": "allerhande-magazine",
+              "count": 8,
+              "selected": false
+            },
+            {
+              "name": "2011-nr-01-nieuwe-winterkost",
+              "label": "2011 nr. 01 - nieuwe winterkost",
+              "group": "allerhande-magazine",
+              "count": 8,
+              "selected": false
+            },
+            {
+              "name": "2010-nr-12-kerst-nieuw-klassiek",
+              "label": "2010 nr. 12 - kerst nieuw-klassiek",
+              "group": "allerhande-magazine",
+              "count": 4,
+              "selected": false
+            },
+            {
+              "name": "2010-nr-11-tijd-voor-familie",
+              "label": "2010 nr. 11 - tijd voor familie",
+              "group": "allerhande-magazine",
+              "count": 6,
+              "selected": false
+            },
+            {
+              "name": "2010-nr-10-heerlijk-frankrijk",
+              "label": "2010 nr. 10 - heerlijk frankrijk",
+              "group": "allerhande-magazine",
+              "count": 3,
+              "selected": false
+            },
+            {
+              "name": "2010-nr-09-groente-volop-varieren",
+              "label": "2010 nr. 09 - groente volop variëren",
+              "group": "allerhande-magazine",
+              "count": 2,
+              "selected": false
+            },
+            {
+              "name": "2010-nr-08-voordelig-italiaans",
+              "label": "2010 nr. 08 - voordelig italiaans",
+              "group": "allerhande-magazine",
+              "count": 14,
+              "selected": false
+            },
+            {
+              "name": "2010-nr-07-grote-vakantie",
+              "label": "2010 nr. 07 - grote vakantie",
+              "group": "allerhande-magazine",
+              "count": 8,
+              "selected": false
+            },
+            {
+              "name": "2010-nr-06-hollandse-zomer",
+              "label": "2010 nr. 06 - hollandse zomer",
+              "group": "allerhande-magazine",
+              "count": 3,
+              "selected": false
+            },
+            {
+              "name": "2010-nr-05-lekker-lang-weekend",
+              "label": "2010 nr. 05 - lekker lang weekend",
+              "group": "allerhande-magazine",
+              "count": 4,
+              "selected": false
+            },
+            {
+              "name": "2010-nr-04-thuiskoks-in-de-hoofdrol",
+              "label": "2010 nr. 04 - thuiskoks in de hoofdrol",
+              "group": "allerhande-magazine",
+              "count": 4,
+              "selected": false
+            },
+            {
+              "name": "2010-nr-03-lekker-weer-lente",
+              "label": "2010 nr. 03 - lekker weer lente",
+              "group": "allerhande-magazine",
+              "count": 5,
+              "selected": false
+            },
+            {
+              "name": "2010-nr-02-mamma-mia-makkelijk",
+              "label": "2010 nr. 02 - mamma mia makkelijk!",
+              "group": "allerhande-magazine",
+              "count": 14,
+              "selected": false
+            },
+            {
+              "name": "2010-nr-01-wauw-en-nog-goedkoop-ook",
+              "label": "2010 nr. 01 - wáuw, en nog goedkoop ook!",
+              "group": "allerhande-magazine",
+              "count": 5,
+              "selected": false
+            },
+            {
+              "name": "2009-nr-12-lange-avonden",
+              "label": "2009 nr. 12 - lange avonden",
+              "group": "allerhande-magazine",
+              "count": 2,
+              "selected": false
+            },
+            {
+              "name": "2009-nr-11-hoera-herfst",
+              "label": "2009 nr. 11 - hoera herfst!",
+              "group": "allerhande-magazine",
+              "count": 2,
+              "selected": false
+            },
+            {
+              "name": "2009-nr-10-bye-bye-kookstress",
+              "label": "2009 nr. 10 - bye bye kookstress",
+              "group": "allerhande-magazine",
+              "count": 7,
+              "selected": false
+            },
+            {
+              "name": "2009-nr-09-eindeloze-zomer",
+              "label": "2009 nr. 09 - eindeloze zomer",
+              "group": "allerhande-magazine",
+              "count": 5,
+              "selected": false
+            },
+            {
+              "name": "2009-nr-08-echt-italiaans",
+              "label": "2009 nr. 08 - echt italiaans",
+              "group": "allerhande-magazine",
+              "count": 13,
+              "selected": false
+            },
+            {
+              "name": "2009-nr-07-zomers-voordeel",
+              "label": "2009 nr. 07 - zomers voordeel",
+              "group": "allerhande-magazine",
+              "count": 8,
+              "selected": false
+            },
+            {
+              "name": "2009-nr-06-naar-buiten",
+              "label": "2009 nr. 06 - naar buiten",
+              "group": "allerhande-magazine",
+              "count": 7,
+              "selected": false
+            },
+            {
+              "name": "2009-nr-05-2-ons-groente-2-stuks-fruit",
+              "label": "2009 nr. 05 - 2 ons groente, 2 stuks fruit",
+              "group": "allerhande-magazine",
+              "count": 8,
+              "selected": false
+            },
+            {
+              "name": "2009-nr-04-pasen-met-elkaar",
+              "label": "2009 nr. 04 - pasen met elkaar",
+              "group": "allerhande-magazine",
+              "count": 2,
+              "selected": false
+            },
+            {
+              "name": "2009-nr-03-tijd-voor-vrienden",
+              "label": "2009 nr. 03 - tijd voor vrienden",
+              "group": "allerhande-magazine",
+              "count": 6,
+              "selected": false
+            },
+            {
+              "name": "2009-nr-02-heerlijk-op-gewicht",
+              "label": "2009 nr. 02 - heerlijk op gewicht",
+              "group": "allerhande-magazine",
+              "count": 4,
+              "selected": false
+            },
+            {
+              "name": "2009-nr-01-het-grote-voordeelnummer",
+              "label": "2009 nr. 01 - het grote voordeelnummer",
+              "group": "allerhande-magazine",
+              "count": 11,
+              "selected": false
+            },
+            {
+              "name": "2008-nr-13-merry-mix-mas",
+              "label": "2008 nr. 13 - merry mix-mas",
+              "group": "allerhande-magazine",
+              "count": 1,
+              "selected": false
+            },
+            {
+              "name": "2008-nr-12-ouderwets-gezellig",
+              "label": "2008 nr. 12 - ouderwets gezellig",
+              "group": "allerhande-magazine",
+              "count": 2,
+              "selected": false
+            },
+            {
+              "name": "2008-nr-10-bio",
+              "label": "2008 nr. 10 - bio!",
+              "group": "allerhande-magazine",
+              "count": 4,
+              "selected": false
+            },
+            {
+              "name": "2008-nr-09-multiculinair-genieten",
+              "label": "2008 nr. 09 - multiculinair genieten",
+              "group": "allerhande-magazine",
+              "count": 2,
+              "selected": false
+            },
+            {
+              "name": "2008-nr-08-mediterranee",
+              "label": "2008 nr. 08 - méditerranée",
+              "group": "allerhande-magazine",
+              "count": 4,
+              "selected": false
+            },
+            {
+              "name": "2008-nr-07-zomers-tafelen",
+              "label": "2008 nr. 07 - zomers tafelen",
+              "group": "allerhande-magazine",
+              "count": 4,
+              "selected": false
+            },
+            {
+              "name": "2008-nr-06-stoer-koken",
+              "label": "2008 nr. 06 - stoer koken",
+              "group": "allerhande-magazine",
+              "count": 5,
+              "selected": false
+            },
+            {
+              "name": "2008-nr-05-voor-mama",
+              "label": "2008 nr. 05 - voor mama!",
+              "group": "allerhande-magazine",
+              "count": 3,
+              "selected": false
+            },
+            {
+              "name": "2008-nr-04-lentelicht",
+              "label": "2008 nr. 04 - lentelicht",
+              "group": "allerhande-magazine",
+              "count": 2,
+              "selected": false
+            },
+            {
+              "name": "2008-nr-02-zo-lust-iedereen-groente",
+              "label": "2008 nr. 02 - zo lust iedereen groente!",
+              "group": "allerhande-magazine",
+              "count": 5,
+              "selected": false
+            },
+            {
+              "name": "2008-nr-01-lekker-beginnen",
+              "label": "2008 nr. 01 - lekker beginnen!",
+              "group": "allerhande-magazine",
+              "count": 3,
+              "selected": false
+            },
+            {
+              "name": "2007-nr-13-kies-je-eigen-kerst",
+              "label": "2007 nr. 13 - kies je eigen kerst",
+              "group": "allerhande-magazine",
+              "count": 1,
+              "selected": false
+            },
+            {
+              "name": "2007-nr-12-ouderwets-lekker",
+              "label": "2007 nr. 12 - ouderwets lekker",
+              "group": "allerhande-magazine",
+              "count": 2,
+              "selected": false
+            },
+            {
+              "name": "2007-nr-11-herfst-het-rijkste-seizoen-bij-jou-op-tafel",
+              "label": "2007 nr. 11 - herfst! het rijkste seizoen bij jou op tafel",
+              "group": "allerhande-magazine",
+              "count": 2,
+              "selected": false
+            },
+            {
+              "name": "2007-nr-10-zo-klaar-lekker-koken-kan-zo-simpel-zijn",
+              "label": "2007 nr. 10 - zo klaar! lekker koken kan zó simpel zijn",
+              "group": "allerhande-magazine",
+              "count": 2,
+              "selected": false
+            },
+            {
+              "name": "2007-nr-09-italie-de-geheimen-van-de-keuken",
+              "label": "2007 nr. 09 - italië! de geheimen van de keuken",
+              "group": "allerhande-magazine",
+              "count": 10,
+              "selected": false
+            },
+            {
+              "name": "2007-nr-08-de-wereld-op-tafel",
+              "label": "2007 nr. 08 - de wereld op tafel",
+              "group": "allerhande-magazine",
+              "count": 1,
+              "selected": false
+            },
+            {
+              "name": "2007-nr-07-vakantie-in-de-keuken",
+              "label": "2007 nr. 07 - vakantie in de keuken",
+              "group": "allerhande-magazine",
+              "count": 1,
+              "selected": false
+            },
+            {
+              "name": "2007-nr-06-slank-alles-onder-de-450-kcal",
+              "label": "2007 nr. 06 - slank, alles onder de 450! kcal",
+              "group": "allerhande-magazine",
+              "count": 2,
+              "selected": false
+            },
+            {
+              "name": "2007-nr-05-vers-van-het-land",
+              "label": "2007 nr. 05 - vers! van het land",
+              "group": "allerhande-magazine",
+              "count": 2,
+              "selected": false
+            },
+            {
+              "name": "2007-nr-04-pasen-eitje",
+              "label": "2007 nr. 04 - pasen... eitje!",
+              "group": "allerhande-magazine",
+              "count": 1,
+              "selected": false
+            },
+            {
+              "name": "2007-nr-03-klassiek-goed-topgerechten-uit-alle-windstreken",
+              "label": "2007 nr. 03 - klassiek goed! topgerechten uit alle windstreken",
+              "group": "allerhande-magazine",
+              "count": 3,
+              "selected": false
+            },
+            {
+              "name": "2007-nr-02-de-lekkerste-winterduo-s",
+              "label": "2007 nr. 02 - de lekkerste winterduo's",
+              "group": "allerhande-magazine",
+              "count": 3,
+              "selected": false
+            },
+            {
+              "name": "2007-nr-01-veel-voor-weinig",
+              "label": "2007 nr. 01 - veel voor weinig",
+              "group": "allerhande-magazine",
+              "count": 3,
+              "selected": false
+            },
+            {
+              "name": "2006-nr-13-kerst-voor-elkaar",
+              "label": "2006 nr. 13 - kerst voor elkaar!",
+              "group": "allerhande-magazine",
+              "count": 2,
+              "selected": false
+            },
+            {
+              "name": "2006-nr-12-heerlijke-avonden",
+              "label": "2006 nr. 12 - heerlijke avonden",
+              "group": "allerhande-magazine",
+              "count": 2,
+              "selected": false
+            },
+            {
+              "name": "2006-nr-11-puur-genieten",
+              "label": "2006 nr. 11 - puur genieten",
+              "group": "allerhande-magazine",
+              "count": 7,
+              "selected": false
+            },
+            {
+              "name": "2006-nr-10-proef-het-najaar",
+              "label": "2006 nr. 10 - proef het najaar",
+              "group": "allerhande-magazine",
+              "count": 2,
+              "selected": false
+            },
+            {
+              "name": "2006-nr-09-zo-wordt-het-een-lekker-begin-en-toch-nog-nazomeren",
+              "label": "2006 nr. 09 - zo wordt het een lekker begin en toch nog nazomeren",
+              "group": "allerhande-magazine",
+              "count": 3,
+              "selected": false
+            },
+            {
+              "name": "2006-nr-08-buiten-genieten-de-zomer-op-zijn-best",
+              "label": "2006 nr. 08 - buiten genieten de zomer op zijn best!",
+              "group": "allerhande-magazine",
+              "count": 4,
+              "selected": false
+            },
+            {
+              "name": "2006-nr-07-zin-in-zomer",
+              "label": "2006 nr. 07 - zin in zomer",
+              "group": "allerhande-magazine",
+              "count": 5,
+              "selected": false
+            },
+            {
+              "name": "2006-nr-06-holland-op-z-n-best",
+              "label": "2006 nr. 06 - holland op z'n best",
+              "group": "allerhande-magazine",
+              "count": 2,
+              "selected": false
+            },
+            {
+              "name": "2006-nr-05-leve-de-lente",
+              "label": "2006 nr. 05 - leve de lente!",
+              "group": "allerhande-magazine",
+              "count": 5,
+              "selected": false
+            },
+            {
+              "name": "2006-nr-04-heerlijk-pasen",
+              "label": "2006 nr. 04 - heerlijk pasen!",
+              "group": "allerhande-magazine",
+              "count": 1,
+              "selected": false
+            },
+            {
+              "name": "2006-nr-03-spannende-smaken",
+              "label": "2006 nr. 03 - spannende smaken",
+              "group": "allerhande-magazine",
+              "count": 5,
+              "selected": false
+            },
+            {
+              "name": "2006-nr-02-gezond-genieten-van-echte-winterkost",
+              "label": "2006 nr. 02 - gezond genieten van echte winterkost",
+              "group": "allerhande-magazine",
+              "count": 7,
+              "selected": false
+            },
+            {
+              "name": "2006-nr-01-lekker-gewoon",
+              "label": "2006 nr. 01 - lekker gewoon",
+              "group": "allerhande-magazine",
+              "count": 9,
+              "selected": false
+            },
+            {
+              "name": "2005-nr-12-lekker-thuis",
+              "label": "2005 nr. 12 - lekker thuis",
+              "group": "allerhande-magazine",
+              "count": 1,
+              "selected": false
+            },
+            {
+              "name": "2005-nr-11-de-kleurrijke-wereldkeuken",
+              "label": "2005 nr. 11 - de kleurrijke wereldkeuken",
+              "group": "allerhande-magazine",
+              "count": 3,
+              "selected": false
+            },
+            {
+              "name": "2005-nr-10-heerlijk-herfst",
+              "label": "2005 nr. 10 - heerlijk herfst!",
+              "group": "allerhande-magazine",
+              "count": 2,
+              "selected": false
+            },
+            {
+              "name": "2005-nr-09-echt-simpel",
+              "label": "2005 nr. 09 - echt simpel",
+              "group": "allerhande-magazine",
+              "count": 4,
+              "selected": false
+            },
+            {
+              "name": "2005-nr-07-zomerfeest",
+              "label": "2005 nr. 07 - zomerfeest!",
+              "group": "allerhande-magazine",
+              "count": 2,
+              "selected": false
+            },
+            {
+              "name": "2005-nr-06-bella-italia",
+              "label": "2005 nr. 06 - bella italia",
+              "group": "allerhande-magazine",
+              "count": 5,
+              "selected": false
+            },
+            {
+              "name": "2005-nr-05-proef-de-lente",
+              "label": "2005 nr. 05 - proef de lente!",
+              "group": "allerhande-magazine",
+              "count": 3,
+              "selected": false
+            },
+            {
+              "name": "2005-nr-04-rijst-van-ver-en-dichtbij",
+              "label": "2005 nr. 04 - rijst van ver en dichtbij",
+              "group": "allerhande-magazine",
+              "count": 3,
+              "selected": false
+            },
+            {
+              "name": "2005-nr-03-de-hele-dag-door-paasfeest",
+              "label": "2005 nr. 03 - de hele dag door! paasfeest!",
+              "group": "allerhande-magazine",
+              "count": 3,
+              "selected": false
+            },
+            {
+              "name": "2005-nr-02-culinaire-elfstedentocht",
+              "label": "2005 nr. 02 - culinaire elfstedentocht",
+              "group": "allerhande-magazine",
+              "count": 2,
+              "selected": false
+            },
+            {
+              "name": "2005-nr-01-winterkost",
+              "label": "2005 nr. 01 - winterkost",
+              "group": "allerhande-magazine",
+              "count": 3,
+              "selected": false
+            },
+            {
+              "name": "2004-nr-15-bijzonder-smakelijke-kerst",
+              "label": "2004 nr. 15 - bijzonder smakelijke kerst",
+              "group": "allerhande-magazine",
+              "count": 1,
+              "selected": false
+            },
+            {
+              "name": "2004-nr-14-t-heerlijk-avondje",
+              "label": "2004 nr. 14 - 't heerlijk avondje",
+              "group": "allerhande-magazine",
+              "count": 4,
+              "selected": false
+            },
+            {
+              "name": "2004-nr-13-proeven-van-het-najaar",
+              "label": "2004 nr. 13 - proeven van het najaar",
+              "group": "allerhande-magazine",
+              "count": 2,
+              "selected": false
+            },
+            {
+              "name": "2004-nr-12-wijn-en-spijs",
+              "label": "2004 nr. 12 - wijn en spijs",
+              "group": "allerhande-magazine",
+              "count": 2,
+              "selected": false
+            },
+            {
+              "name": "2004-nr-11-iedereen-kan-koken",
+              "label": "2004 nr. 11 - iedereen kan koken",
+              "group": "allerhande-magazine",
+              "count": 2,
+              "selected": false
+            },
+            {
+              "name": "2004-nr-10-de-smaak-van-vakantie",
+              "label": "2004 nr. 10 - de smaak van vakantie",
+              "group": "allerhande-magazine",
+              "count": 1,
+              "selected": false
+            },
+            {
+              "name": "2004-nr-09-zinderende-zomer",
+              "label": "2004 nr. 09 - zinderende zomer",
+              "group": "allerhande-magazine",
+              "count": 3,
+              "selected": false
+            },
+            {
+              "name": "2004-nr-08-wereld-van-pasta",
+              "label": "2004 nr. 08 - wereld van pasta",
+              "group": "allerhande-magazine",
+              "count": 14,
+              "selected": false
+            },
+            {
+              "name": "2004-nr-07-naar-buiten",
+              "label": "2004 nr. 07 - naar buiten!",
+              "group": "allerhande-magazine",
+              "count": 2,
+              "selected": false
+            },
+            {
+              "name": "2004-nr-06-volop-vers",
+              "label": "2004 nr. 06 - volop vers",
+              "group": "allerhande-magazine",
+              "count": 2,
+              "selected": false
+            },
+            {
+              "name": "2004-nr-05-ieder-z-n-pasen",
+              "label": "2004 nr. 05 - ieder z'n pasen",
+              "group": "allerhande-magazine",
+              "count": 3,
+              "selected": false
+            },
+            {
+              "name": "2004-nr-04-gezond-in-het-voorjaar",
+              "label": "2004 nr. 04 - gezond in het voorjaar",
+              "group": "allerhande-magazine",
+              "count": 2,
+              "selected": false
+            },
+            {
+              "name": "2004-nr-03-vijf-keer-oosters",
+              "label": "2004 nr. 03 - vijf keer oosters",
+              "group": "allerhande-magazine",
+              "count": 1,
+              "selected": false
+            },
+            {
+              "name": "2004-nr-01-heerlijk-hollands",
+              "label": "2004 nr. 01 - heerlijk hollands",
+              "group": "allerhande-magazine",
+              "count": 3,
+              "selected": false
+            },
+            {
+              "name": "2003-nr-12-snelle-surprises",
+              "label": "2003 nr. 12 - snelle surprises",
+              "group": "allerhande-magazine",
+              "count": 2,
+              "selected": false
+            },
+            {
+              "name": "2003-nr-11-we-zijn-jarig-20-jaar-allerhande",
+              "label": "2003 nr. 11 - we zijn jarig! 20 jaar allerhande",
+              "group": "allerhande-magazine",
+              "count": 4,
+              "selected": false
+            },
+            {
+              "name": "2003-nr-09-op-en-top-belgisch",
+              "label": "2003 nr. 09 - op en top belgisch",
+              "group": "allerhande-magazine",
+              "count": 1,
+              "selected": false
+            },
+            {
+              "name": "2003-nr-08-welkom-in-italie",
+              "label": "2003 nr. 08 - welkom in italië",
+              "group": "allerhande-magazine",
+              "count": 2,
+              "selected": false
+            },
+            {
+              "name": "2003-nr-07-passie-voor-fruit",
+              "label": "2003 nr. 07 - passie voor fruit",
+              "group": "allerhande-magazine",
+              "count": 2,
+              "selected": false
+            },
+            {
+              "name": "2003-nr-06-snelle-of-uitgebreide-barbecue",
+              "label": "2003 nr. 06 - snelle of uitgebreide barbecue",
+              "group": "allerhande-magazine",
+              "count": 1,
+              "selected": false
+            },
+            {
+              "name": "2003-nr-05-vitamine-snacks",
+              "label": "2003 nr. 05 - vitamine snacks",
+              "group": "allerhande-magazine",
+              "count": 2,
+              "selected": false
+            },
+            {
+              "name": "2003-nr-04-het-is-weer-pasen",
+              "label": "2003 nr. 04 - het is weer pasen",
+              "group": "allerhande-magazine",
+              "count": 1,
+              "selected": false
+            },
+            {
+              "name": "2003-nr-03-de-kruidige-smaken-van-de-maghreb",
+              "label": "2003 nr. 03 - de kruidige smaken van de maghreb",
+              "group": "allerhande-magazine",
+              "count": 2,
+              "selected": false
+            },
+            {
+              "name": "2003-nr-02-een-ode-aan-kaas",
+              "label": "2003 nr. 02 - een ode aan kaas",
+              "group": "allerhande-magazine",
+              "count": 3,
+              "selected": false
+            },
+            {
+              "name": "2003-nr-01-koken-met-gemak",
+              "label": "2003 nr. 01 - koken met gemak",
+              "group": "allerhande-magazine",
+              "count": 1,
+              "selected": false
+            },
+            {
+              "name": "2002-nr-12-kerst-2002",
+              "label": "2002 nr. 12 - kerst 2002",
+              "group": "allerhande-magazine",
+              "count": 2,
+              "selected": false
+            },
+            {
+              "name": "2002-nr-11-internationaal-wokken",
+              "label": "2002 nr. 11 - internationaal wokken",
+              "group": "allerhande-magazine",
+              "count": 1,
+              "selected": false
+            },
+            {
+              "name": "2002-nr-10-wijn-proeven",
+              "label": "2002 nr. 10 - wijn proeven",
+              "group": "allerhande-magazine",
+              "count": 1,
+              "selected": false
+            },
+            {
+              "name": "2002-nr-09-culinair-fast-food",
+              "label": "2002 nr. 09 - culinair fast food",
+              "group": "allerhande-magazine",
+              "count": 3,
+              "selected": false
+            },
+            {
+              "name": "2002-nr-08-aziatisch-koken",
+              "label": "2002 nr. 08 - aziatisch koken",
+              "group": "allerhande-magazine",
+              "count": 2,
+              "selected": false
+            },
+            {
+              "name": "2002-nr-07-rondje-door-nederland",
+              "label": "2002 nr. 07 - rondje door nederland",
+              "group": "allerhande-magazine",
+              "count": 2,
+              "selected": false
+            },
+            {
+              "name": "2002-nr-06-een-mooie-midzomer",
+              "label": "2002 nr. 06 - een mooie midzomer",
+              "group": "allerhande-magazine",
+              "count": 2,
+              "selected": false
+            },
+            {
+              "name": "2002-nr-05-ver-weg-en-dichtbij",
+              "label": "2002 nr. 05 - ver weg en dichtbij",
+              "group": "allerhande-magazine",
+              "count": 2,
+              "selected": false
+            },
+            {
+              "name": "2002-nr-04-klein-is-klasse",
+              "label": "2002 nr. 04 - klein is klasse",
+              "group": "allerhande-magazine",
+              "count": 1,
+              "selected": false
+            },
+            {
+              "name": "2002-nr-03-pasen-op-z-n-frans",
+              "label": "2002 nr. 03 - pasen op z'n frans",
+              "group": "allerhande-magazine",
+              "count": 1,
+              "selected": false
+            },
+            {
+              "name": "2002-nr-02-vegetarisch-met-fantasie",
+              "label": "2002 nr. 02 - vegetarisch met fantasie",
+              "group": "allerhande-magazine",
+              "count": 2,
+              "selected": false
+            },
+            {
+              "name": "2002-nr-01-koken-in-de-toekomst",
+              "label": "2002 nr. 01 - koken in de toekomst",
+              "group": "allerhande-magazine",
+              "count": 1,
+              "selected": false
+            },
+            {
+              "name": "2001-nr-12-n-wereldse-kerst",
+              "label": "2001 nr. 12 - 'n wereldse kerst",
+              "group": "allerhande-magazine",
+              "count": 2,
+              "selected": false
+            },
+            {
+              "name": "2001-nr-10-geschenk-in-het-glas",
+              "label": "2001 nr. 10 - geschenk in het glas",
+              "group": "allerhande-magazine",
+              "count": 3,
+              "selected": false
+            },
+            {
+              "name": "2001-nr-09-geheimen-van-india-ontsluierd",
+              "label": "2001 nr. 09 - geheimen van india ontsluierd",
+              "group": "allerhande-magazine",
+              "count": 3,
+              "selected": false
+            },
+            {
+              "name": "2001-nr-08-eten-uit-de-zee",
+              "label": "2001 nr. 08 - eten uit de zee",
+              "group": "allerhande-magazine",
+              "count": 4,
+              "selected": false
+            },
+            {
+              "name": "2001-nr-07-kleurrijk-mexico",
+              "label": "2001 nr. 07 - kleurrijk mexico",
+              "group": "allerhande-magazine",
+              "count": 1,
+              "selected": false
+            },
+            {
+              "name": "2001-nr-06-lekker-nietsdoen",
+              "label": "2001 nr. 06 - lekker nietsdoen",
+              "group": "allerhande-magazine",
+              "count": 1,
+              "selected": false
+            },
+            {
+              "name": "2001-nr-05-groen-van-eigen-bodem",
+              "label": "2001 nr. 05 - groen van eigen bodem",
+              "group": "allerhande-magazine",
+              "count": 3,
+              "selected": false
+            },
+            {
+              "name": "2001-nr-04-ontbijten-op-z-n-paasbest",
+              "label": "2001 nr. 04 - ontbijten op z'n paasbest",
+              "group": "allerhande-magazine",
+              "count": 1,
+              "selected": false
+            },
+            {
+              "name": "2001-nr-03-adembenemend-andalusie",
+              "label": "2001 nr. 03 - adembenemend andalusië",
+              "group": "allerhande-magazine",
+              "count": 1,
+              "selected": false
+            },
+            {
+              "name": "2001-nr-02-biologisch-koken",
+              "label": "2001 nr. 02 - biologisch koken",
+              "group": "allerhande-magazine",
+              "count": 1,
+              "selected": false
+            },
+            {
+              "name": "2000-nr-12-kerst-a-la-carte",
+              "label": "2000 nr. 12 - kerst à la carte",
+              "group": "allerhande-magazine",
+              "count": 6,
+              "selected": false
+            },
+            {
+              "name": "2000-nr-09-thais-voor-thuis",
+              "label": "2000 nr. 09 - thais voor thuis",
+              "group": "allerhande-magazine",
+              "count": 1,
+              "selected": false
+            },
+            {
+              "name": "2000-nr-08-buitenbuffet-in-noord-afrikaanse-stijl",
+              "label": "2000 nr. 08 - buitenbuffet in noord-afrikaanse stijl",
+              "group": "allerhande-magazine",
+              "count": 1,
+              "selected": false
+            },
+            {
+              "name": "2000-nr-07-camping-cuisine",
+              "label": "2000 nr. 07 - camping cuisine",
+              "group": "allerhande-magazine",
+              "count": 2,
+              "selected": false
+            },
+            {
+              "name": "2000-nr-05-proeven-van-het-voorjaar",
+              "label": "2000 nr. 05 - proeven van het voorjaar",
+              "group": "allerhande-magazine",
+              "count": 2,
+              "selected": false
+            },
+            {
+              "name": "2000-nr-04-pasen",
+              "label": "2000 nr. 04 - pasen",
+              "group": "allerhande-magazine",
+              "count": 1,
+              "selected": false
+            },
+            {
+              "name": "2000-nr-02-winterwokken",
+              "label": "2000 nr. 02 - winterwokken",
+              "group": "allerhande-magazine",
+              "count": 1,
+              "selected": false
+            },
+            {
+              "name": "2000-nr-01-australie",
+              "label": "2000 nr. 01 - australië",
+              "group": "allerhande-magazine",
+              "count": 4,
+              "selected": false
+            }
+          ]
+        }
+      ],
+      "result": [
+        {
+          "id": 1303275,
+          "title": "Rodebietenravioli met citroen-roomsaus"
+        },
+        {
+          "id": 1302917,
+          "title": "Panlasagne met zalm en broccoli"
+        },
+        {
+          "id": 1302915,
+          "title": "Eenpansorzo met pastinaak, kip en peer"
+        }
+      ]
+    }
+  }
+}

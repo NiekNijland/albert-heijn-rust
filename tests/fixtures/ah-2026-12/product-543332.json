@@ -1,0 +1,245 @@
+{
+  "data": {
+    "product": {
+      "id": 543332,
+      "hqId": 697661,
+      "title": "AH Scharrel kipfilet naturel",
+      "brand": "AH",
+      "category": "Vleeswaren/Kipfilet en kalkoenfilet (voorverpakt)",
+      "summary": "Gebraden kipfilet is zacht en mild van smaak.",
+      "highlights": [
+        "Na kruiding wordt de kipfilet gekookt en vervolgens gebraden. Door het braden krijgt de kipfilet een heerlijke braadsmaak",
+        "Lekker op een meergranen broodje met komkommer en mangochutney",
+        "Prijsfavorieten: topkwaliteit en altijd laaggeprijsd"
+      ],
+      "highlight": null,
+      "additionalInformation": null,
+      "icons": [
+        "PRICE_FAVORITE",
+        "NUTRISCORE_C",
+        "AVAILABLE_IN_STORE"
+      ],
+      "salesUnitSize": "150 g",
+      "webPath": "/producten/product/wi543332/ah-scharrel-kipfilet-naturel",
+      "ageCheck": false,
+      "privateLabel": true,
+      "isSponsored": null,
+      "isSample": false,
+      "minBestBeforeDays": 7,
+      "isDeactivated": false,
+      "isMedicine": false,
+      "isMedicalDevice": false,
+      "shopType": "AH",
+      "priceV2": {
+        "now": {
+          "amount": 2.49,
+          "formattedV2": "€2.49"
+        },
+        "was": {
+          "amount": 2.49
+        },
+        "unitInfo": {
+          "description": "KG",
+          "price": {
+            "amount": 16.6,
+            "formattedV2": "€16.60"
+          }
+        },
+        "discount": null,
+        "promotionLabel": null
+      },
+      "availability": {
+        "isOrderable": true,
+        "isVisible": true,
+        "availabilityLabel": null,
+        "maxUnits": null,
+        "online": {
+          "status": "AVAILABLE"
+        },
+        "offline": {
+          "status": "AVAILABLE"
+        },
+        "unavailableForOrder": null
+      },
+      "imagePack": [
+        {
+          "small": {
+            "url": "https://static.ah.nl/dam/product/AHI_5f62747657432d52512d7168544d6f69555035463851?revLabel=1&rendition=200x200_WEBP&fileType=binary",
+            "width": 200,
+            "height": 200
+          },
+          "medium": {
+            "url": "https://static.ah.nl/dam/product/AHI_5f62747657432d52512d7168544d6f69555035463851?revLabel=1&rendition=400x400_WEBP&fileType=binary",
+            "width": 400,
+            "height": 400
+          },
+          "large": {
+            "url": "https://static.ah.nl/dam/product/AHI_5f62747657432d52512d7168544d6f69555035463851?revLabel=1&rendition=800x800_WEBP&fileType=binary",
+            "width": 800,
+            "height": 800
+          }
+        }
+      ],
+      "taxonomyPath": [
+        {
+          "id": 5481,
+          "name": "Vleeswaren",
+          "slugifiedName": "vleeswaren",
+          "active": true
+        },
+        {
+          "id": 19945,
+          "name": "Vleeswaren voorverpakt",
+          "slugifiedName": "vleeswaren-voorverpakt",
+          "active": true
+        },
+        {
+          "id": 19948,
+          "name": "Kipfilet en kalkoenfilet (voorverpakt)",
+          "slugifiedName": "kipfilet-en-kalkoenfilet-voorverpakt",
+          "active": true
+        }
+      ],
+      "tradeItem": {
+        "gtin": "08718907716802",
+        "gln": "8710765271257",
+        "contents": {
+          "netContents": [
+            "150.0 Gram"
+          ],
+          "servingSize": "13 gram",
+          "drainedWeight": null,
+          "servingsPerPackage": "12.0",
+          "statement": null,
+          "eMark": true
+        },
+        "ingredients": {
+          "statement": "Ingrediënten: 86% kippenvlees, water, zuurteregelaar (kaliumlactaat [E326], kaliumacetaten [E261]), zout, natuurlijk aroma, stabilisator (difosfaten [E450], carrageen [E407]), dextrose, kaliumchloride (dieetzout), aroma, suiker, witte peper, antioxidant (natriumascorbaat [E301]), conserveermiddel (natriumnitriet [E250]), rookaroma.\nWaarvan toegevoegde suikers 1.2g per 100 gram en waarvan toegevoegd zout 1.75g per 100 gram",
+          "nonfoodIngredientStatement": null,
+          "allergens": {
+            "list": null,
+            "contains": null,
+            "mayContain": null,
+            "freeFrom": [
+              "Schaaldieren",
+              "Eieren",
+              "Vis",
+              "Melk",
+              "Pinda's",
+              "Sesamzaad",
+              "Sulfieten",
+              "Glutenbevattende Granen",
+              "Soja",
+              "Selderij",
+              "Mosterd",
+              "Gerst",
+              "Khorasan",
+              "Haver",
+              "Spelt",
+              "Lactose",
+              "Lupine",
+              "Rogge",
+              "Amandel",
+              "Cashewnoot",
+              "Hazelnoot",
+              "Macadamianoot",
+              "Pecannoot",
+              "Paranoot",
+              "Pistachenoot",
+              "Walnoot",
+              "Weekdieren",
+              "Tarwe"
+            ]
+          }
+        },
+        "nutritions": [
+          {
+            "basisQuantity": "100.0 Gram",
+            "basisQuantityDescription": "13 gram",
+            "servingSize": "100.0 Gram",
+            "servingSizeDescription": "13 gram",
+            "preparationState": "Onbereide",
+            "dailyValueIntakeReference": "Referentie-inname van een gemiddelde volwassene is 8400 kJ / 2000 kcal",
+            "nutrients": [
+              {
+                "type": "ENER-",
+                "name": "Energie",
+                "value": "538.0 kJ (128.0 kcal)",
+                "superscript": null,
+                "dailyValue": null
+              },
+              {
+                "type": "FAT",
+                "name": "Vet",
+                "value": "4.5 g",
+                "superscript": null,
+                "dailyValue": null
+              },
+              {
+                "type": "FASAT",
+                "name": "waarvan verzadigd",
+                "value": "1.4 g",
+                "superscript": null,
+                "dailyValue": null
+              },
+              {
+                "type": "X_FUNS",
+                "name": "waarvan onverzadigd",
+                "value": "3.1 g",
+                "superscript": null,
+                "dailyValue": null
+              },
+              {
+                "type": "CHOAVL",
+                "name": "Koolhydraten",
+                "value": "2.7 g",
+                "superscript": null,
+                "dailyValue": null
+              },
+              {
+                "type": "SUGAR-",
+                "name": "waarvan suikers",
+                "value": "1.2 g",
+                "superscript": null,
+                "dailyValue": null
+              },
+              {
+                "type": "FIBTG",
+                "name": "Voedingsvezel",
+                "value": "0.3 g",
+                "superscript": null,
+                "dailyValue": null
+              },
+              {
+                "type": "PRO-",
+                "name": "Eiwitten",
+                "value": "19.0 g",
+                "superscript": null,
+                "dailyValue": null
+              },
+              {
+                "type": "SALTEQ",
+                "name": "Zout",
+                "value": "1.8 g",
+                "superscript": null,
+                "dailyValue": null
+              }
+            ]
+          }
+        ],
+        "storage": {
+          "lifeSpan": []
+        },
+        "origin": null,
+        "usage": null,
+        "contact": {
+          "name": "Albert Heijn B.V.",
+          "address": "Provincialeweg 11, 1506 MA ZAANDAM, Nederland"
+        },
+        "marketing": {
+          "description": "Gebraden kipfilet is zacht en mild van smaak."
+        }
+      }
+    }
+  }
+}

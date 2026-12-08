@@ -1,0 +1,217 @@
+{
+  "id": 129400,
+  "title": "AH Avocado eetrijp",
+  "priceCents": 319,
+  "previousPriceCents": 319,
+  "unit": "2 stuks",
+  "imageUrl": "https://static.ah.nl/dam/product/AHI_43545239393339323834?revLabel=1&rendition=800x800_WEBP&fileType=binary",
+  "brand": "AH",
+  "category": "Groente, aardappelen",
+  "nutriScore": "A",
+  "isBonus": false,
+  "bonusDescription": null,
+  "availableOnline": true,
+  "isOrderable": true,
+  "isSponsored": false,
+  "ageRestricted": false,
+  "description": "Avocado is een zachte en romige vrucht. Lekker in een salade of\n\t\t\t\t  op brood. Avocado is het hoofdingredient voor het maken van verse guacamole.",
+  "tradeItem": {
+    "gtin": "08710400388142",
+    "gln": "8722800000012",
+    "contents": {
+      "netContents": [
+        "2.0 Stuks"
+      ],
+      "servingSize": "1 stuk(s)",
+      "drainedWeight": null,
+      "servingsPerPackage": null,
+      "statement": null,
+      "eMark": false
+    },
+    "ingredients": {
+      "statement": "Ingrediënten: \nWaarvan toegevoegde suikers 0.00g per 100 gram en waarvan toegevoegd zout 0.00g per 100 gram",
+      "nonfoodIngredientStatement": null,
+      "allergens": {
+        "list": null,
+        "contains": null,
+        "mayContain": null,
+        "freeFrom": [
+          "Schaaldieren",
+          "Eieren",
+          "Vis",
+          "Melk",
+          "Pinda's",
+          "Sesamzaad",
+          "Sulfieten",
+          "Glutenbevattende Granen",
+          "Soja",
+          "Selderij",
+          "Mosterd",
+          "Gerst",
+          "Khorasan",
+          "Haver",
+          "Spelt",
+          "Lactose",
+          "Lupine",
+          "Rogge",
+          "Amandel",
+          "Cashewnoot",
+          "Hazelnoot",
+          "Macadamianoot",
+          "Pecannoot",
+          "Paranoot",
+          "Pistachenoot",
+          "Walnoot",
+          "Weekdieren",
+          "Tarwe"
+        ]
+      }
+    },
+    "nutritions": [
+      {
+        "basisQuantity": "100.0 Gram",
+        "basisQuantityDescription": "1 stuk(s)",
+        "servingSize": "100.0 Gram",
+        "servingSizeDescription": "1 stuk(s)",
+        "preparationState": "Onbereide",
+        "dailyValueIntakeReference": "Referentie-inname van een gemiddelde volwassene is 8400 kJ / 2000 kcal",
+        "nutrients": [
+          {
+            "type": "ENER-",
+            "name": "Energie",
+            "value": "755.0 kJ (183.0 kcal)",
+            "superscript": null,
+            "dailyValue": null
+          },
+          {
+            "type": "FAT",
+            "name": "Vet",
+            "value": "18.0 g",
+            "superscript": null,
+            "dailyValue": null
+          },
+          {
+            "type": "FASAT",
+            "name": "waarvan verzadigd",
+            "value": "2.1 g",
+            "superscript": null,
+            "dailyValue": null
+          },
+          {
+            "type": "X_FUNS",
+            "name": "waarvan onverzadigd",
+            "value": "15.0 g",
+            "superscript": null,
+            "dailyValue": null
+          },
+          {
+            "type": "CHOAVL",
+            "name": "Koolhydraten",
+            "value": "1.8 g",
+            "superscript": null,
+            "dailyValue": null
+          },
+          {
+            "type": "SUGAR-",
+            "name": "waarvan suikers",
+            "value": "0.5 g",
+            "superscript": null,
+            "dailyValue": null
+          },
+          {
+            "type": "FIBTG",
+            "name": "Voedingsvezel",
+            "value": "3.1 g",
+            "superscript": null,
+            "dailyValue": null
+          },
+          {
+            "type": "PRO-",
+            "name": "Eiwitten",
+            "value": "2.0 g",
+            "superscript": null,
+            "dailyValue": null
+          },
+          {
+            "type": "SALTEQ",
+            "name": "Zout",
+            "value": "0.03 g",
+            "superscript": null,
+            "dailyValue": null
+          },
+          {
+            "type": "VITB6-",
+            "name": "Vitamine B6 / Pyridoxine",
+            "value": "0.32 mg",
+            "superscript": null,
+            "dailyValue": "22.0%"
+          },
+          {
+            "type": "VITE-",
+            "name": "Vitamine E",
+            "value": "2.7 mg",
+            "superscript": null,
+            "dailyValue": "22.0%"
+          },
+          {
+            "type": "VITK",
+            "name": "Vitamine K",
+            "value": "21.0 µg",
+            "superscript": null,
+            "dailyValue": "28.0%"
+          },
+          {
+            "type": "CU",
+            "name": "Koper",
+            "value": "0.3 mg",
+            "superscript": null,
+            "dailyValue": "30.0%"
+          },
+          {
+            "type": "K",
+            "name": "Kalium/Potassium",
+            "value": "429.0 mg",
+            "superscript": null,
+            "dailyValue": "21.0%"
+          }
+        ]
+      }
+    ],
+    "storage": {
+      "lifeSpan": []
+    },
+    "origin": {
+      "provenance": [
+        "Klasse: 1",
+        "#Maand;\tOorsprong",
+        "#Januari;\tChili / Colombia / Marokko / Spanje",
+        "#Februari;\tChili / Colombia / Marokko / Spanje",
+        "#Maart;\tChili / Colombia / Marokko / Spanje",
+        "#April;\tColombia / Peru / Spanje / Zuid-Afrika",
+        "#Mei;\tColombia / Peru / Zuid-Afrika",
+        "#Juni;\tColombia / Peru / Zuid-Afrika",
+        "#Juli;\tColombia / Peru / Zuid-Afrika",
+        "#Augustus;\tColombia / Peru / Zuid-Afrika",
+        "#September;\tColombia / Peru / Zuid-Afrika",
+        "#Oktober;\tChili / Colombia / Zuid-Afrika",
+        "#November;\tChili / Colombia / Zuid-Afrika",
+        "#December;\tChili / Colombia / Zuid-Afrika",
+        "Het land van oorsprong kan door onvoorziene omstandigheden afwijken van deze kalender."
+      ]
+    },
+    "usage": {
+      "ageDescription": null,
+      "servingSuggestion": "",
+      "precautions": null
+    },
+    "contact": {
+      "name": "Verpakt voor: Albert Heijn B.V.",
+      "address": "Provincialeweg 11, 1506 MA ZAANDAM, Nederland"
+    },
+    "marketing": {
+      "description": null
+    }
+  },
+  "url": "https://www.ah.nl/producten/product/wi129400",
+  "currency": "EUR"
+}

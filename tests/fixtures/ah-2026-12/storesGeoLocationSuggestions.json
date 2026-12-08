@@ -1,0 +1,116 @@
+{
+  "data": {
+    "storesGeoLocationSuggestions": [
+      {
+        "description": "Utrecht, Netherlands",
+        "match": {
+          "position": 0,
+          "length": 7
+        },
+        "geoLocation": {
+          "latitude": 52.09192549999999,
+          "longitude": 5.1229572
+        }
+      },
+      {
+        "description": "Utrechtse Heuvelrug, Netherlands",
+        "match": {
+          "position": 0,
+          "length": 7
+        },
+        "geoLocation": {
+          "latitude": 52.0480168,
+          "longitude": 5.3662787
+        }
+      },
+      {
+        "description": "Elst, Netherlands",
+        "match": {
+          "position": 0,
+          "length": 4
+        },
+        "geoLocation": {
+          "latitude": 51.98653909999999,
+          "longitude": 5.5003613
+        }
+      },
+      {
+        "description": "Zuid-West, Utrecht, Netherlands",
+        "match": {
+          "position": 0,
+          "length": 9
+        },
+        "geoLocation": {
+          "latitude": 52.07758639999999,
+          "longitude": 5.114332
+        }
+      },
+      {
+        "description": "Oost, Utrecht, Netherlands",
+        "match": {
+          "position": 0,
+          "length": 4
+        },
+        "geoLocation": {
+          "latitude": 52.08250409999999,
+          "longitude": 5.1405216
+        }
+      },
+      {
+        "description": "Utrechtsestraat, Amsterdam, Netherlands",
+        "match": {
+          "position": 0,
+          "length": 7
+        },
+        "geoLocation": {
+          "latitude": 52.363565,
+          "longitude": 4.8984019
+        }
+      },
+      {
+        "description": "Utrechtsebrug, Amsterdam, Netherlands",
+        "match": {
+          "position": 0,
+          "length": 7
+        },
+        "geoLocation": {
+          "latitude": 52.3394728,
+          "longitude": 4.9086986
+        }
+      },
+      {
+        "description": "Utrechtseweg, Amersfoort, Netherlands",
+        "match": {
+          "position": 0,
+          "length": 7
+        },
+        "geoLocation": {
+          "latitude": 52.1412618,
+          "longitude": 5.3590674
+        }
+      },
+      {
+        "description": "Utrechtseweg, Oosterbeek, Netherlands",
+        "match": {
+          "position": 0,
+          "length": 7
+        },
+        "geoLocation": {
+          "latitude": 51.9876705,
+          "longitude": 5.8403168
+        }
+      },
+      {
+        "description": "Utrechtseweg, Zeist, Netherlands",
+        "match": {
+          "position": 0,
+          "length": 7
+        },
+        "geoLocation": {
+          "latitude": 52.0907436,
+          "longitude": 5.2257864
+        }
+      }
+    ]
+  }
+}

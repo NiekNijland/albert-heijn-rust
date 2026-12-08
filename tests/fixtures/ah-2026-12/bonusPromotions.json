@@ -1,0 +1,1207 @@
+{
+  "data": {
+    "bonusPromotions": [
+      {
+        "id": "FREE5026_A",
+        "hqId": null,
+        "title": "Arla Cultura, Arla Protein en Lurpak: gratis bezorging bij 11 euro",
+        "subtitle": null,
+        "segmentType": "AH",
+        "promotionType": "INCENTIVE",
+        "exampleText": "hele week",
+        "extraDescriptions": [
+          "Niet geldig in combinatie met een bezorgbundel."
+        ],
+        "productCount": 20,
+        "category": "Zuivel, eieren",
+        "periodStart": "2026-12-07",
+        "periodEnd": "2026-12-13",
+        "periodDescription": "",
+        "storeOnly": false,
+        "webPath": "/bonus/groep/FREE5026_A",
+        "singleProductPromotion": false,
+        "price": null,
+        "images": [
+          {
+            "url": "https://static.ah.nl/mam/bonus/COMBIBEELD_INC-FREE5026_A_AH_NL_WK50_ARLA?rendition=200px&fileType=binary&version=31tvFJlZhxeB32IePKU1bo54TEZnu1hrkUjDF0SP-5U",
+            "title": "Arla Cultura, Arla Protein en Lurpak: gratis bezorging bij 11 euro",
+            "width": 200,
+            "height": 200
+          },
+          {
+            "url": "https://static.ah.nl/mam/bonus/COMBIBEELD_INC-FREE5026_A_AH_NL_WK50_ARLA?rendition=708px&fileType=binary&version=31tvFJlZhxeB32IePKU1bo54TEZnu1hrkUjDF0SP-5U",
+            "title": "Arla Cultura, Arla Protein en Lurpak: gratis bezorging bij 11 euro",
+            "width": 708,
+            "height": 708
+          }
+        ],
+        "legacyBonusMechanism": null,
+        "productIds": [
+          172761,
+          493103,
+          448362,
+          474603,
+          395071,
+          448811,
+          415701,
+          172762,
+          585902,
+          595148,
+          585900,
+          585901,
+          606043,
+          606041,
+          548039,
+          401927,
+          606042,
+          585871,
+          548040,
+          437620
+        ],
+        "promotionLabels": [
+          {
+            "topText": "gratis",
+            "centerText": "bezorging",
+            "bottomText": "bij 11 euro"
+          }
+        ]
+      },
+      {
+        "id": "821736",
+        "hqId": 205541,
+        "title": "Alle Hak in potten en pakken",
+        "subtitle": null,
+        "segmentType": "AH",
+        "promotionType": "NATIONAL",
+        "exampleText": null,
+        "extraDescriptions": [],
+        "productCount": 73,
+        "category": "Groente, aardappelen",
+        "periodStart": "2026-12-07",
+        "periodEnd": "2026-12-13",
+        "periodDescription": "",
+        "storeOnly": false,
+        "webPath": "/bonus/groep/821736",
+        "singleProductPromotion": false,
+        "price": null,
+        "images": [
+          {
+            "url": "https://static.ah.nl/mam/bonus/COMBIBEELD_205541_AH_NL_WK50_ALLE_HAK_IN_POTTEN_EN_PAKKEN?rendition=200px&fileType=binary&version=LhCjGvbeRBO4KFzjsmi7hNlToCiOgjNA4oLb6r1oxcc",
+            "title": "Alle Hak in potten en pakken",
+            "width": 200,
+            "height": 200
+          },
+          {
+            "url": "https://static.ah.nl/mam/bonus/COMBIBEELD_205541_AH_NL_WK50_ALLE_HAK_IN_POTTEN_EN_PAKKEN?rendition=708px&fileType=binary&version=LhCjGvbeRBO4KFzjsmi7hNlToCiOgjNA4oLb6r1oxcc",
+            "title": "Alle Hak in potten en pakken",
+            "width": 708,
+            "height": 708
+          }
+        ],
+        "legacyBonusMechanism": null,
+        "productIds": [
+          189671,
+          202196,
+          207330,
+          207534,
+          195106,
+          201909,
+          233988,
+          195105,
+          365961,
+          195104,
+          195102,
+          189672,
+          202208,
+          207507,
+          365960,
+          569511,
+          207338,
+          583722,
+          161402,
+          212137,
+          569513,
+          195103,
+          207339,
+          202209,
+          583840,
+          414036,
+          117039,
+          212136,
+          213922,
+          203286,
+          201908,
+          583841,
+          190832,
+          189666,
+          569515,
+          203284,
+          207533,
+          189674,
+          216288,
+          203285,
+          365959,
+          203282,
+          201910,
+          207337,
+          207532,
+          213919,
+          202197,
+          202207,
+          202198,
+          569516,
+          623976,
+          203283,
+          202195,
+          207336,
+          203287,
+          213920,
+          202199,
+          624561,
+          624566,
+          435897,
+          435902,
+          212138,
+          233982,
+          624560,
+          624567,
+          435898,
+          628500,
+          207527,
+          624568,
+          213921,
+          569510,
+          569512,
+          606067
+        ],
+        "promotionLabels": [
+          {
+            "topText": "2+2",
+            "centerText": null,
+            "bottomText": "gratis"
+          }
+        ]
+      },
+      {
+        "id": "830257",
+        "hqId": 211571,
+        "title": "Care kerstartikelen",
+        "subtitle": null,
+        "segmentType": "FESTIVE_FAVOURITE",
+        "promotionType": "NATIONAL",
+        "exampleText": null,
+        "extraDescriptions": [],
+        "productCount": 31,
+        "category": "Drogisterij",
+        "periodStart": "2026-11-23",
+        "periodEnd": "2026-12-27",
+        "periodDescription": "",
+        "storeOnly": false,
+        "webPath": "/bonus/groep/830257",
+        "singleProductPromotion": false,
+        "price": null,
+        "images": [
+          {
+            "url": "https://static.ah.nl/mam/bonus/COMBIBEELD_211571_AH_NL_WK48_CARE_KERSTARTIKELEN?rendition=200px&fileType=binary&version=_S96uxZ9hx9uKHqCp47I2Fap0FPUIq_iSq9o2A8WG3s",
+            "title": "Care kerstartikelen",
+            "width": 200,
+            "height": 200
+          },
+          {
+            "url": "https://static.ah.nl/mam/bonus/COMBIBEELD_211571_AH_NL_WK48_CARE_KERSTARTIKELEN?rendition=708px&fileType=binary&version=_S96uxZ9hx9uKHqCp47I2Fap0FPUIq_iSq9o2A8WG3s",
+            "title": "Care kerstartikelen",
+            "width": 708,
+            "height": 708
+          }
+        ],
+        "legacyBonusMechanism": null,
+        "productIds": [
+          628652,
+          628651,
+          628654,
+          628692,
+          628660,
+          628691,
+          628655,
+          628641,
+          628688,
+          628653,
+          628685,
+          628649,
+          628642,
+          628647,
+          628659,
+          629193,
+          628650,
+          628693,
+          628687,
+          628690,
+          629215,
+          629194,
+          628648,
+          629213,
+          628656,
+          628657,
+          628658,
+          628661,
+          628662,
+          628686,
+          628689
+        ],
+        "promotionLabels": [
+          {
+            "topText": "Feestfavoriet",
+            "centerText": null,
+            "bottomText": null
+          }
+        ]
+      },
+      {
+        "id": "-22902",
+        "hqId": null,
+        "title": "OP=OP",
+        "subtitle": "Let op: kies eerst een bestelmoment om te zien of we voor jouw bezorglocatie nog voorraad hebben.",
+        "segmentType": "AH_ONLINE_ONLY",
+        "promotionType": "AHONLINE",
+        "exampleText": "Bijv. Steamed dumplings japchae",
+        "extraDescriptions": [],
+        "productCount": 22,
+        "category": "Extra online aanbiedingen",
+        "periodStart": "2026-12-07",
+        "periodEnd": "2026-12-13",
+        "periodDescription": "",
+        "storeOnly": false,
+        "webPath": "/bonus/groep/-22902",
+        "singleProductPromotion": false,
+        "price": {
+          "now": {
+            "amount": 2.99
+          },
+          "was": {
+            "amount": 3.99
+          },
+          "label": null
+        },
+        "images": [
+          {
+            "url": "https://static.ah.nl/mam/bonus/COMBIBEELD_OO-22902_AH_NL_WK50_OPISOP?rendition=200px&fileType=binary&version=6u-dFrW4oDf3QkH4eGqI1EgLUFrM4TCSoeXjrZPPwi4",
+            "title": "OP=OP",
+            "width": 200,
+            "height": 200
+          },
+          {
+            "url": "https://static.ah.nl/mam/bonus/COMBIBEELD_OO-22902_AH_NL_WK50_OPISOP?rendition=708px&fileType=binary&version=6u-dFrW4oDf3QkH4eGqI1EgLUFrM4TCSoeXjrZPPwi4",
+            "title": "OP=OP",
+            "width": 708,
+            "height": 708
+          }
+        ],
+        "legacyBonusMechanism": null,
+        "productIds": [
+          381434,
+          585071,
+          596849,
+          537092,
+          136126,
+          599736,
+          621150,
+          621151,
+          621153,
+          621152,
+          194766,
+          497270,
+          571497,
+          621142,
+          621143,
+          621144,
+          621145,
+          621146,
+          621147,
+          621149,
+          623457,
+          479667
+        ],
+        "promotionLabels": [
+          {
+            "topText": "Bonus",
+            "centerText": null,
+            "bottomText": null
+          }
+        ]
+      },
+      {
+        "id": "-22707",
+        "hqId": null,
+        "title": "Weekenddeal Rioja",
+        "subtitle": null,
+        "segmentType": "GALL_ONLINE_ONLY",
+        "promotionType": "GALL",
+        "exampleText": null,
+        "extraDescriptions": [],
+        "productCount": 5,
+        "category": "Bier, wijn, aperitieven",
+        "periodStart": "2026-12-10",
+        "periodEnd": "2026-12-13",
+        "periodDescription": "vanaf 10 dec",
+        "storeOnly": false,
+        "webPath": "/bonus/groep/-22707",
+        "singleProductPromotion": false,
+        "price": {
+          "now": {
+            "amount": 9.98
+          },
+          "was": {
+            "amount": 13.3
+          },
+          "label": null
+        },
+        "images": [
+          {
+            "url": "https://static.ah.nl/mam/bonus/COMBIBEELD_OO-22707_GALL_NL_WK50_WEEKENDDEAL_RIOJA?rendition=200px&fileType=binary&version=6IG3goVwU4jgfYaQghwAcpWnNxM0_MUdqDJZfS4rim8",
+            "title": "Weekenddeal Rioja",
+            "width": 200,
+            "height": 200
+          },
+          {
+            "url": "https://static.ah.nl/mam/bonus/COMBIBEELD_OO-22707_GALL_NL_WK50_WEEKENDDEAL_RIOJA?rendition=708px&fileType=binary&version=6IG3goVwU4jgfYaQghwAcpWnNxM0_MUdqDJZfS4rim8",
+            "title": "Weekenddeal Rioja",
+            "width": 708,
+            "height": 708
+          }
+        ],
+        "legacyBonusMechanism": null,
+        "productIds": [
+          169521,
+          370859,
+          468846,
+          576665,
+          550844
+        ],
+        "promotionLabels": [
+          {
+            "topText": "2e",
+            "centerText": null,
+            "bottomText": "halve prijs"
+          }
+        ]
+      },
+      {
+        "id": "-22728",
+        "hqId": null,
+        "title": "La Palma",
+        "subtitle": null,
+        "segmentType": "GALL_CUSTOMER_CARD",
+        "promotionType": "GALLCARD",
+        "exampleText": null,
+        "extraDescriptions": [],
+        "productCount": 2,
+        "category": "Bier, wijn, aperitieven",
+        "periodStart": "2026-11-30",
+        "periodEnd": "2026-12-13",
+        "periodDescription": "",
+        "storeOnly": false,
+        "webPath": "/bonus/groep/-22728",
+        "singleProductPromotion": false,
+        "price": {
+          "now": {
+            "amount": 5.79
+          },
+          "was": {
+            "amount": 7.29
+          },
+          "label": null
+        },
+        "images": [
+          {
+            "url": "https://static.ah.nl/mam/bonus/COMBIBEELD_OO-22728_GALL_NL_WK49_LA_PALMA?rendition=200px&fileType=binary&version=dEwzMv9CRtIILZfOBX0fIs7M4MgGENVnaJOOc_CHTyA",
+            "title": "La Palma",
+            "width": 200,
+            "height": 200
+          },
+          {
+            "url": "https://static.ah.nl/mam/bonus/COMBIBEELD_OO-22728_GALL_NL_WK49_LA_PALMA?rendition=708px&fileType=binary&version=dEwzMv9CRtIILZfOBX0fIs7M4MgGENVnaJOOc_CHTyA",
+            "title": "La Palma",
+            "width": 708,
+            "height": 708
+          }
+        ],
+        "legacyBonusMechanism": null,
+        "productIds": [
+          93767,
+          93766
+        ],
+        "promotionLabels": [
+          {
+            "topText": "voor",
+            "centerText": null,
+            "bottomText": "5.79"
+          }
+        ]
+      },
+      {
+        "id": "-22702",
+        "hqId": null,
+        "title": "Therme, Sebamed en Dermolin",
+        "subtitle": null,
+        "segmentType": "ETOS",
+        "promotionType": "ETOS",
+        "exampleText": null,
+        "extraDescriptions": [],
+        "productCount": 9,
+        "category": "Care & Baby",
+        "periodStart": "2026-11-30",
+        "periodEnd": "2026-12-13",
+        "periodDescription": "",
+        "storeOnly": false,
+        "webPath": "/bonus/groep/-22702",
+        "singleProductPromotion": false,
+        "price": {
+          "now": {
+            "amount": 9.99
+          },
+          "was": {
+            "amount": 19.98
+          },
+          "label": null
+        },
+        "images": [
+          {
+            "url": "https://static.ah.nl/mam/bonus/COMBIBEELD_OO-22702_ETOS_NL_WK49_THERME_SEBAMED_EN_DERMOLIN?rendition=200px&fileType=binary&version=Bzzw48AeTPe22qhZMsYShqxKmdez5ZXEv0cp423kock",
+            "title": "Therme, Sebamed en Dermolin",
+            "width": 200,
+            "height": 200
+          },
+          {
+            "url": "https://static.ah.nl/mam/bonus/COMBIBEELD_OO-22702_ETOS_NL_WK49_THERME_SEBAMED_EN_DERMOLIN?rendition=708px&fileType=binary&version=Bzzw48AeTPe22qhZMsYShqxKmdez5ZXEv0cp423kock",
+            "title": "Therme, Sebamed en Dermolin",
+            "width": 708,
+            "height": 708
+          }
+        ],
+        "legacyBonusMechanism": null,
+        "productIds": [
+          411058,
+          175880,
+          213255,
+          172173,
+          71847,
+          418018,
+          531239,
+          575357,
+          176284
+        ],
+        "promotionLabels": [
+          {
+            "topText": "1+1",
+            "centerText": null,
+            "bottomText": "gratis"
+          }
+        ]
+      },
+      {
+        "id": "FREE5026_V",
+        "hqId": null,
+        "title": "Ah Borrelhapjes: gratis bezorging bij 20 euro",
+        "subtitle": null,
+        "segmentType": "AH",
+        "promotionType": "INCENTIVE",
+        "exampleText": "hele week",
+        "extraDescriptions": [
+          "Niet geldig in combinatie met een bezorgbundel."
+        ],
+        "productCount": 171,
+        "category": "Borrel, chips, snacks",
+        "periodStart": "2026-12-07",
+        "periodEnd": "2026-12-13",
+        "periodDescription": "",
+        "storeOnly": false,
+        "webPath": "/bonus/groep/FREE5026_V",
+        "singleProductPromotion": false,
+        "price": null,
+        "images": [
+          {
+            "url": "https://static.ah.nl/mam/bonus/COMBIBEELD_INC-FREE5026_V_AH_NL_WK50_BORREL?rendition=200px&fileType=binary&version=Bh8RfLLlbk_o-AgQe0BXCAKo2nADpgPiBsPiXjPo-so",
+            "title": "Ah Borrelhapjes: gratis bezorging bij 20 euro",
+            "width": 200,
+            "height": 200
+          },
+          {
+            "url": "https://static.ah.nl/mam/bonus/COMBIBEELD_INC-FREE5026_V_AH_NL_WK50_BORREL?rendition=708px&fileType=binary&version=Bh8RfLLlbk_o-AgQe0BXCAKo2nADpgPiBsPiXjPo-so",
+            "title": "Ah Borrelhapjes: gratis bezorging bij 20 euro",
+            "width": 708,
+            "height": 708
+          }
+        ],
+        "legacyBonusMechanism": null,
+        "productIds": [
+          477910,
+          478021,
+          230456,
+          605034,
+          480505,
+          604890,
+          605074,
+          604924,
+          604923,
+          604925,
+          212501,
+          480501,
+          475277,
+          478022,
+          604928,
+          605035,
+          605178,
+          550427,
+          605180,
+          604921,
+          605088,
+          477907,
+          217336,
+          605147,
+          605095,
+          604893,
+          605129,
+          540552,
+          478023,
+          385086,
+          477909,
+          582406,
+          605277,
+          478024,
+          604922,
+          519240,
+          469992,
+          605092,
+          604891,
+          605094,
+          605073,
+          480506,
+          605149,
+          550422,
+          306507,
+          605278,
+          605181,
+          458893,
+          604892,
+          231699,
+          605185,
+          481864,
+          605125,
+          604961,
+          217337,
+          506124,
+          605109,
+          238915,
+          604898,
+          604926,
+          605183,
+          605192,
+          478026,
+          604950,
+          605132,
+          605110,
+          613168,
+          540516,
+          605111,
+          605093,
+          604927,
+          605124,
+          224073,
+          510281,
+          605179,
+          605148,
+          605145,
+          163817,
+          396969,
+          605080,
+          604960,
+          605177,
+          605182,
+          604978,
+          550424,
+          481866,
+          605086,
+          143823,
+          531821,
+          104460,
+          604959,
+          608531,
+          197926,
+          444965,
+          605078,
+          605079,
+          605186,
+          399957,
+          604896,
+          605085,
+          59684,
+          604951,
+          604958,
+          609069,
+          605096,
+          627586,
+          605127,
+          605146,
+          605097,
+          396970,
+          605396,
+          59691,
+          399967,
+          553499,
+          605130,
+          605188,
+          608429,
+          582407,
+          605144,
+          605131,
+          483440,
+          483442,
+          486573,
+          605122,
+          605114,
+          59708,
+          550419,
+          605090,
+          605191,
+          605393,
+          605117,
+          550420,
+          577130,
+          605087,
+          608428,
+          564300,
+          627595,
+          550421,
+          604894,
+          121127,
+          627587,
+          550428,
+          627578,
+          59705,
+          605077,
+          604965,
+          609178,
+          468264,
+          605098,
+          627597,
+          604963,
+          627618,
+          604964,
+          483411,
+          609090,
+          627557,
+          627588,
+          627619,
+          627594,
+          609091,
+          604962,
+          483439,
+          627590,
+          627620,
+          627622,
+          483441,
+          605061,
+          627621,
+          468265,
+          627558,
+          518895
+        ],
+        "promotionLabels": [
+          {
+            "topText": "gratis",
+            "centerText": "bezorging",
+            "bottomText": "bij 20 euro"
+          }
+        ]
+      },
+      {
+        "id": "FREE5026_C",
+        "hqId": null,
+        "title": "Heinz, De Ruyter en Karvan Cevitam: gratis bezorging bij 12 euro",
+        "subtitle": null,
+        "segmentType": "AH",
+        "promotionType": "INCENTIVE",
+        "exampleText": "hele week",
+        "extraDescriptions": [
+          "Niet geldig in combinatie met een bezorgbundel."
+        ],
+        "productCount": 40,
+        "category": "Ontbijtgranen, beleg",
+        "periodStart": "2026-12-07",
+        "periodEnd": "2026-12-13",
+        "periodDescription": "",
+        "storeOnly": false,
+        "webPath": "/bonus/groep/FREE5026_C",
+        "singleProductPromotion": false,
+        "price": null,
+        "images": [
+          {
+            "url": "https://static.ah.nl/mam/bonus/COMBIBEELD_INC-FREE5026_C_AH_NL_WK50_HEINZ?rendition=200px&fileType=binary&version=5xQ4WEiN3liUKUtgypcod3n-s8I8pgtJckh2om-x9Ts",
+            "title": "Heinz, De Ruyter en Karvan Cevitam: gratis bezorging bij 12 euro",
+            "width": 200,
+            "height": 200
+          },
+          {
+            "url": "https://static.ah.nl/mam/bonus/COMBIBEELD_INC-FREE5026_C_AH_NL_WK50_HEINZ?rendition=708px&fileType=binary&version=5xQ4WEiN3liUKUtgypcod3n-s8I8pgtJckh2om-x9Ts",
+            "title": "Heinz, De Ruyter en Karvan Cevitam: gratis bezorging bij 12 euro",
+            "width": 708,
+            "height": 708
+          }
+        ],
+        "legacyBonusMechanism": null,
+        "productIds": [
+          531001,
+          493645,
+          531003,
+          531004,
+          530992,
+          531002,
+          530991,
+          119017,
+          530995,
+          530997,
+          493644,
+          530993,
+          493642,
+          530998,
+          530999,
+          530994,
+          531000,
+          628055,
+          628061,
+          561872,
+          628059,
+          628058,
+          561873,
+          511071,
+          493651,
+          511072,
+          568309,
+          571405,
+          511073,
+          32937,
+          366747,
+          614415,
+          563638,
+          628060,
+          493652,
+          111389,
+          62618,
+          563637,
+          571403,
+          571404
+        ],
+        "promotionLabels": [
+          {
+            "topText": "gratis",
+            "centerText": "bezorging",
+            "bottomText": "bij 12 euro"
+          }
+        ]
+      },
+      {
+        "id": "FREE5026_F",
+        "hqId": null,
+        "title": "Hertog, Magnum en Ben & Jerry's: gratis bezorging bij 2 stuks",
+        "subtitle": null,
+        "segmentType": "AH",
+        "promotionType": "INCENTIVE",
+        "exampleText": "hele week",
+        "extraDescriptions": [
+          "Niet geldig in combinatie met een bezorgbundel."
+        ],
+        "productCount": 39,
+        "category": "Diepvries",
+        "periodStart": "2026-12-07",
+        "periodEnd": "2026-12-13",
+        "periodDescription": "",
+        "storeOnly": false,
+        "webPath": "/bonus/groep/FREE5026_F",
+        "singleProductPromotion": false,
+        "price": null,
+        "images": [
+          {
+            "url": "https://static.ah.nl/mam/bonus/COMBIBEELD_INC-FREE5026_F_AH_NL_WK50_MAGNUM?rendition=200px&fileType=binary&version=wDh51aN4e3SMBTy8pZQQZ9egCT9d04cnZpcIbFvqikU",
+            "title": "Hertog, Magnum en Ben & Jerry's: gratis bezorging bij 2 stuks",
+            "width": 200,
+            "height": 200
+          },
+          {
+            "url": "https://static.ah.nl/mam/bonus/COMBIBEELD_INC-FREE5026_F_AH_NL_WK50_MAGNUM?rendition=708px&fileType=binary&version=wDh51aN4e3SMBTy8pZQQZ9egCT9d04cnZpcIbFvqikU",
+            "title": "Hertog, Magnum en Ben & Jerry's: gratis bezorging bij 2 stuks",
+            "width": 708,
+            "height": 708
+          }
+        ],
+        "legacyBonusMechanism": null,
+        "productIds": [
+          221697,
+          98976,
+          98975,
+          429647,
+          429644,
+          221726,
+          494036,
+          451441,
+          429645,
+          120016,
+          493731,
+          62150,
+          408103,
+          607089,
+          589912,
+          408093,
+          221728,
+          451163,
+          571960,
+          408121,
+          515695,
+          515681,
+          383241,
+          607077,
+          589899,
+          383211,
+          429593,
+          607075,
+          466515,
+          226544,
+          589904,
+          625227,
+          515686,
+          608098,
+          599329,
+          607087,
+          625223,
+          625224,
+          607088
+        ],
+        "promotionLabels": [
+          {
+            "topText": "gratis",
+            "centerText": "bezorging",
+            "bottomText": "bij 2 stuks"
+          }
+        ]
+      },
+      {
+        "id": "FREE5026_I",
+        "hqId": null,
+        "title": "Dr. Oetker: 3 euro korting op bezorging bij 8 euro",
+        "subtitle": null,
+        "segmentType": "AH",
+        "promotionType": "INCENTIVE",
+        "exampleText": "hele week",
+        "extraDescriptions": [
+          "Niet geldig in combinatie met een bezorgbundel."
+        ],
+        "productCount": 10,
+        "category": "Diepvries",
+        "periodStart": "2026-12-07",
+        "periodEnd": "2026-12-13",
+        "periodDescription": "",
+        "storeOnly": false,
+        "webPath": "/bonus/groep/FREE5026_I",
+        "singleProductPromotion": false,
+        "price": null,
+        "images": [
+          {
+            "url": "https://static.ah.nl/mam/bonus/COMBIBEELD_INC-FREE5026_I_AH_NL_WK50_DROETKER?rendition=200px&fileType=binary&version=GyLl5g5D6CreekxLS8Jf-fEARdcqXr4VbXcPUUH4qaI",
+            "title": "Dr. Oetker: 3 euro korting op bezorging bij 8 euro",
+            "width": 200,
+            "height": 200
+          },
+          {
+            "url": "https://static.ah.nl/mam/bonus/COMBIBEELD_INC-FREE5026_I_AH_NL_WK50_DROETKER?rendition=708px&fileType=binary&version=GyLl5g5D6CreekxLS8Jf-fEARdcqXr4VbXcPUUH4qaI",
+            "title": "Dr. Oetker: 3 euro korting op bezorging bij 8 euro",
+            "width": 708,
+            "height": 708
+          }
+        ],
+        "legacyBonusMechanism": null,
+        "productIds": [
+          628536,
+          628535,
+          628537,
+          579857,
+          579855,
+          561533,
+          607311,
+          561534,
+          607588,
+          628538
+        ],
+        "promotionLabels": [
+          {
+            "topText": "€3",
+            "centerText": null,
+            "bottomText": "bezorgkorting"
+          }
+        ]
+      },
+      {
+        "id": "FREE5026_G",
+        "hqId": null,
+        "title": "Lavazza: gratis bezorging bij 8 euro",
+        "subtitle": null,
+        "segmentType": "AH",
+        "promotionType": "INCENTIVE",
+        "exampleText": "hele week",
+        "extraDescriptions": [
+          "Niet geldig in combinatie met een bezorgbundel."
+        ],
+        "productCount": 21,
+        "category": "Koffie, thee",
+        "periodStart": "2026-12-07",
+        "periodEnd": "2026-12-13",
+        "periodDescription": "",
+        "storeOnly": false,
+        "webPath": "/bonus/groep/FREE5026_G",
+        "singleProductPromotion": false,
+        "price": null,
+        "images": [
+          {
+            "url": "https://static.ah.nl/mam/bonus/COMBIBEELD_INC-FREE5026_G_AH_NL_WK50_LAVAZZA?rendition=200px&fileType=binary&version=iiVMtPcxNpmKagqHb8Lw2tR9rBGk0FmJeCxhNPh6dgE",
+            "title": "Lavazza: gratis bezorging bij 8 euro",
+            "width": 200,
+            "height": 200
+          },
+          {
+            "url": "https://static.ah.nl/mam/bonus/COMBIBEELD_INC-FREE5026_G_AH_NL_WK50_LAVAZZA?rendition=708px&fileType=binary&version=iiVMtPcxNpmKagqHb8Lw2tR9rBGk0FmJeCxhNPh6dgE",
+            "title": "Lavazza: gratis bezorging bij 8 euro",
+            "width": 708,
+            "height": 708
+          }
+        ],
+        "legacyBonusMechanism": null,
+        "productIds": [
+          195689,
+          143412,
+          170164,
+          457333,
+          457334,
+          457335,
+          214701,
+          594254,
+          495574,
+          425976,
+          607528,
+          551450,
+          594255,
+          551439,
+          516397,
+          577691,
+          607529,
+          597647,
+          607530,
+          607531,
+          607532
+        ],
+        "promotionLabels": [
+          {
+            "topText": "gratis",
+            "centerText": "bezorging",
+            "bottomText": "bij 8 euro"
+          }
+        ]
+      },
+      {
+        "id": "FREE5026_H",
+        "hqId": null,
+        "title": "L'Or: 3 euro korting op bezorging bij 12 euro",
+        "subtitle": null,
+        "segmentType": "AH",
+        "promotionType": "INCENTIVE",
+        "exampleText": "hele week",
+        "extraDescriptions": [
+          "Niet geldig in combinatie met een bezorgbundel."
+        ],
+        "productCount": 22,
+        "category": "Koffie, thee",
+        "periodStart": "2026-12-07",
+        "periodEnd": "2026-12-13",
+        "periodDescription": "",
+        "storeOnly": false,
+        "webPath": "/bonus/groep/FREE5026_H",
+        "singleProductPromotion": false,
+        "price": null,
+        "images": [
+          {
+            "url": "https://static.ah.nl/mam/bonus/COMBIBEELD_INC-FREE5026_H_AH_NL_WK50_LOR?rendition=200px&fileType=binary&version=RMKqBGVFwE9dDJQCzUP3PSnKkPcN1jUCnqymZ6e4FiI",
+            "title": "L'Or: 3 euro korting op bezorging bij 12 euro",
+            "width": 200,
+            "height": 200
+          },
+          {
+            "url": "https://static.ah.nl/mam/bonus/COMBIBEELD_INC-FREE5026_H_AH_NL_WK50_LOR?rendition=708px&fileType=binary&version=RMKqBGVFwE9dDJQCzUP3PSnKkPcN1jUCnqymZ6e4FiI",
+            "title": "L'Or: 3 euro korting op bezorging bij 12 euro",
+            "width": 708,
+            "height": 708
+          }
+        ],
+        "legacyBonusMechanism": null,
+        "productIds": [
+          414792,
+          438720,
+          414692,
+          414736,
+          481102,
+          214571,
+          414690,
+          572401,
+          221469,
+          523381,
+          214570,
+          221467,
+          594253,
+          626567,
+          414794,
+          607537,
+          626566,
+          607539,
+          607536,
+          626568,
+          607538,
+          626569
+        ],
+        "promotionLabels": [
+          {
+            "topText": "€3",
+            "centerText": null,
+            "bottomText": "bezorgkorting"
+          }
+        ]
+      },
+      {
+        "id": "FREE5026_B",
+        "hqId": null,
+        "title": "Red Bull: gratis bezorging bij 12 euro",
+        "subtitle": null,
+        "segmentType": "AH",
+        "promotionType": "INCENTIVE",
+        "exampleText": "hele week",
+        "extraDescriptions": [
+          "Niet geldig in combinatie met een bezorgbundel."
+        ],
+        "productCount": 35,
+        "category": "Frisdrank, sappen, water",
+        "periodStart": "2026-12-07",
+        "periodEnd": "2026-12-13",
+        "periodDescription": "",
+        "storeOnly": false,
+        "webPath": "/bonus/groep/FREE5026_B",
+        "singleProductPromotion": false,
+        "price": null,
+        "images": [
+          {
+            "url": "https://static.ah.nl/mam/bonus/COMBIBEELD_INC-FREE5026_B_AH_NL_WK50_REDBULL?rendition=200px&fileType=binary&version=HXfRQelBAvHc_VgabDatapdXuZDCXH2VmwSp5wR_sKk",
+            "title": "Red Bull: gratis bezorging bij 12 euro",
+            "width": 200,
+            "height": 200
+          },
+          {
+            "url": "https://static.ah.nl/mam/bonus/COMBIBEELD_INC-FREE5026_B_AH_NL_WK50_REDBULL?rendition=708px&fileType=binary&version=HXfRQelBAvHc_VgabDatapdXuZDCXH2VmwSp5wR_sKk",
+            "title": "Red Bull: gratis bezorging bij 12 euro",
+            "width": 708,
+            "height": 708
+          }
+        ],
+        "legacyBonusMechanism": null,
+        "productIds": [
+          195842,
+          195821,
+          67881,
+          594036,
+          606873,
+          588065,
+          614035,
+          494478,
+          606876,
+          196194,
+          549745,
+          496862,
+          568193,
+          189331,
+          476617,
+          112749,
+          606871,
+          626909,
+          500257,
+          626911,
+          122021,
+          496861,
+          600295,
+          626914,
+          594037,
+          626913,
+          568328,
+          606875,
+          600293,
+          627040,
+          568329,
+          568330,
+          606877,
+          614037,
+          626910
+        ],
+        "promotionLabels": [
+          {
+            "topText": "gratis",
+            "centerText": "bezorging",
+            "bottomText": "bij 12 euro"
+          }
+        ]
+      },
+      {
+        "id": "FREE5026_D",
+        "hqId": null,
+        "title": "Grolsch 0,0 en Peroni 0,0: gratis bezorging bij 2 stuks",
+        "subtitle": null,
+        "segmentType": "AH",
+        "promotionType": "INCENTIVE",
+        "exampleText": "hele week",
+        "extraDescriptions": [
+          "Niet geldig in combinatie met een bezorgbundel."
+        ],
+        "productCount": 6,
+        "category": "Bier, wijn, aperitieven",
+        "periodStart": "2026-12-07",
+        "periodEnd": "2026-12-13",
+        "periodDescription": "",
+        "storeOnly": false,
+        "webPath": "/bonus/groep/FREE5026_D",
+        "singleProductPromotion": false,
+        "price": null,
+        "images": [
+          {
+            "url": "https://static.ah.nl/mam/bonus/COMBIBEELD_INC-FREE5026_D_AH_NL_WK50_PERONI?rendition=200px&fileType=binary&version=YQ79cndcFeyOocA4R7zv7sr5Vq8x4yLojOhHQyPKnZc",
+            "title": "Grolsch 0,0 en Peroni 0,0: gratis bezorging bij 2 stuks",
+            "width": 200,
+            "height": 200
+          },
+          {
+            "url": "https://static.ah.nl/mam/bonus/COMBIBEELD_INC-FREE5026_D_AH_NL_WK50_PERONI?rendition=708px&fileType=binary&version=YQ79cndcFeyOocA4R7zv7sr5Vq8x4yLojOhHQyPKnZc",
+            "title": "Grolsch 0,0 en Peroni 0,0: gratis bezorging bij 2 stuks",
+            "width": 708,
+            "height": 708
+          }
+        ],
+        "legacyBonusMechanism": null,
+        "productIds": [
+          238802,
+          571805,
+          484710,
+          409170,
+          238803,
+          421182
+        ],
+        "promotionLabels": [
+          {
+            "topText": "gratis",
+            "centerText": "bezorging",
+            "bottomText": "bij 2 stuks"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "data": {
+    "storesSearch": {
+      "pageInfo": {
+        "total": 1097,
+        "hasNextPage": true
+      },
+      "result": [
+        {
+          "id": 1078,
+          "name": "Utrecht Nachtegaalstraat",
+          "distance": 572,
+          "address": {
+            "city": "Utrecht",
+            "postalCode": "3581AD"
+          }
+        },
+        {
+          "id": 5620,
+          "name": "Utrecht Vredenburgplein",
+          "distance": 578,
+          "address": {
+            "city": "Utrecht",
+            "postalCode": "3511WH"
+          }
+        }
+      ]
+    }
+  }
+}

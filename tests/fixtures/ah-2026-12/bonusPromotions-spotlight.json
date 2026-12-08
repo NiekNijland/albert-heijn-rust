@@ -1,0 +1,86 @@
+{
+  "data": {
+    "bonusPromotions": [
+      {
+        "id": "821277",
+        "title": "Alle AH Pancakes en pannenkoeken 8 stuks",
+        "promotionType": "NATIONAL",
+        "periodStart": "2026-12-07",
+        "periodEnd": "2026-12-13",
+        "productCount": 6
+      },
+      {
+        "id": "821732",
+        "title": "AH Gemengd gehakt 500 gram",
+        "promotionType": "NATIONAL",
+        "periodStart": "2026-12-07",
+        "periodEnd": "2026-12-13",
+        "productCount": 1
+      },
+      {
+        "id": "832486",
+        "title": "Eru naturel 200 gram",
+        "promotionType": "NATIONAL",
+        "periodStart": "2026-12-07",
+        "periodEnd": "2026-12-13",
+        "productCount": 1
+      },
+      {
+        "id": "822196",
+        "title": "AH Bakkersbrood Les Pains Boulogne heel",
+        "promotionType": "NATIONAL",
+        "periodStart": "2026-12-07",
+        "periodEnd": "2026-12-13",
+        "productCount": 2
+      },
+      {
+        "id": "821295",
+        "title": "Alle Honig droge mixen",
+        "promotionType": "NATIONAL",
+        "periodStart": "2026-12-07",
+        "periodEnd": "2026-12-13",
+        "productCount": 44
+      },
+      {
+        "id": "826757",
+        "title": "Alle A-merk zoet broodbeleg en pindakaas*",
+        "promotionType": "NATIONAL",
+        "periodStart": "2026-12-07",
+        "periodEnd": "2026-12-13",
+        "productCount": 205
+      },
+      {
+        "id": "822304",
+        "title": "Alle Hertog 750-900 ml",
+        "promotionType": "NATIONAL",
+        "periodStart": "2026-12-07",
+        "periodEnd": "2026-12-13",
+        "productCount": 15
+      },
+      {
+        "id": "829004",
+        "title": "Alle Coca-Cola of Fanta 8-packs 250 ml",
+        "promotionType": "NATIONAL",
+        "periodStart": "2026-12-07",
+        "periodEnd": "2026-12-13",
+        "productCount": 6
+      },
+      {
+        "id": "821296",
+        "title": "Alle rode wijnen tot 0.75 liter",
+        "promotionType": "NATIONAL",
+        "periodStart": "2026-12-07",
+        "periodEnd": "2026-12-13",
+        "productCount": 179
+      },
+      {
+        "id": "821168",
+        "title": "Alle Edet toiletpapier 16 en 24 rollen en Nalys",
+        "promotionType": "NATIONAL",
+        "periodStart": "2026-12-07",
+        "periodEnd": "2026-12-13",
+        "productCount": 28
+      }
+    ]
+  }
+}

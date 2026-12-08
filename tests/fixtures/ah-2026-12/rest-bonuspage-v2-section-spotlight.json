@@ -1,0 +1,832 @@
+{
+  "sectionType": "SP",
+  "sectionDescription": "Uit de Bonusfolder",
+  "bonusGroupOrProducts": [
+    {
+      "bonusGroup": {
+        "id": "821277",
+        "offerId": 205138,
+        "offerStartDate": "2026-12-07",
+        "segmentId": 821277,
+        "segmentDescription": "Alle AH Pancakes en pannenkoeken 8 stuks",
+        "bonusStartDate": "2026-12-07",
+        "bonusEndDate": "2026-12-13",
+        "validityPeriod": {
+          "start": "2026-12-07",
+          "end": "2026-12-13",
+          "description": "",
+          "code": "NO_LABEL"
+        },
+        "bonusType": "AH",
+        "promotionType": "NATIONAL",
+        "segmentType": "AH",
+        "discountDescription": "1 + 1 GRATIS",
+        "images": [
+          {
+            "width": 200,
+            "height": 200,
+            "url": "https://static.ah.nl/mam/bonus/COMBIBEELD_205138_AH_NL_WK50_ALLE_AH_PANCAKES_EN_PANNENKOEKEN_8_STUKS?rendition=200px&fileType=binary&version=LhCjGvbeRBO4KFzjsmi7hNlToCiOgjNA4oLb6r1oxcc"
+          },
+          {
+            "width": 708,
+            "height": 708,
+            "url": "https://static.ah.nl/mam/bonus/COMBIBEELD_205138_AH_NL_WK50_ALLE_AH_PANCAKES_EN_PANNENKOEKEN_8_STUKS?rendition=708px&fileType=binary&version=LhCjGvbeRBO4KFzjsmi7hNlToCiOgjNA4oLb6r1oxcc"
+          }
+        ],
+        "category": "Maaltijden, salades",
+        "future": false,
+        "products": [],
+        "shopType": "AH",
+        "bonusPeriodDescription": "",
+        "exampleHasListPrice": false,
+        "isStapelBonus": false,
+        "extraDescriptions": [],
+        "labelType": "SPOTLIGHT",
+        "discountLabels": [
+          {
+            "code": "DISCOUNT_X_PLUS_Y_FREE",
+            "defaultDescription": "1+1 gratis",
+            "count": 1,
+            "freeCount": 1
+          }
+        ],
+        "storeOnlyPromotion": false
+      }
+    },
+    {
+      "product": {
+        "webshopId": 561333,
+        "hqId": 708531,
+        "title": "AH Gemengd gehakt 500 gram",
+        "brand": "AH",
+        "isSample": false,
+        "unitPriceDescription": "normale prijs per kg €9.18",
+        "images": [
+          {
+            "width": 800,
+            "height": 800,
+            "url": "https://static.ah.nl/dam/product/AHI_5f37776b6d71456651626935325a6b484a315a317577?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+          },
+          {
+            "width": 400,
+            "height": 400,
+            "url": "https://static.ah.nl/dam/product/AHI_5f37776b6d71456651626935325a6b484a315a317577?revLabel=1&rendition=400x400_WEBP&fileType=binary"
+          },
+          {
+            "width": 200,
+            "height": 200,
+            "url": "https://static.ah.nl/dam/product/AHI_5f37776b6d71456651626935325a6b484a315a317577?revLabel=1&rendition=200x200_WEBP&fileType=binary"
+          },
+          {
+            "width": 48,
+            "height": 48,
+            "url": "https://static.ah.nl/dam/product/AHI_5f37776b6d71456651626935325a6b484a315a317577?revLabel=1&rendition=48x48_GIF&fileType=binary"
+          },
+          {
+            "width": 80,
+            "height": 80,
+            "url": "https://static.ah.nl/dam/product/AHI_5f37776b6d71456651626935325a6b484a315a317577?revLabel=1&rendition=80x80_JPG&fileType=binary"
+          }
+        ],
+        "segmentId": "821732",
+        "bonusSegmentId": 821732,
+        "offerId": 205536,
+        "offerStartDate": "2026-12-07",
+        "bonusSegmentDescription": "AH Gemengd gehakt 500 gram",
+        "extraDescriptions": [],
+        "discountType": "AH",
+        "promotionType": "NATIONAL",
+        "segmentType": "AH",
+        "isInfiniteBonus": false,
+        "bonusMechanism": "VOOR 2.29",
+        "labelType": "SPOTLIGHT",
+        "discountLabels": [
+          {
+            "code": "DISCOUNT_FIXED_PRICE",
+            "defaultDescription": "voor 2.29",
+            "price": 2.29
+          }
+        ],
+        "bonusStartDate": "2026-12-07",
+        "bonusEndDate": "2026-12-13",
+        "bonusPeriodDescription": "",
+        "priceBeforeBonus": 4.59,
+        "hasListPrice": false,
+        "currentPrice": 2.29,
+        "isBonusPrice": true,
+        "isStapelBonus": false,
+        "isBonus": true,
+        "shopType": "AH",
+        "orderAvailabilityStatus": "IN_ASSORTMENT",
+        "availableOnline": true,
+        "isOrderable": true,
+        "mainCategory": "Vlees",
+        "subCategory": "Gehakt (half-om-half)",
+        "subCategoryId": 2459,
+        "propertyIcons": [
+          "goedkoopje"
+        ],
+        "properties": {
+          "minBestBeforeDays": [
+            "2"
+          ],
+          "sp_include_intolerance_geen_melk": [
+            "Geen melk"
+          ],
+          "sp_include_intolerance_geen_kreeftachtigen": [
+            "Geen kreeftachtigen (schaaldieren)"
+          ],
+          "sp_include_intolerance_geen_soja": [
+            "Geen soja"
+          ],
+          "da_sugar_added_or_no_sugar_added": [
+            "Geen toegevoegde suikers"
+          ],
+          "sp_include_intolerance_geen_vis": [
+            "Geen vis"
+          ],
+          "sp_include_dieet_laag_suiker": [
+            "Laag suiker"
+          ],
+          "sp_include_intolerance_geen_lupine": [
+            "Geen lupine"
+          ],
+          "promotionRestriction": [
+            "NORM"
+          ],
+          "sp_include_intolerance_geen_pindas": [
+            "Geen pinda's"
+          ],
+          "da_animal_species": [
+            "Rund",
+            "Varken"
+          ],
+          "da_a_type_of_preparation_cookware": [
+            "Koekenpan",
+            "Wok",
+            "Braadpan"
+          ],
+          "sp_exclude_dieet_laag_vet": [
+            "Laag vet"
+          ],
+          "da_processing_type": [
+            "Gehakt"
+          ],
+          "sp_include_intolerance_geen_mosterd": [
+            "Geen mosterd"
+          ],
+          "da_available_in_store": [
+            "true"
+          ],
+          "sp_include_intolerance_geen_lactose": [
+            "Geen lactose"
+          ],
+          "nutriscore": [
+            "D"
+          ],
+          "sp_include_intolerance_geen_sulfiet": [
+            "Geen sulfiet"
+          ],
+          "da_salted_or_not_salted": [
+            "Ongezouten"
+          ],
+          "productType": [
+            "NOR"
+          ],
+          "da_excluded_assortment": [
+            "false"
+          ],
+          "sp_include_intolerance_geen_sesam": [
+            "Geen sesam"
+          ],
+          "weightArticle": [
+            "false"
+          ],
+          "sp_include_dieet_laag_zout": [
+            "Laag zout"
+          ],
+          "da_free_of_sugar": [
+            "Ja"
+          ],
+          "privateLabel": [
+            "true"
+          ],
+          "da_store_department": [
+            "Vers"
+          ],
+          "ageCheck": [
+            "false"
+          ],
+          "sp_exclude_dieet_veganistisch": [
+            "Veganistisch"
+          ],
+          "sp_include_intolerance_geen_schelpdieren": [
+            "Geen schelpdieren (schaaldieren)"
+          ],
+          "pricePer100Grams": [
+            "false"
+          ],
+          "np_goedkoopje": [
+            "true",
+            "prijsfavoriet"
+          ],
+          "da_type_of_processed_food": [
+            "Gehakt"
+          ],
+          "sp_include_intolerance_geen_eieren": [
+            "Geen eieren"
+          ],
+          "sp_include_intolerance_geen_noten": [
+            "Geen noten"
+          ],
+          "multipleImages": [
+            "true"
+          ],
+          "sp_exclude_dieet_vegetarisch": [
+            "Vegetarisch"
+          ],
+          "sp_include_intolerance_geen_selderij": [
+            "Geen selderij"
+          ],
+          "np_verbluffen": [
+            "verbluffend goedkoop"
+          ],
+          "sp_include_intolerance_geen_gluten": [
+            "Geen gluten"
+          ]
+        },
+        "isPreviouslyBought": false,
+        "nix18": false,
+        "descriptionHighlights": "<p>Gemengd gehakt is de perfecte basis voor pastasaus, wraps of een ovenschotel. Of maak zelf verse gehaktballen voor bij je AGV-tje en in de tomatensoep. Genoeg variatie om elke dag iets lekkers te maken.</p><p><ul><li>Om extra smaak te brengen, voeg knoflook, ui of verse kruiden toe||Bereiding: koekenpan/wok. Rullen ca. 5-6 minuten. Gehaktbal ca. 20 minuten.||Tip: je kunt het gehakt rullen zonder boter of olie toe te voegen||Gemengd gehakt bevat iets meer vet dan regulier gehakt en heeft daardoor een volle smaak||Prijsfavorieten: topkwaliteit en altijd laaggeprijsd</li></ul></p>",
+        "descriptionFull": ""
+      }
+    },
+    {
+      "product": {
+        "webshopId": 478229,
+        "hqId": 731959,
+        "title": "Eru naturel 200 gram",
+        "brand": "Eru",
+        "isSample": false,
+        "unitPriceDescription": "normale prijs per kg €14.45",
+        "images": [
+          {
+            "width": 800,
+            "height": 800,
+            "url": "https://static.ah.nl/dam/product/AHI_4354523130313830323038?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+          },
+          {
+            "width": 400,
+            "height": 400,
+            "url": "https://static.ah.nl/dam/product/AHI_4354523130313830323038?revLabel=1&rendition=400x400_WEBP&fileType=binary"
+          },
+          {
+            "width": 200,
+            "height": 200,
+            "url": "https://static.ah.nl/dam/product/AHI_4354523130313830323038?revLabel=1&rendition=200x200_WEBP&fileType=binary"
+          },
+          {
+            "width": 48,
+            "height": 48,
+            "url": "https://static.ah.nl/dam/product/AHI_4354523130313830323038?revLabel=1&rendition=48x48_GIF&fileType=binary"
+          },
+          {
+            "width": 80,
+            "height": 80,
+            "url": "https://static.ah.nl/dam/product/AHI_4354523130313830323038?revLabel=1&rendition=80x80_JPG&fileType=binary"
+          }
+        ],
+        "segmentId": "832486",
+        "bonusSegmentId": 832486,
+        "offerId": 213930,
+        "offerStartDate": "2026-12-07",
+        "bonusSegmentDescription": "Eru naturel 200 gram",
+        "extraDescriptions": [],
+        "discountType": "AH",
+        "promotionType": "NATIONAL",
+        "segmentType": "AH",
+        "isInfiniteBonus": false,
+        "bonusMechanism": "VOOR 1.89",
+        "labelType": "SPOTLIGHT",
+        "discountLabels": [
+          {
+            "code": "DISCOUNT_FIXED_PRICE",
+            "defaultDescription": "voor 1.89",
+            "price": 1.89
+          }
+        ],
+        "bonusStartDate": "2026-12-07",
+        "bonusEndDate": "2026-12-13",
+        "bonusPeriodDescription": "",
+        "priceBeforeBonus": 2.89,
+        "hasListPrice": false,
+        "currentPrice": 1.89,
+        "isBonusPrice": true,
+        "isStapelBonus": false,
+        "isBonus": true,
+        "shopType": "AH",
+        "orderAvailabilityStatus": "IN_ASSORTMENT",
+        "availableOnline": true,
+        "isOrderable": true,
+        "mainCategory": "Kaas",
+        "subCategory": "Smeerkaas",
+        "subCategoryId": 1923,
+        "propertyIcons": [],
+        "properties": {
+          "sp_exclude_intolerance_geen_lactose": [
+            "Geen lactose"
+          ],
+          "sp_include_intolerance_geen_kreeftachtigen": [
+            "Geen kreeftachtigen (schaaldieren)"
+          ],
+          "sp_include_intolerance_geen_soja": [
+            "Geen soja"
+          ],
+          "da_sugar_added_or_no_sugar_added": [
+            "Geen toegevoegde suikers"
+          ],
+          "sp_include_intolerance_geen_vis": [
+            "Geen vis"
+          ],
+          "sp_include_dieet_laag_suiker": [
+            "Laag suiker"
+          ],
+          "da_taste": [
+            "Naturel"
+          ],
+          "sp_include_intolerance_geen_lupine": [
+            "Geen lupine"
+          ],
+          "promotionRestriction": [
+            "NORM"
+          ],
+          "da_maturity": [
+            "nvt"
+          ],
+          "sp_include_intolerance_geen_pindas": [
+            "Geen pinda's"
+          ],
+          "sp_exclude_intolerance_geen_melk": [
+            "Geen melk"
+          ],
+          "sp_exclude_dieet_laag_vet": [
+            "Laag vet"
+          ],
+          "sp_include_intolerance_geen_mosterd": [
+            "Geen mosterd"
+          ],
+          "da_available_in_store": [
+            "true"
+          ],
+          "nutriscore": [
+            "D"
+          ],
+          "sp_include_intolerance_geen_sulfiet": [
+            "Geen sulfiet"
+          ],
+          "da_salted_or_not_salted": [
+            "Gezouten"
+          ],
+          "productType": [
+            "NOR"
+          ],
+          "da_excluded_assortment": [
+            "false"
+          ],
+          "sp_include_intolerance_geen_sesam": [
+            "Geen sesam"
+          ],
+          "weightArticle": [
+            "false"
+          ],
+          "da_fat_content": [
+            "48+"
+          ],
+          "sp_exclude_dieet_laag_zout": [
+            "Laag zout"
+          ],
+          "da_free_of_sugar": [
+            "Nee"
+          ],
+          "privateLabel": [
+            "false"
+          ],
+          "da_store_department": [
+            "Houdbaar"
+          ],
+          "da_grape": [],
+          "ageCheck": [
+            "false"
+          ],
+          "sp_exclude_dieet_veganistisch": [
+            "Veganistisch"
+          ],
+          "sp_include_intolerance_geen_schelpdieren": [
+            "Geen schelpdieren (schaaldieren)"
+          ],
+          "pricePer100Grams": [
+            "false"
+          ],
+          "sp_include_intolerance_geen_eieren": [
+            "Geen eieren"
+          ],
+          "sp_include_intolerance_geen_noten": [
+            "Geen noten"
+          ],
+          "multipleImages": [
+            "true"
+          ],
+          "sp_exclude_dieet_vegetarisch": [
+            "Vegetarisch"
+          ],
+          "sp_include_intolerance_geen_selderij": [
+            "Geen selderij"
+          ],
+          "da_cutting_method": [
+            "Smeerbaar"
+          ],
+          "sp_include_intolerance_geen_gluten": [
+            "Geen gluten"
+          ]
+        },
+        "isPreviouslyBought": false,
+        "nix18": false,
+        "descriptionHighlights": "<p>ERU Goudkuipje is een roomzachte smeerkaas, gemaakt van goudse kazen. ERU Goudkuipje is lekker op de boterham, maar ook heerlijk op een cracker met plakjes komkommer.</p><p><ul><li>Roomzachte smeerbare kaas||Gemaakt van goudse kazen||Lekker op boterham, cracker of op een toastje</li></ul></p>",
+        "descriptionFull": "<p>  Generaties zijn ermee opgegroeid en ERU Goudkuipje is nog steeds een van de populairste soorten smeerbaar broodbeleg voor jong en oud. </p>"
+      }
+    },
+    {
+      "bonusGroup": {
+        "id": "822196",
+        "offerId": 205987,
+        "offerStartDate": "2026-12-07",
+        "segmentId": 822196,
+        "segmentDescription": "AH Bakkersbrood Les Pains Boulogne heel",
+        "bonusStartDate": "2026-12-07",
+        "bonusEndDate": "2026-12-13",
+        "validityPeriod": {
+          "start": "2026-12-07",
+          "end": "2026-12-13",
+          "description": "",
+          "code": "NO_LABEL"
+        },
+        "bonusType": "AH",
+        "promotionType": "NATIONAL",
+        "segmentType": "AH",
+        "discountDescription": "VOOR 1.49",
+        "images": [
+          {
+            "width": 800,
+            "height": 800,
+            "url": "https://static.ah.nl/dam/product/AHI_5245354246323553523557427358386e794d6f4e7151?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+          },
+          {
+            "width": 400,
+            "height": 400,
+            "url": "https://static.ah.nl/dam/product/AHI_5245354246323553523557427358386e794d6f4e7151?revLabel=1&rendition=400x400_WEBP&fileType=binary"
+          },
+          {
+            "width": 200,
+            "height": 200,
+            "url": "https://static.ah.nl/dam/product/AHI_5245354246323553523557427358386e794d6f4e7151?revLabel=1&rendition=200x200_WEBP&fileType=binary"
+          },
+          {
+            "width": 48,
+            "height": 48,
+            "url": "https://static.ah.nl/dam/product/AHI_5245354246323553523557427358386e794d6f4e7151?revLabel=1&rendition=48x48_GIF&fileType=binary"
+          },
+          {
+            "width": 80,
+            "height": 80,
+            "url": "https://static.ah.nl/dam/product/AHI_5245354246323553523557427358386e794d6f4e7151?revLabel=1&rendition=80x80_JPG&fileType=binary"
+          }
+        ],
+        "category": "Bakkerij",
+        "future": false,
+        "products": [],
+        "shopType": "AH",
+        "bonusPeriodDescription": "",
+        "exampleHasListPrice": false,
+        "isStapelBonus": false,
+        "extraDescriptions": [],
+        "labelType": "SPOTLIGHT",
+        "discountLabels": [
+          {
+            "code": "DISCOUNT_FIXED_PRICE",
+            "defaultDescription": "voor 1.49",
+            "price": 1.49
+          }
+        ],
+        "storeOnlyPromotion": false
+      }
+    },
+    {
+      "bonusGroup": {
+        "id": "821295",
+        "offerId": 205156,
+        "offerStartDate": "2026-12-07",
+        "segmentId": 821295,
+        "segmentDescription": "Alle Honig droge mixen",
+        "bonusStartDate": "2026-12-07",
+        "bonusEndDate": "2026-12-13",
+        "validityPeriod": {
+          "start": "2026-12-07",
+          "end": "2026-12-13",
+          "description": "",
+          "code": "NO_LABEL"
+        },
+        "bonusType": "AH",
+        "promotionType": "NATIONAL",
+        "segmentType": "AH",
+        "discountDescription": "1 + 1 GRATIS",
+        "images": [
+          {
+            "width": 200,
+            "height": 200,
+            "url": "https://static.ah.nl/mam/bonus/COMBIBEELD_205156_AH_NL_WK50_ALLE_HONIG_DROGE_MIXEN?rendition=200px&fileType=binary&version=_wUI1pPvIHMZix_8Rb6n9TJiNLHOZ8JlLYgsjIti7QY"
+          },
+          {
+            "width": 708,
+            "height": 708,
+            "url": "https://static.ah.nl/mam/bonus/COMBIBEELD_205156_AH_NL_WK50_ALLE_HONIG_DROGE_MIXEN?rendition=708px&fileType=binary&version=_wUI1pPvIHMZix_8Rb6n9TJiNLHOZ8JlLYgsjIti7QY"
+          }
+        ],
+        "category": "Pasta, rijst, wereldkeuken",
+        "future": false,
+        "products": [],
+        "shopType": "AH",
+        "bonusPeriodDescription": "",
+        "exampleHasListPrice": false,
+        "isStapelBonus": false,
+        "extraDescriptions": [],
+        "labelType": "SPOTLIGHT",
+        "discountLabels": [
+          {
+            "code": "DISCOUNT_X_PLUS_Y_FREE",
+            "defaultDescription": "1+1 gratis",
+            "count": 1,
+            "freeCount": 1
+          }
+        ],
+        "storeOnlyPromotion": false
+      }
+    },
+    {
+      "bonusGroup": {
+        "id": "826757",
+        "offerId": 210025,
+        "offerStartDate": "2026-12-07",
+        "segmentId": 826757,
+        "segmentDescription": "Alle A-merk zoet broodbeleg en pindakaas*",
+        "bonusStartDate": "2026-12-07",
+        "bonusEndDate": "2026-12-13",
+        "validityPeriod": {
+          "start": "2026-12-07",
+          "end": "2026-12-13",
+          "description": "",
+          "code": "NO_LABEL"
+        },
+        "bonusType": "AH",
+        "promotionType": "NATIONAL",
+        "segmentType": "AH",
+        "discountDescription": "2 + 1 GRATIS",
+        "images": [
+          {
+            "width": 200,
+            "height": 200,
+            "url": "https://static.ah.nl/mam/bonus/COMBIBEELD_210025_AH_NL_WK50_ALLE_AMERK_ZOET_BROODBELEG?rendition=200px&fileType=binary&version=uMX7V1IHN2VNZj4NmNXO08yq5xpucuqGYYsr_74S0GI"
+          },
+          {
+            "width": 708,
+            "height": 708,
+            "url": "https://static.ah.nl/mam/bonus/COMBIBEELD_210025_AH_NL_WK50_ALLE_AMERK_ZOET_BROODBELEG?rendition=708px&fileType=binary&version=uMX7V1IHN2VNZj4NmNXO08yq5xpucuqGYYsr_74S0GI"
+          }
+        ],
+        "category": "Ontbijtgranen, beleg",
+        "future": false,
+        "products": [],
+        "shopType": "AH",
+        "bonusPeriodDescription": "",
+        "exampleHasListPrice": false,
+        "isStapelBonus": false,
+        "extraDescriptions": [
+          "*M.u.v. honing"
+        ],
+        "labelType": "SPOTLIGHT",
+        "discountLabels": [
+          {
+            "code": "DISCOUNT_X_PLUS_Y_FREE",
+            "defaultDescription": "2+1 gratis",
+            "count": 2,
+            "freeCount": 1
+          }
+        ],
+        "storeOnlyPromotion": false,
+        "exceptionRule": "*M.u.v. honing"
+      }
+    },
+    {
+      "bonusGroup": {
+        "id": "822304",
+        "offerId": 206090,
+        "offerStartDate": "2026-12-07",
+        "segmentId": 822304,
+        "segmentDescription": "Alle Hertog 750-900 ml",
+        "bonusStartDate": "2026-12-07",
+        "bonusEndDate": "2026-12-13",
+        "validityPeriod": {
+          "start": "2026-12-07",
+          "end": "2026-12-13",
+          "description": "",
+          "code": "NO_LABEL"
+        },
+        "bonusType": "AH",
+        "promotionType": "NATIONAL",
+        "segmentType": "AH",
+        "discountDescription": "VOOR 1.49",
+        "images": [
+          {
+            "width": 200,
+            "height": 200,
+            "url": "https://static.ah.nl/mam/bonus/COMBIBEELD_206090_AH_NL_WK50_ALLE_HERTOG_750900_ML?rendition=200px&fileType=binary&version=a4rxYbXK0ZmOILIVbPy1FdutyhpflXZIqPxSaIARwcA"
+          },
+          {
+            "width": 708,
+            "height": 708,
+            "url": "https://static.ah.nl/mam/bonus/COMBIBEELD_206090_AH_NL_WK50_ALLE_HERTOG_750900_ML?rendition=708px&fileType=binary&version=a4rxYbXK0ZmOILIVbPy1FdutyhpflXZIqPxSaIARwcA"
+          }
+        ],
+        "category": "Diepvries",
+        "future": false,
+        "products": [],
+        "shopType": "AH",
+        "bonusPeriodDescription": "",
+        "exampleHasListPrice": false,
+        "isStapelBonus": false,
+        "extraDescriptions": [],
+        "labelType": "SPOTLIGHT",
+        "discountLabels": [
+          {
+            "code": "DISCOUNT_FIXED_PRICE",
+            "defaultDescription": "voor 1.49",
+            "price": 1.49
+          }
+        ],
+        "storeOnlyPromotion": false
+      }
+    },
+    {
+      "bonusGroup": {
+        "id": "829004",
+        "offerId": 210314,
+        "offerStartDate": "2026-12-07",
+        "segmentId": 829004,
+        "segmentDescription": "Alle Coca-Cola of Fanta 8-packs 250 ml",
+        "bonusStartDate": "2026-12-07",
+        "bonusEndDate": "2026-12-13",
+        "validityPeriod": {
+          "start": "2026-12-07",
+          "end": "2026-12-13",
+          "description": "",
+          "code": "NO_LABEL"
+        },
+        "bonusType": "AH",
+        "promotionType": "NATIONAL",
+        "segmentType": "AH",
+        "discountDescription": "VOOR 4.39",
+        "images": [
+          {
+            "width": 200,
+            "height": 200,
+            "url": "https://static.ah.nl/mam/bonus/COMBIBEELD_210314_AH_NL_WK50_ALLE_COCACOLA_OF_FANTA_8PACKS_250_ML?rendition=200px&fileType=binary&version=P1bMroX3yclpz1yIGmfOd1sQEhMLV-z47Td9GkAyOKY"
+          },
+          {
+            "width": 708,
+            "height": 708,
+            "url": "https://static.ah.nl/mam/bonus/COMBIBEELD_210314_AH_NL_WK50_ALLE_COCACOLA_OF_FANTA_8PACKS_250_ML?rendition=708px&fileType=binary&version=P1bMroX3yclpz1yIGmfOd1sQEhMLV-z47Td9GkAyOKY"
+          }
+        ],
+        "category": "Frisdrank, sappen, water",
+        "future": false,
+        "products": [],
+        "shopType": "AH",
+        "bonusPeriodDescription": "",
+        "exampleHasListPrice": false,
+        "isStapelBonus": false,
+        "extraDescriptions": [],
+        "labelType": "SPOTLIGHT",
+        "discountLabels": [
+          {
+            "code": "DISCOUNT_FIXED_PRICE",
+            "defaultDescription": "voor 4.39",
+            "price": 4.39
+          }
+        ],
+        "storeOnlyPromotion": false
+      }
+    },
+    {
+      "bonusGroup": {
+        "id": "821296",
+        "offerId": 205157,
+        "offerStartDate": "2026-12-07",
+        "segmentId": 821296,
+        "segmentDescription": "Alle rode wijnen tot 0.75 liter",
+        "bonusStartDate": "2026-12-07",
+        "bonusEndDate": "2026-12-13",
+        "validityPeriod": {
+          "start": "2026-12-07",
+          "end": "2026-12-13",
+          "description": "",
+          "code": "NO_LABEL"
+        },
+        "bonusType": "AH",
+        "promotionType": "NATIONAL",
+        "segmentType": "AH",
+        "discountDescription": "25% KORTING",
+        "images": [
+          {
+            "width": 200,
+            "height": 200,
+            "url": "https://static.ah.nl/mam/bonus/COMBIBEELD_205157_AH_NL_WK50_ALLE_RODE_WIJNEN_TOT_075_LITER?rendition=200px&fileType=binary&version=a4rxYbXK0ZmOILIVbPy1FdutyhpflXZIqPxSaIARwcA"
+          },
+          {
+            "width": 708,
+            "height": 708,
+            "url": "https://static.ah.nl/mam/bonus/COMBIBEELD_205157_AH_NL_WK50_ALLE_RODE_WIJNEN_TOT_075_LITER?rendition=708px&fileType=binary&version=a4rxYbXK0ZmOILIVbPy1FdutyhpflXZIqPxSaIARwcA"
+          }
+        ],
+        "category": "Bier, wijn, aperitieven",
+        "future": false,
+        "products": [],
+        "shopType": "AH",
+        "bonusPeriodDescription": "",
+        "exampleHasListPrice": false,
+        "isStapelBonus": false,
+        "extraDescriptions": [],
+        "labelType": "SPOTLIGHT",
+        "discountLabels": [
+          {
+            "code": "DISCOUNT_PERCENTAGE",
+            "defaultDescription": "25% korting",
+            "percentage": 25,
+            "precisePercentage": 25
+          }
+        ],
+        "storeOnlyPromotion": false
+      }
+    },
+    {
+      "bonusGroup": {
+        "id": "821168",
+        "offerId": 205029,
+        "offerStartDate": "2026-12-07",
+        "segmentId": 821168,
+        "segmentDescription": "Alle Edet toiletpapier 16 en 24 rollen en Nalys",
+        "bonusStartDate": "2026-12-07",
+        "bonusEndDate": "2026-12-13",
+        "validityPeriod": {
+          "start": "2026-12-07",
+          "end": "2026-12-13",
+          "description": "",
+          "code": "NO_LABEL"
+        },
+        "bonusType": "AH",
+        "promotionType": "NATIONAL",
+        "segmentType": "AH",
+        "discountDescription": "1 + 1 GRATIS",
+        "images": [
+          {
+            "width": 200,
+            "height": 200,
+            "url": "https://static.ah.nl/mam/bonus/COMBIBEELD_205029_AH_NL_WK50_ALLE_EDET_TOILETPAPIER_16_EN_24_ROLLEN_EN_NALYS?rendition=200px&fileType=binary&version=fYe18e5g-hJIwQq8PHY9UpwBoFSmq0i4MC8QmUM7cjA"
+          },
+          {
+            "width": 708,
+            "height": 708,
+            "url": "https://static.ah.nl/mam/bonus/COMBIBEELD_205029_AH_NL_WK50_ALLE_EDET_TOILETPAPIER_16_EN_24_ROLLEN_EN_NALYS?rendition=708px&fileType=binary&version=fYe18e5g-hJIwQq8PHY9UpwBoFSmq0i4MC8QmUM7cjA"
+          }
+        ],
+        "category": "Huishouden",
+        "future": false,
+        "products": [],
+        "shopType": "AH",
+        "bonusPeriodDescription": "",
+        "exampleHasListPrice": false,
+        "isStapelBonus": false,
+        "extraDescriptions": [],
+        "labelType": "SPOTLIGHT",
+        "discountLabels": [
+          {
+            "code": "DISCOUNT_X_PLUS_Y_FREE",
+            "defaultDescription": "1+1 gratis",
+            "count": 1,
+            "freeCount": 1
+          }
+        ],
+        "storeOnlyPromotion": false
+      }
+    }
+  ],
+  "sectionImage": []
+}

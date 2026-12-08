@@ -1,0 +1,1221 @@
+{
+  "page": {
+    "size": 2,
+    "totalElements": 1141,
+    "totalPages": 571,
+    "number": 0
+  },
+  "products": [
+    {
+      "webshopId": 54074,
+      "hqId": 508672,
+      "title": "AH Komkommer",
+      "salesUnitSize": "per stuk",
+      "unitPriceDescription": null,
+      "images": [
+        {
+          "width": 800,
+          "height": 800,
+          "url": "https://static.ah.nl/dam/product/AHI_495036694344386551532d4d504e5a38764166376977?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+        },
+        {
+          "width": 400,
+          "height": 400,
+          "url": "https://static.ah.nl/dam/product/AHI_495036694344386551532d4d504e5a38764166376977?revLabel=1&rendition=400x400_WEBP&fileType=binary"
+        },
+        {
+          "width": 200,
+          "height": 200,
+          "url": "https://static.ah.nl/dam/product/AHI_495036694344386551532d4d504e5a38764166376977?revLabel=1&rendition=200x200_WEBP&fileType=binary"
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "url": "https://static.ah.nl/dam/product/AHI_495036694344386551532d4d504e5a38764166376977?revLabel=1&rendition=48x48_GIF&fileType=binary"
+        },
+        {
+          "width": 80,
+          "height": 80,
+          "url": "https://static.ah.nl/dam/product/AHI_495036694344386551532d4d504e5a38764166376977?revLabel=1&rendition=80x80_JPG&fileType=binary"
+        }
+      ],
+      "bonusStartDate": null,
+      "bonusEndDate": null,
+      "discountType": null,
+      "segmentType": null,
+      "promotionType": null,
+      "bonusMechanism": null,
+      "currentPrice": null,
+      "priceBeforeBonus": 0.79,
+      "orderAvailabilityStatus": "IN_ASSORTMENT",
+      "orderAvailabilityDescription": null,
+      "mainCategory": "Groente, aardappelen",
+      "subCategory": "Komkommer",
+      "brand": "AH",
+      "shopType": "AH",
+      "bonusPeriodDescription": null,
+      "availableOnline": true,
+      "isPreviouslyBought": false,
+      "descriptionHighlights": "<p>Komkommer heeft een frisse, knapperige, neutrale smaak. Heerlijk door een salade of als gezonde snack.</p><p><ul><li>Smaak: Komkommer heeft een frisse, knapperige, neutrale smaak.</li><li>Bewaren: Buiten de koelkast.</li><li>Prijsfavorieten: topkwaliteit en altijd laaggeprijsd</li></ul></p>",
+      "propertyIcons": [
+        "goedkoopje",
+        "lokaal"
+      ],
+      "stickers": null,
+      "nutriscore": "A",
+      "nix18": false,
+      "isStapelBonus": false,
+      "extraDescriptions": [],
+      "bonusSegmentId": null,
+      "bonusSegmentDescription": null,
+      "isBonus": false,
+      "hasListPrice": null,
+      "descriptionFull": "<p>Dit product is een Prijsfavoriet. Dat zijn onze eigen-merkproducten van topkwaliteit en ze zijn altijd voordelig. Je herkent ze aan het blauwe duimpje.</p>",
+      "isOrderable": true,
+      "isInfiniteBonus": false,
+      "isSample": false,
+      "isBonusPrice": null,
+      "isSponsored": false,
+      "isVirtualBundle": false,
+      "virtualBundleItems": null,
+      "productCount": null,
+      "multipleItemPromotion": null,
+      "labelType": null,
+      "discountLabels": [],
+      "isFavorite": null,
+      "externalWebshopUrl": null,
+      "minBestBeforeDays": 5,
+      "medicalDeviceTypeCode": null,
+      "medicineTypeCode": null
+    },
+    {
+      "webshopId": 4117,
+      "hqId": 646784,
+      "title": "AH Paprika rood",
+      "salesUnitSize": "per stuk",
+      "unitPriceDescription": null,
+      "images": [
+        {
+          "width": 800,
+          "height": 800,
+          "url": "https://static.ah.nl/dam/product/AHI_4354523130323031303936?revLabel=1&rendition=800x800_WEBP&fileType=binary"
+        },
+        {
+          "width": 400,
+          "height": 400,
+          "url": "https://static.ah.nl/dam/product/AHI_4354523130323031303936?revLabel=1&rendition=400x400_WEBP&fileType=binary"
+        },
+        {
+          "width": 200,
+          "height": 200,
+          "url": "https://static.ah.nl/dam/product/AHI_4354523130323031303936?revLabel=1&rendition=200x200_WEBP&fileType=binary"
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "url": "https://static.ah.nl/dam/product/AHI_4354523130323031303936?revLabel=1&rendition=48x48_GIF&fileType=binary"
+        },
+        {
+          "width": 80,
+          "height": 80,
+          "url": "https://static.ah.nl/dam/product/AHI_4354523130323031303936?revLabel=1&rendition=80x80_JPG&fileType=binary"
+        }
+      ],
+      "bonusStartDate": null,
+      "bonusEndDate": null,
+      "discountType": null,
+      "segmentType": null,
+      "promotionType": null,
+      "bonusMechanism": null,
+      "currentPrice": null,
+      "priceBeforeBonus": 0.99,
+      "orderAvailabilityStatus": "IN_ASSORTMENT",
+      "orderAvailabilityDescription": null,
+      "mainCategory": "Groente, aardappelen",
+      "subCategory": "Paprika",
+      "brand": "AH",
+      "shopType": "AH",
+      "bonusPeriodDescription": null,
+      "availableOnline": true,
+      "isPreviouslyBought": false,
+      "descriptionHighlights": "<p>De rode paprika is wat zoeter van smaak dan de groene variant. Daarom is deze ideaal om te gebruiken voor een verse pastasaus of een gezonde salade. Tip: probeer de rode paprika ook eens te grillen of gevuld uit de oven.</p><p><ul><li>Smaak: rode paprika is zoet en sappig van smaak.</li><li>Bewaren: Op een koele plek buiten de koelkast. Bewaar paprika's niet in de koelkast, want dan verliezen ze hun smaak.</li><li>Prijsfavorieten: topkwaliteit en altijd laaggeprijsd</li></ul></p>",
+      "propertyIcons": [
+        "goedkoopje",
+        "lokaal"
+      ],
+      "stickers": null,
+      "nutriscore": "A",
+      "nix18": false,
+      "isStapelBonus": false,
+      "extraDescriptions": [],
+      "bonusSegmentId": null,
+      "bonusSegmentDescription": null,
+      "isBonus": false,
+      "hasListPrice": null,
+      "descriptionFull": "<p>Dit product is een Prijsfavoriet. Dat zijn onze eigen-merkproducten van topkwaliteit en ze zijn altijd voordelig. Je herkent ze aan het blauwe duimpje.</p>",
+      "isOrderable": true,
+      "isInfiniteBonus": false,
+      "isSample": false,
+      "isBonusPrice": null,
+      "isSponsored": false,
+      "isVirtualBundle": false,
+      "virtualBundleItems": null,
+      "productCount": null,
+      "multipleItemPromotion": null,
+      "labelType": null,
+      "discountLabels": [],
+      "isFavorite": null,
+      "externalWebshopUrl": null,
+      "minBestBeforeDays": 5,
+      "medicalDeviceTypeCode": null,
+      "medicineTypeCode": null
+    }
+  ],
+  "filters": [
+    {
+      "id": "brand",
+      "allLabel": null,
+      "label": "Merk",
+      "options": [
+        {
+          "id": "AH",
+          "label": "AH",
+          "count": 588,
+          "display": true
+        },
+        {
+          "id": "AH Biologisch",
+          "label": "AH Biologisch",
+          "count": 113,
+          "display": true
+        },
+        {
+          "id": "AH Buitenbeentjes",
+          "label": "AH Buitenbeentjes",
+          "count": 1,
+          "display": true
+        },
+        {
+          "id": "AH Hamsterchef",
+          "label": "AH Hamsterchef",
+          "count": 2,
+          "display": true
+        },
+        {
+          "id": "AH Terra",
+          "label": "AH Terra",
+          "count": 58,
+          "display": true
+        },
+        {
+          "id": "Aarts",
+          "label": "Aarts",
+          "count": 2,
+          "display": true
+        },
+        {
+          "id": "Amaizin",
+          "label": "Amaizin",
+          "count": 5,
+          "display": true
+        },
+        {
+          "id": "Asian choice",
+          "label": "Asian choice",
+          "count": 2,
+          "display": true
+        },
+        {
+          "id": "Bold Bean Co",
+          "label": "Bold Bean Co",
+          "count": 6,
+          "display": true
+        },
+        {
+          "id": "Bonduelle",
+          "label": "Bonduelle",
+          "count": 89,
+          "display": true
+        },
+        {
+          "id": "Carbonell",
+          "label": "Carbonell",
+          "count": 2,
+          "display": true
+        },
+        {
+          "id": "Caykur",
+          "label": "Caykur",
+          "count": 1,
+          "display": true
+        },
+        {
+          "id": "Discover Fresh",
+          "label": "Discover Fresh",
+          "count": 1,
+          "display": true
+        },
+        {
+          "id": "Durra",
+          "label": "Durra",
+          "count": 2,
+          "display": true
+        },
+        {
+          "id": "Fairtrade Original",
+          "label": "Fairtrade Original",
+          "count": 1,
+          "display": true
+        },
+        {
+          "id": "Friethoes",
+          "label": "Friethoes",
+          "count": 6,
+          "display": true
+        },
+        {
+          "id": "Grand' Italia",
+          "label": "Grand' Italia",
+          "count": 1,
+          "display": true
+        },
+        {
+          "id": "Hak",
+          "label": "Hak",
+          "count": 107,
+          "display": true
+        },
+        {
+          "id": "Heinz",
+          "label": "Heinz",
+          "count": 32,
+          "display": true
+        },
+        {
+          "id": "Iglo",
+          "label": "Iglo",
+          "count": 12,
+          "display": true
+        },
+        {
+          "id": "Johma",
+          "label": "Johma",
+          "count": 4,
+          "display": true
+        },
+        {
+          "id": "Kesbeke",
+          "label": "Kesbeke",
+          "count": 12,
+          "display": true
+        },
+        {
+          "id": "Knorr",
+          "label": "Knorr",
+          "count": 8,
+          "display": true
+        },
+        {
+          "id": "Kühne",
+          "label": "Kühne",
+          "count": 16,
+          "display": true
+        },
+        {
+          "id": "La Morena",
+          "label": "La Morena",
+          "count": 2,
+          "display": true
+        },
+        {
+          "id": "Looye",
+          "label": "Looye",
+          "count": 1,
+          "display": true
+        },
+        {
+          "id": "Maille",
+          "label": "Maille",
+          "count": 1,
+          "display": true
+        },
+        {
+          "id": "Mee Chun",
+          "label": "Mee Chun",
+          "count": 1,
+          "display": true
+        },
+        {
+          "id": "Mutti",
+          "label": "Mutti",
+          "count": 27,
+          "display": true
+        },
+        {
+          "id": "No Fairytales",
+          "label": "No Fairytales",
+          "count": 6,
+          "display": true
+        },
+        {
+          "id": "Peppadew",
+          "label": "Peppadew",
+          "count": 1,
+          "display": true
+        },
+        {
+          "id": "Rodolfi",
+          "label": "Rodolfi",
+          "count": 5,
+          "display": true
+        },
+        {
+          "id": "Royal",
+          "label": "Royal",
+          "count": 9,
+          "display": true
+        },
+        {
+          "id": "Samasaya",
+          "label": "Samasaya",
+          "count": 1,
+          "display": true
+        },
+        {
+          "id": "Santa Maria",
+          "label": "Santa Maria",
+          "count": 1,
+          "display": true
+        },
+        {
+          "id": "Sera",
+          "label": "Sera",
+          "count": 4,
+          "display": true
+        },
+        {
+          "id": "Smaakt",
+          "label": "Smaakt",
+          "count": 1,
+          "display": true
+        },
+        {
+          "id": "Valle del sole",
+          "label": "Valle del sole",
+          "count": 10,
+          "display": true
+        }
+      ],
+      "type": "BRAND",
+      "booleanFilter": false
+    },
+    {
+      "id": "taxonomy",
+      "allLabel": null,
+      "label": "Soort",
+      "options": [
+        {
+          "id": "10942",
+          "label": "Aardappel geschild",
+          "count": 21,
+          "display": true
+        },
+        {
+          "id": "2341",
+          "label": "Aardappel ongeschild",
+          "count": 22,
+          "display": true
+        },
+        {
+          "id": "10816",
+          "label": "Aardappel ovenschotel, gratin en puree",
+          "count": 9,
+          "display": true
+        },
+        {
+          "id": "1789",
+          "label": "Aardappelen",
+          "count": 65,
+          "display": true
+        },
+        {
+          "id": "2681",
+          "label": "Artisjok",
+          "count": 10,
+          "display": true
+        },
+        {
+          "id": "1945",
+          "label": "Asperges, venkel, mais",
+          "count": 18,
+          "display": true
+        },
+        {
+          "id": "896",
+          "label": "Augurken",
+          "count": 32,
+          "display": true
+        },
+        {
+          "id": "2250",
+          "label": "Augurken, uitjes",
+          "count": 42,
+          "display": true
+        },
+        {
+          "id": "926",
+          "label": "Bietjes (conserven)",
+          "count": 9,
+          "display": true
+        },
+        {
+          "id": "5193",
+          "label": "Bloemkool",
+          "count": 11,
+          "display": true
+        },
+        {
+          "id": "5898",
+          "label": "Bloemkool, broccoli, spruitjes",
+          "count": 21,
+          "display": true
+        },
+        {
+          "id": "2408",
+          "label": "Bonenschotel en bonenmix",
+          "count": 11,
+          "display": true
+        },
+        {
+          "id": "2711",
+          "label": "Bruine bonen",
+          "count": 13,
+          "display": true
+        },
+        {
+          "id": "2713",
+          "label": "Champignons",
+          "count": 13,
+          "display": true
+        },
+        {
+          "id": "18165",
+          "label": "Complete verspakketten",
+          "count": 32,
+          "display": true
+        },
+        {
+          "id": "5883",
+          "label": "Diepvries groente",
+          "count": 59,
+          "display": true
+        },
+        {
+          "id": "2704",
+          "label": "Doperwten",
+          "count": 13,
+          "display": true
+        },
+        {
+          "id": "10641",
+          "label": "Gedroogde peulvruchten",
+          "count": 10,
+          "display": true
+        },
+        {
+          "id": "20904",
+          "label": "Gember en pepers",
+          "count": 9,
+          "display": true
+        },
+        {
+          "id": "9446",
+          "label": "Gepelde tomaten",
+          "count": 11,
+          "display": true
+        },
+        {
+          "id": "12182",
+          "label": "Gesneden verspakketten",
+          "count": 33,
+          "display": true
+        },
+        {
+          "id": "9443",
+          "label": "Gezeefde tomaten, frito, passata",
+          "count": 37,
+          "display": true
+        },
+        {
+          "id": "2723",
+          "label": "Groenteconserven",
+          "count": 479,
+          "display": true
+        },
+        {
+          "id": "2506",
+          "label": "Groentemix (diepvries)",
+          "count": 11,
+          "display": true
+        },
+        {
+          "id": "10513",
+          "label": "Groentemix conserven",
+          "count": 28,
+          "display": true
+        },
+        {
+          "id": "1262",
+          "label": "Groentemixen",
+          "count": 71,
+          "display": true
+        },
+        {
+          "id": "8551",
+          "label": "Groentepakket",
+          "count": 91,
+          "display": true
+        },
+        {
+          "id": "19790",
+          "label": "Groentepasta, rijst",
+          "count": 8,
+          "display": true
+        },
+        {
+          "id": "44383",
+          "label": "Groentewraps",
+          "count": 15,
+          "display": true
+        },
+        {
+          "id": "5255",
+          "label": "Iets kruimige aardappelen",
+          "count": 9,
+          "display": true
+        },
+        {
+          "id": "2235",
+          "label": "Italiaanse keuken",
+          "count": 89,
+          "display": true
+        },
+        {
+          "id": "9684",
+          "label": "Jalapeno, pepers",
+          "count": 11,
+          "display": true
+        },
+        {
+          "id": "2228",
+          "label": "Kappertjes",
+          "count": 12,
+          "display": true
+        },
+        {
+          "id": "20901",
+          "label": "Kapucijners en velderwten",
+          "count": 11,
+          "display": true
+        },
+        {
+          "id": "2719",
+          "label": "Kidney bonen",
+          "count": 25,
+          "display": true
+        },
+        {
+          "id": "20897",
+          "label": "Kiemgroenten en tauge",
+          "count": 8,
+          "display": true
+        },
+        {
+          "id": "2720",
+          "label": "Kikkererwten",
+          "count": 26,
+          "display": true
+        },
+        {
+          "id": "5897",
+          "label": "Komkommer, tomaten, avocado",
+          "count": 28,
+          "display": true
+        },
+        {
+          "id": "1765",
+          "label": "Kool",
+          "count": 24,
+          "display": true
+        },
+        {
+          "id": "5243",
+          "label": "Krieltjes",
+          "count": 13,
+          "display": true
+        },
+        {
+          "id": "1777",
+          "label": "Krieltjes geschild",
+          "count": 9,
+          "display": true
+        },
+        {
+          "id": "20447",
+          "label": "Kruiden, specerijen, garnering",
+          "count": 24,
+          "display": true
+        },
+        {
+          "id": "2721",
+          "label": "Linzen",
+          "count": 24,
+          "display": true
+        },
+        {
+          "id": "18160",
+          "label": "Maaltijdpakketten",
+          "count": 83,
+          "display": true
+        },
+        {
+          "id": "9438",
+          "label": "Mais conserven",
+          "count": 14,
+          "display": true
+        },
+        {
+          "id": "2239",
+          "label": "Mediterrane keuken",
+          "count": 8,
+          "display": true
+        },
+        {
+          "id": "4182",
+          "label": "Mexicaanse keuken",
+          "count": 26,
+          "display": true
+        },
+        {
+          "id": "43961",
+          "label": "Ongesneden verspakketten",
+          "count": 18,
+          "display": true
+        },
+        {
+          "id": "1124",
+          "label": "Ovengroente",
+          "count": 10,
+          "display": true
+        },
+        {
+          "id": "1385",
+          "label": "Paddenstoelen en champignons",
+          "count": 20,
+          "display": true
+        },
+        {
+          "id": "1397",
+          "label": "Paprika",
+          "count": 13,
+          "display": true
+        },
+        {
+          "id": "1768",
+          "label": "Paprika, courgette, aubergine",
+          "count": 19,
+          "display": true
+        },
+        {
+          "id": "10365",
+          "label": "Paprikaconserven",
+          "count": 8,
+          "display": true
+        },
+        {
+          "id": "20896",
+          "label": "Peulvruchten, bonen, erwten",
+          "count": 200,
+          "display": true
+        },
+        {
+          "id": "2507",
+          "label": "Pompoen",
+          "count": 8,
+          "display": true
+        },
+        {
+          "id": "2543",
+          "label": "Rauwkost",
+          "count": 10,
+          "display": true
+        },
+        {
+          "id": "1458",
+          "label": "Rode kool (conserven)",
+          "count": 13,
+          "display": true
+        },
+        {
+          "id": "6307",
+          "label": "Roerbakgroente",
+          "count": 27,
+          "display": true
+        },
+        {
+          "id": "1525",
+          "label": "Sla",
+          "count": 38,
+          "display": true
+        },
+        {
+          "id": "7086",
+          "label": "Sla, rauwkost en kiemgroenten",
+          "count": 75,
+          "display": true
+        },
+        {
+          "id": "44517",
+          "label": "Slaverrijkers",
+          "count": 16,
+          "display": true
+        },
+        {
+          "id": "5159",
+          "label": "Snoepgroente",
+          "count": 33,
+          "display": true
+        },
+        {
+          "id": "18162",
+          "label": "Soeppakketten",
+          "count": 8,
+          "display": true
+        },
+        {
+          "id": "4042",
+          "label": "Sperziebonen (conserven)",
+          "count": 11,
+          "display": true
+        },
+        {
+          "id": "1419",
+          "label": "Sperziebonen, snijbonen",
+          "count": 30,
+          "display": true
+        },
+        {
+          "id": "20906",
+          "label": "Sperziebonen-, snijbonenconserven",
+          "count": 17,
+          "display": true
+        },
+        {
+          "id": "2695",
+          "label": "Spinazie",
+          "count": 26,
+          "display": true
+        },
+        {
+          "id": "1579",
+          "label": "Spinazie (diepvries)",
+          "count": 13,
+          "display": true
+        },
+        {
+          "id": "1342",
+          "label": "Spinazie, andijvie, witlof, kool",
+          "count": 59,
+          "display": true
+        },
+        {
+          "id": "20907",
+          "label": "Spinazie, spruiten, artisjok, koolsoorten conserven",
+          "count": 29,
+          "display": true
+        },
+        {
+          "id": "19688",
+          "label": "Tomaten",
+          "count": 16,
+          "display": true
+        },
+        {
+          "id": "1784",
+          "label": "Tomatenblokjes",
+          "count": 10,
+          "display": true
+        },
+        {
+          "id": "9444",
+          "label": "Tomatenconserven",
+          "count": 89,
+          "display": true
+        },
+        {
+          "id": "19595",
+          "label": "Tomatenproducten",
+          "count": 89,
+          "display": true
+        },
+        {
+          "id": "10449",
+          "label": "Tomatenpulp",
+          "count": 10,
+          "display": true
+        },
+        {
+          "id": "2244",
+          "label": "Tomatenpuree",
+          "count": 13,
+          "display": true
+        },
+        {
+          "id": "1622",
+          "label": "Tuinbonen",
+          "count": 8,
+          "display": true
+        },
+        {
+          "id": "4509",
+          "label": "Turkse keuken",
+          "count": 8,
+          "display": true
+        },
+        {
+          "id": "5208",
+          "label": "Ui",
+          "count": 18,
+          "display": true
+        },
+        {
+          "id": "10151",
+          "label": "Ui, prei en knoflook",
+          "count": 28,
+          "display": true
+        },
+        {
+          "id": "9746",
+          "label": "Verse friet",
+          "count": 10,
+          "display": true
+        },
+        {
+          "id": "5800",
+          "label": "Verse kruiden",
+          "count": 24,
+          "display": true
+        },
+        {
+          "id": "1628",
+          "label": "Verse kruiden, gember, pepers",
+          "count": 38,
+          "display": true
+        },
+        {
+          "id": "8552",
+          "label": "Verspakketten",
+          "count": 91,
+          "display": true
+        },
+        {
+          "id": "2699",
+          "label": "Witte bonen",
+          "count": 22,
+          "display": true
+        },
+        {
+          "id": "1702",
+          "label": "Wokgroente",
+          "count": 28,
+          "display": true
+        },
+        {
+          "id": "20903",
+          "label": "Wortel en peen",
+          "count": 14,
+          "display": true
+        },
+        {
+          "id": "1709",
+          "label": "Wortel, pompoen, knollen",
+          "count": 34,
+          "display": true
+        },
+        {
+          "id": "20909",
+          "label": "Wortelen, asperges, knollen, champignons conserven",
+          "count": 21,
+          "display": true
+        },
+        {
+          "id": "1785",
+          "label": "Zongedroogde tomaten",
+          "count": 8,
+          "display": true
+        },
+        {
+          "id": "2702",
+          "label": "Zwarte bonen",
+          "count": 14,
+          "display": true
+        }
+      ],
+      "type": "TAXONOMY",
+      "booleanFilter": false
+    },
+    {
+      "id": "intolerance",
+      "allLabel": null,
+      "label": "Allergie",
+      "options": [
+        {
+          "id": "sp_include_intolerance_geen_eieren",
+          "label": "eieren",
+          "count": 893,
+          "display": true
+        },
+        {
+          "id": "sp_include_intolerance_geen_gluten",
+          "label": "gluten",
+          "count": 824,
+          "display": true
+        },
+        {
+          "id": "sp_include_intolerance_geen_lactose",
+          "label": "lactose",
+          "count": 876,
+          "display": true
+        },
+        {
+          "id": "sp_include_intolerance_geen_lupine",
+          "label": "lupine",
+          "count": 901,
+          "display": true
+        },
+        {
+          "id": "sp_include_intolerance_geen_melk",
+          "label": "melk",
+          "count": 880,
+          "display": true
+        },
+        {
+          "id": "sp_include_intolerance_geen_mosterd",
+          "label": "mosterd",
+          "count": 854,
+          "display": true
+        },
+        {
+          "id": "sp_include_intolerance_geen_noten",
+          "label": "noten",
+          "count": 898,
+          "display": true
+        },
+        {
+          "id": "sp_include_intolerance_geen_pindas",
+          "label": "pinda's",
+          "count": 895,
+          "display": true
+        },
+        {
+          "id": "sp_include_intolerance_geen_schelpdieren",
+          "label": "schelpdieren",
+          "count": 903,
+          "display": true
+        },
+        {
+          "id": "sp_include_intolerance_geen_selderij",
+          "label": "selderij",
+          "count": 854,
+          "display": true
+        },
+        {
+          "id": "sp_include_intolerance_geen_sesam",
+          "label": "sesam",
+          "count": 893,
+          "display": true
+        },
+        {
+          "id": "sp_include_intolerance_geen_soja",
+          "label": "soja",
+          "count": 832,
+          "display": true
+        },
+        {
+          "id": "sp_include_intolerance_geen_sulfiet",
+          "label": "sulfiet",
+          "count": 883,
+          "display": true
+        },
+        {
+          "id": "sp_include_intolerance_geen_vis",
+          "label": "vis",
+          "count": 900,
+          "display": true
+        }
+      ],
+      "type": "PROPERTY",
+      "booleanFilter": false
+    },
+    {
+      "id": "diet",
+      "allLabel": null,
+      "label": "Dieet",
+      "options": [
+        {
+          "id": "sp_include_dieet_laag_suiker",
+          "label": "Laag suiker",
+          "count": 734,
+          "display": true
+        },
+        {
+          "id": "sp_include_dieet_laag_vet",
+          "label": "Laag vet",
+          "count": 750,
+          "display": true
+        },
+        {
+          "id": "sp_include_dieet_laag_zout",
+          "label": "Laag zout",
+          "count": 605,
+          "display": true
+        }
+      ],
+      "type": "PROPERTY",
+      "booleanFilter": false
+    },
+    {
+      "id": "nutriscore",
+      "allLabel": null,
+      "label": "Nutri-Score",
+      "options": [
+        {
+          "id": "a",
+          "label": "Score A",
+          "count": 741,
+          "display": true
+        },
+        {
+          "id": "b",
+          "label": "Score B",
+          "count": 95,
+          "display": true
+        },
+        {
+          "id": "c",
+          "label": "Score C",
+          "count": 52,
+          "display": true
+        },
+        {
+          "id": "d",
+          "label": "Score D",
+          "count": 12,
+          "display": true
+        },
+        {
+          "id": "e",
+          "label": "Score E",
+          "count": 4,
+          "display": true
+        }
+      ],
+      "type": "NUTRISCORE",
+      "booleanFilter": false
+    },
+    {
+      "id": "bonus",
+      "allLabel": null,
+      "label": "Bonus",
+      "options": [
+        {
+          "id": "Bonus",
+          "label": "Bonus",
+          "count": 307,
+          "display": true
+        }
+      ],
+      "type": "BONUS",
+      "booleanFilter": true
+    },
+    {
+      "id": "np_verbluffen",
+      "allLabel": null,
+      "label": "Prijsfavoriet",
+      "options": [
+        {
+          "id": "np_verbluffen",
+          "label": "Prijsfavoriet",
+          "count": 156,
+          "display": true
+        }
+      ],
+      "type": "PROPERTY",
+      "booleanFilter": true
+    },
+    {
+      "id": "np_biologisch",
+      "allLabel": null,
+      "label": "Biologisch",
+      "options": [
+        {
+          "id": "np_biologisch",
+          "label": "Biologisch",
+          "count": 153,
+          "display": true
+        }
+      ],
+      "type": "PROPERTY",
+      "booleanFilter": true
+    },
+    {
+      "id": "diepvries",
+      "allLabel": null,
+      "label": "Diepvries",
+      "options": [
+        {
+          "id": "diepvries",
+          "label": "Diepvries",
+          "count": 63,
+          "display": true
+        }
+      ],
+      "type": "PROPERTY",
+      "booleanFilter": true
+    },
+    {
+      "id": "np_nieuw",
+      "allLabel": null,
+      "label": "Nieuw",
+      "options": [
+        {
+          "id": "np_nieuw",
+          "label": "Nieuw",
+          "count": 18,
+          "display": true
+        }
+      ],
+      "type": "PROPERTY",
+      "booleanFilter": true
+    }
+  ],
+  "sortOn": [
+    "RELEVANCE",
+    "PRICEHIGHLOW",
+    "PRICELOWHIGH",
+    "TAXONOMY",
+    "PURCHASE_FREQUENCY",
+    "PURCHASE_DATE",
+    "PURCHASE_DEPARTMENT",
+    "NUTRISCORE"
+  ],
+  "configuration": {
+    "googleBanners": {
+      "adUnitMainPath": "/21888805090/ah.nl_app/zoeken/1",
+      "adUnitSecondaryPath": "/21888805090/ah.nl_app/zoeken/2",
+      "customTemplateId": "11894057",
+      "divGptAd": "1577185579002-0"
+    }
+  },
+  "taxonomyNodes": []
+}

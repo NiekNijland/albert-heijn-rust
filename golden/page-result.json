@@ -1,0 +1,723 @@
+{
+  "url": "https://www.ah.nl/producten/6401/groente-aardappelen",
+  "title": "Aardappel, groente, fruit bestellen | Albert Heijn",
+  "categories": [
+    {
+      "id": 6401,
+      "name": "Groente, aardappelen",
+      "parents": [
+        0
+      ],
+      "children": [
+        5159,
+        8552,
+        1262,
+        1789,
+        7086,
+        1342,
+        1768,
+        5897,
+        10151,
+        1419,
+        1709,
+        5898,
+        1945,
+        1385,
+        1628,
+        19790,
+        44383,
+        2723,
+        5883,
+        1125
+      ],
+      "slug": "groente-aardappelen",
+      "totalProductCount": 1193,
+      "topLevelImage": "https://static.ah.nl/binaries/ah/content/gallery/ahmobile/product-categories/nl/2025/wk44/combiebeelden_categorietegels_600x400px_app_nl_groente-aardappelen.png"
+    },
+    {
+      "id": 20885,
+      "name": "Fruit, verse sappen",
+      "parents": [
+        0
+      ],
+      "children": [
+        884,
+        20886,
+        20887,
+        20888,
+        20889,
+        20890,
+        20891,
+        2561,
+        8342,
+        9464,
+        1085,
+        8088,
+        2724,
+        5882,
+        5285,
+        5674,
+        6200,
+        8381
+      ],
+      "slug": "fruit-verse-sappen",
+      "totalProductCount": 599,
+      "topLevelImage": "https://static.ah.nl/binaries/ah/content/gallery/ahmobile/product-categories/nl/2026/wk18/categoriebeelden_600x400px_nl_fruit-sappen.png"
+    },
+    {
+      "id": 1301,
+      "name": "Maaltijden, salades",
+      "parents": [
+        0
+      ],
+      "children": [
+        43918,
+        10994,
+        8552,
+        1302,
+        4898,
+        2346,
+        2279,
+        2298,
+        6893,
+        43935,
+        43933,
+        20220,
+        8904,
+        2606,
+        913
+      ],
+      "slug": "maaltijden-salades",
+      "totalProductCount": 857,
+      "topLevelImage": "https://static.ah.nl/binaries/ah/content/gallery/ahmobile/product-categories/nl/2025/wk44/combiebeelden_categorietegels_600x400px_app_nl_maaltijden-salades.png"
+    },
+    {
+      "id": 9344,
+      "name": "Vlees",
+      "parents": [
+        0
+      ],
+      "children": [
+        1226,
+        1479,
+        1643,
+        18041,
+        44150,
+        4265,
+        2725,
+        9184,
+        1477,
+        2618,
+        12279,
+        4900,
+        11666,
+        3381,
+        20375
+      ],
+      "slug": "vlees",
+      "totalProductCount": 1475,
+      "topLevelImage": "https://static.ah.nl/binaries/ah/content/gallery/ahmobile/product-categories/nl/2025/wk18/nl_producttegels_vlees.wk18.png"
+    },
+    {
+      "id": 1651,
+      "name": "Vis",
+      "parents": [
+        0
+      ],
+      "children": [
+        44880,
+        6539,
+        2726,
+        6360,
+        1492,
+        2601,
+        10239,
+        20874,
+        11816,
+        10499,
+        2371,
+        2606
+      ],
+      "slug": "vis",
+      "totalProductCount": 673,
+      "topLevelImage": "https://static.ah.nl/binaries/ah/content/gallery/ahmobile/product-categories/nl/2026/wk09/categoriebeelden_600x400px_nl_vis.png"
+    },
+    {
+      "id": 20128,
+      "name": "Vegetarisch, vegan en plantaardig",
+      "parents": [
+        0
+      ],
+      "children": [
+        18041,
+        5282,
+        4743,
+        18543,
+        11816,
+        19359,
+        19814,
+        19339,
+        21305,
+        9551,
+        19459
+      ],
+      "slug": "vegetarisch-vegan-en-plantaardig",
+      "totalProductCount": 650,
+      "topLevelImage": "https://static.ah.nl/binaries/ah/content/gallery/ahmobile/product-categories/nl/2026/wk35/categoriebeelden_300x200px_nl_vega.png"
+    },
+    {
+      "id": 5481,
+      "name": "Vleeswaren",
+      "parents": [
+        0
+      ],
+      "children": [
+        19914,
+        19945,
+        19909,
+        4743,
+        1133,
+        975
+      ],
+      "slug": "vleeswaren",
+      "totalProductCount": 1109,
+      "topLevelImage": "https://static.ah.nl/binaries/ah/content/gallery/ahmobile/product-categories/nl/2025/wk18/nl_producttegels_vleeswaren_wk18.png"
+    },
+    {
+      "id": 1192,
+      "name": "Kaas",
+      "parents": [
+        0
+      ],
+      "children": [
+        8444,
+        8572,
+        18549,
+        18539,
+        18541,
+        20544,
+        18543,
+        10226,
+        19381
+      ],
+      "slug": "kaas",
+      "totalProductCount": 1201,
+      "topLevelImage": "https://static.ah.nl/binaries/ah/content/gallery/ahmobile/product-categories/nl/2026/wk18/categoriebeelden_600x400px_nl_kaas.png"
+    },
+    {
+      "id": 1730,
+      "name": "Zuivel, eieren",
+      "parents": [
+        0
+      ],
+      "children": [
+        1319,
+        20878,
+        2326,
+        18264,
+        2335,
+        951,
+        6468,
+        2331,
+        20877,
+        2322,
+        20879,
+        18282,
+        5282,
+        17859,
+        1544,
+        10135,
+        20029
+      ],
+      "slug": "zuivel-eieren",
+      "totalProductCount": 1965,
+      "topLevelImage": "https://static.ah.nl/binaries/ah/content/gallery/ahmobile/product-categories/nl/2026/wk35/categoriebeelden_300x200px_nl_zuivel.png"
+    },
+    {
+      "id": 1355,
+      "name": "Bakkerij",
+      "parents": [
+        0
+      ],
+      "children": [
+        2186,
+        20195,
+        10458,
+        20214,
+        6408,
+        3301,
+        10299,
+        20745,
+        20220,
+        2206
+      ],
+      "slug": "bakkerij",
+      "totalProductCount": 1689,
+      "topLevelImage": "https://static.ah.nl/binaries/ah/content/gallery/ahmobile/product-categories/nl/2026/wk35/categoriebeeld_bakkerij_aug2026_v2.png"
+    },
+    {
+      "id": 4246,
+      "name": "Glutenvrij",
+      "parents": [
+        0
+      ],
+      "children": [
+        20745,
+        20746,
+        8459,
+        8227,
+        20749,
+        20750,
+        8125,
+        20752,
+        20753,
+        19849
+      ],
+      "slug": "glutenvrij",
+      "totalProductCount": 402,
+      "topLevelImage": "https://static.ah.nl/binaries/ah/content/gallery/ahmobile/product-categories/nl/2025/wk09/glutenvrij_app.png"
+    },
+    {
+      "id": 20824,
+      "name": "Borrel, chips, snacks",
+      "parents": [
+        0
+      ],
+      "children": [
+        11718,
+        4508,
+        997,
+        18539,
+        1352,
+        3963,
+        6404,
+        1353,
+        2214,
+        2211,
+        6464
+      ],
+      "slug": "borrel-chips-snacks",
+      "totalProductCount": 2832,
+      "topLevelImage": "https://static.ah.nl/binaries/ah/content/gallery/ahmobile/product-categories/nl/2026/wk35/categoriebeelden_300x200px_nl_borrel.png"
+    },
+    {
+      "id": 1796,
+      "name": "Pasta, rijst, wereldkeuken",
+      "parents": [
+        0
+      ],
+      "children": [
+        1405,
+        1451,
+        1326,
+        1014,
+        10206,
+        2235,
+        2239,
+        4182,
+        21300,
+        4539,
+        2246,
+        2229
+      ],
+      "slug": "pasta-rijst-wereldkeuken",
+      "totalProductCount": 2078,
+      "topLevelImage": "https://static.ah.nl/binaries/ah/content/gallery/ahmobile/product-categories/nl/2026/wk18/categoriebeelden_600x400px_nl_pasta-rijst.png"
+    },
+    {
+      "id": 6409,
+      "name": "Soepen, sauzen, kruiden, olie",
+      "parents": [
+        0
+      ],
+      "children": [
+        1561,
+        10480,
+        1070,
+        20447,
+        20448,
+        2723,
+        2724,
+        2726,
+        2725
+      ],
+      "slug": "soepen-sauzen-kruiden-olie",
+      "totalProductCount": 3488,
+      "topLevelImage": "https://static.ah.nl/binaries/ah/content/gallery/ahmobile/product-categories/nl/2026/wk18/categoriebeelden_600x400px_nl_soepen-sauzen.png"
+    },
+    {
+      "id": 20129,
+      "name": "Koek, snoep, chocolade",
+      "parents": [
+        0
+      ],
+      "children": [
+        1839,
+        1246,
+        998,
+        2336,
+        4110,
+        4117,
+        10882,
+        10299,
+        10565,
+        43785,
+        4107,
+        3661,
+        3981,
+        8492,
+        8493,
+        17962,
+        20605,
+        43779
+      ],
+      "slug": "koek-snoep-chocolade",
+      "totalProductCount": 3047,
+      "topLevelImage": "https://static.ah.nl/binaries/ah/content/gallery/ahmobile/product-categories/nl/2026/wk35/categoriebeelden_300x200px_nl_koek.png"
+    },
+    {
+      "id": 6405,
+      "name": "Ontbijtgranen, beleg",
+      "parents": [
+        0
+      ],
+      "children": [
+        1019,
+        44243,
+        20841,
+        1452,
+        20842,
+        951,
+        962,
+        19816,
+        2761,
+        19375,
+        2206
+      ],
+      "slug": "ontbijtgranen-beleg",
+      "totalProductCount": 2328,
+      "topLevelImage": "https://static.ah.nl/binaries/ah/content/gallery/ahmobile/product-categories/nl/2026/wk09/categoriebeelden_600x400px_nl_ontbijt.png"
+    },
+    {
+      "id": 2457,
+      "name": "Tussendoortjes",
+      "parents": [
+        0
+      ],
+      "children": [
+        11642,
+        18339,
+        2537,
+        44609,
+        8227,
+        17859,
+        21186,
+        5159,
+        2206,
+        20841,
+        1452,
+        10028,
+        10565
+      ],
+      "slug": "tussendoortjes",
+      "totalProductCount": 1320,
+      "topLevelImage": "https://static.ah.nl/binaries/ah/content/gallery/ahmobile/product-categories/nl/2026/wk18/categoriebeelden_600x400px_nl_tussendoortje.png"
+    },
+    {
+      "id": 5881,
+      "name": "Diepvries",
+      "parents": [
+        0
+      ],
+      "children": [
+        5882,
+        5883,
+        5884,
+        9210,
+        11454,
+        20786,
+        1171,
+        5887,
+        19728,
+        5885,
+        5886,
+        20787,
+        8125,
+        20108,
+        5891,
+        3001
+      ],
+      "slug": "diepvries",
+      "totalProductCount": 1293,
+      "topLevelImage": "https://static.ah.nl/binaries/ah/content/gallery/ahmobile/product-categories/nl/2026/wk35/categoriebeelden_300x200px_nl_diepvries.png"
+    },
+    {
+      "id": 1043,
+      "name": "Koffie, thee",
+      "parents": [
+        0
+      ],
+      "children": [
+        2120,
+        4215,
+        11349,
+        2095,
+        2107,
+        21277,
+        2115,
+        1512,
+        2765,
+        2104,
+        971,
+        44406
+      ],
+      "slug": "koffie-thee",
+      "totalProductCount": 1215,
+      "topLevelImage": "https://static.ah.nl/binaries/ah/content/gallery/ahmobile/product-categories/nl/2026/wk35/categoriebeelden_300x200px_nl_koek-1.png"
+    },
+    {
+      "id": 20130,
+      "name": "Frisdrank, sappen, water",
+      "parents": [
+        0
+      ],
+      "children": [
+        5586,
+        20913,
+        20914,
+        4124,
+        20915,
+        2223,
+        8304,
+        20916,
+        1677,
+        4925,
+        19628,
+        9464,
+        1083
+      ],
+      "slug": "frisdrank-sappen-water",
+      "totalProductCount": 2205,
+      "topLevelImage": "https://static.ah.nl/binaries/ah/content/gallery/ahmobile/product-categories/nl/2026/wk35/categoriebeelden_300x200px_nl_frisdrank.png"
+    },
+    {
+      "id": 6406,
+      "name": "Bier, wijn, aperitieven",
+      "parents": [
+        0
+      ],
+      "children": [
+        1753,
+        21048,
+        2139,
+        1701,
+        1473,
+        1462,
+        6956,
+        18401,
+        11796,
+        20867
+      ],
+      "slug": "bier-wijn-aperitieven",
+      "totalProductCount": 3407,
+      "topLevelImage": "https://static.ah.nl/binaries/ah/content/gallery/ahmobile/product-categories/nl/2026/wk35/categoriebeelden_300x200px_nl_bier.png"
+    },
+    {
+      "id": 1045,
+      "name": "Drogisterij",
+      "parents": [
+        0
+      ],
+      "children": [
+        11540,
+        1951,
+        11524,
+        11523,
+        1958,
+        1948,
+        1310,
+        1989,
+        2464,
+        43963,
+        44497
+      ],
+      "slug": "drogisterij",
+      "totalProductCount": 3714,
+      "topLevelImage": "https://static.ah.nl/binaries/ah/content/gallery/ahmobile/product-categories/nl/2026/wk35/categoriebeelden_300x200px_nl_drogist.png"
+    },
+    {
+      "id": 11717,
+      "name": "Gezondheid en sport",
+      "parents": [
+        0
+      ],
+      "children": [
+        1658,
+        19127,
+        2361,
+        10866,
+        19423,
+        6101,
+        5788,
+        6028,
+        44853
+      ],
+      "slug": "gezondheid-en-sport",
+      "totalProductCount": 1371,
+      "topLevelImage": "https://static.ah.nl/binaries/ah/content/gallery/ahmobile/product-categories/nl/2025/wk18/nl_producttegels_gezondheid_wk18.png"
+    },
+    {
+      "id": 1165,
+      "name": "Huishouden",
+      "parents": [
+        0
+      ],
+      "children": [
+        1681,
+        10591,
+        44559,
+        44562,
+        44564,
+        21064,
+        1166,
+        44567,
+        2808,
+        44568,
+        11556
+      ],
+      "slug": "huishouden",
+      "totalProductCount": 1599,
+      "topLevelImage": "https://static.ah.nl/binaries/ah/content/gallery/ahmobile/product-categories/nl/2026/wk35/categoriebeelden_300x200px_nl_huishouden.png"
+    },
+    {
+      "id": 18521,
+      "name": "Baby en kind",
+      "parents": [
+        0
+      ],
+      "children": [
+        19250,
+        1973,
+        1974,
+        20724,
+        1975,
+        8535,
+        11472,
+        5788,
+        9805,
+        44592,
+        44593
+      ],
+      "slug": "baby-en-kind",
+      "totalProductCount": 1126,
+      "topLevelImage": "https://static.ah.nl/binaries/ah/content/gallery/ahmobile/product-categories/nl/2026/wk35/categoriebeelden_300x200px_nl_babykind.png"
+    },
+    {
+      "id": 18519,
+      "name": "Huisdier",
+      "parents": [
+        0
+      ],
+      "children": [
+        2017,
+        2023,
+        2031,
+        2033,
+        44854
+      ],
+      "slug": "huisdier",
+      "totalProductCount": 980,
+      "topLevelImage": "https://static.ah.nl/binaries/ah/content/gallery/ahmobile/product-categories/nl/2024/wk44/nl_producttegels_app_huisdier_wk44.png"
+    },
+    {
+      "id": 1057,
+      "name": "Koken, tafelen, vrije tijd",
+      "parents": [
+        0
+      ],
+      "children": [
+        12044,
+        12045,
+        3228,
+        44780,
+        2063,
+        44598,
+        17799,
+        2353,
+        8708,
+        2052,
+        1241,
+        9805,
+        3088,
+        1864,
+        44782,
+        20669,
+        44871,
+        44870
+      ],
+      "slug": "koken-tafelen-vrije-tijd",
+      "totalProductCount": 2570,
+      "topLevelImage": "https://static.ah.nl/binaries/ah/content/gallery/ahmobile/product-categories/nl/2025/wk18/nl_producttegels_koken_wk18.png"
+    },
+    {
+      "id": 44025,
+      "name": "AH Bloemenshop",
+      "parents": [
+        0
+      ],
+      "children": [
+        44678,
+        44679,
+        44680,
+        44681,
+        44682,
+        44683
+      ],
+      "slug": "ah-bloemenshop",
+      "totalProductCount": 67,
+      "topLevelImage": "https://static.ah.nl/binaries/ah/content/gallery/ahmobile/product-categories/nl/2025/wk09/ah-bloemenshop.png"
+    }
+  ],
+  "productIds": [
+    129400,
+    4160,
+    104818,
+    101130,
+    628112,
+    4164,
+    611642,
+    169797,
+    123864,
+    628107,
+    490280,
+    238834,
+    3527,
+    167873,
+    494448,
+    481844,
+    127259,
+    192851,
+    623980,
+    494452,
+    169813,
+    238971,
+    185202,
+    579310,
+    193247,
+    387770,
+    910,
+    623979,
+    218641,
+    104817,
+    471641,
+    395946,
+    165583,
+    185774,
+    41080,
+    395948,
+    615295,
+    615296
+  ],
+  "recipes": [],
+  "links": []
+}
